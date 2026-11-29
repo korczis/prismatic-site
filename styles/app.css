@@ -1,0 +1,107 @@
+@import 'tailwindcss' source(none);
+
+@source '../templates';
+@source '../content';
+@source '../static/js/site.js';
+@source '../static/js/viz';
+@source '../static/js/components';
+@source '../node_modules/flowbite/lib/esm/components';
+
+@plugin 'flowbite/plugin';
+@plugin 'flowbite-typography';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Inter, self-hosted (scripts/vendor.mjs copies it from @fontsource-variable/inter): one variable
+   file per subset; the latin file is preloaded (templates/base.html). Nothing comes from a CDN. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../fonts/inter-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308,
+    U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+    U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Flowbite Pro theme: the Pro default blue as primary, gray as the only neutral. */
+@theme {
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+  --color-primary-950: #172554;
+
+  --color-brand: var(--color-primary-700);
+  --color-brand-strong: var(--color-primary-800);
+  --color-brand-medium: var(--color-primary-300);
+  --color-brand-light: var(--color-primary-200);
+  --color-brand-soft: var(--color-primary-100);
+  --color-brand-softer: var(--color-primary-50);
+  --color-brand-subtle: var(--color-primary-100);
+  --color-body: var(--color-gray-600);
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* The tokens every chart reads (static/js/site.js theme()): declared once for both themes. The
+   categorical palette is the validated 8-slot set (skill echarts-viz-layer), dark twins below. */
+:root {
+  --viz-text: var(--color-gray-600);
+  --viz-strong: var(--color-gray-900);
+  --viz-muted: var(--color-gray-500);
+  --viz-grid: var(--color-gray-200);
+  --viz-surface: var(--color-white);
+  --viz-c0: #2a78d6; --viz-c1: #eb6834; --viz-c2: #1baf7a; --viz-c3: #eda100;
+  --viz-c4: #e87ba4; --viz-c5: #008300; --viz-c6: #6250d6; --viz-c7: #e34948;
+}
+.dark {
+  --viz-text: var(--color-gray-300);
+  --viz-strong: var(--color-white);
+  --viz-muted: var(--color-gray-400);
+  --viz-grid: var(--color-gray-700);
+  --viz-surface: var(--color-gray-800);
+  --viz-c0: #3987e5; --viz-c1: #d95926; --viz-c2: #199e70; --viz-c3: #c98500;
+  --viz-c4: #d55181; --viz-c5: #008300; --viz-c6: #9085e9; --viz-c7: #e66767;
+}
+
+/* Pro shell: the desktop sidebar collapses to its icons (static/js/site.js keeps the state). */
+@media (min-width: 1024px) {
+  [data-sidebar='collapsed'] #sidebar { width: 4rem; }
+  [data-sidebar='collapsed'] #sidebar:hover, [data-sidebar='collapsed'] #sidebar:focus-within { width: 16rem; }
+  [data-sidebar='collapsed'] #sidebar:not(:hover):not(:focus-within) .sidebar-label { display: none; }
+  [data-sidebar='collapsed'] #main-content { margin-left: 4rem; }
+}
+
+/* A maximized visual fills the viewport; the rest of the page is inert behind it. */
+.viz-frame[data-max='true'] {
+  position: fixed; inset: 0; z-index: 60; margin: 0; border-radius: 0;
+  display: flex; flex-direction: column;
+}
+.viz-frame[data-max='true'] .viz-box { flex: 1 1 auto; height: auto !important; min-height: 0; }
+html[data-viz-max] { overflow: hidden; }
+
+/* Anchored headings keep clear of the fixed navbar. */
+:target, [id] { scroll-margin-top: 5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

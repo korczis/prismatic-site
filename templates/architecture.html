@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block viz %}{% set kinds = ["graph", "treemap"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set g = load_data(path="static/data/graph.json") %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+    {{ <stat value={(p.totals.apps) ~ ""} label="Applications" icon="cube" href={config.base_url ~ "/apps/"} /> }}
+    {{ <stat value={(p.totals.umbrella_edges) ~ ""} label="Dependencies between them" icon="link" note="in_umbrella: true in mix.exs" /> }}
+    {{ <stat value={(g.layers) ~ ""} label="Layers" icon="layers" note="longest dependency chain, plus one" /> }}
+    {{ <stat value={(g.cyclic | length) ~ ""} label="Dependency cycles" icon="info" note="edges ignored for the layering" /> }}
+  </div>
+  {{ <viz id="deps" kind="graph" label="The dependency graph" caption="Each application above the applications it depends on; colour is its domain, size its code. Hover to see its neighbours, click to open it, choose an application to see only its neighbourhood." height="680" src="data/graph.json" /> }}
+  <div class="grid gap-4 xl:grid-cols-2">
+    {% <card> %}
+      {{ <card_head title="Most depended upon" id="dependents-title" lead="The applications the largest number of others declare as a dependency." /> }}
+      {%- set v = load_data(path="data/views.json") %}
+      <div class="overflow-x-auto"><table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+        <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300"><tr><th scope="col" class="px-4 py-3">Application</th><th scope="col" class="px-4 py-3">Domain</th><th scope="col" class="px-4 py-3 text-right">Used by</th></tr></thead>
+        <tbody>
+        {%- for r in v.top_dependents %}
+          <tr class="border-b border-gray-200 dark:border-gray-700"><th scope="row" class="px-4 py-2 font-medium text-gray-900 dark:text-white"><a class="hover:underline" href="{{ config.base_url }}/apps/{{ r.name }}/">{{ r.name }}</a></th><td class="px-4 py-2"><a class="hover:underline" href="{{ config.base_url }}/domains/{{ r.domain }}/">{{ v.domain_name[r.domain] }}</a></td><td class="px-4 py-2 text-right tabular-nums">{{ r.count }}</td></tr>
+        {%- endfor %}
+        </tbody>
+      </table></div>
+    {% </card> %}
+    {{ <viz id="arch-size" kind="treemap" label="Size by domain" caption="The same applications sized by the measure you choose." height="460" src="data/graph.json" /> }}
+  </div>
+</div>
+{% endblock content %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block viz %}{% set kinds = ["activity", "types", "languages"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set w = p.activity.weeks %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+    {{ <stat value={p.totals.commits | num_format} label="Commits" icon="graph" note="merges excluded" /> }}
+    {{ <stat value={p.totals.merges | num_format} label="Merges" icon="link" note="merge requests landed" /> }}
+    {{ <stat value={(w | length) ~ ""} label="Weeks of history" icon="clock" note={"from " ~ w[0][0]} /> }}
+    {{ <stat value={p.totals.files | num_format} label="Files in the tree" icon="document" note="cases, garden and data excluded" /> }}
+  </div>
+  {{ <viz id="weekly" kind="activity" label="Commits and merges per week" caption="Measured from the commit log's dates only; no subject, scope or author leaves the repository." height="460" src="data/activity.json" /> }}
+  <div class="grid gap-4 xl:grid-cols-2">
+    {{ <viz id="kinds" kind="types" label="What kind of change, month by month" caption="The conventional-commit type of each commit (feat, fix, refactor…); commits without one count as other." height="440" src="data/activity.json" /> }}
+    {{ <viz id="langs" kind="languages" label="Languages in the tree" caption="Files or bytes per language, by file extension." height="440" src="data/languages.json" /> }}
+  </div>
+</div>
+{% endblock content %}

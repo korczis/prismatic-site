@@ -1,0 +1,32 @@
+# The site's navigation: the sidebar groups, in order. Words only; every path must be a page the
+# build produces (scripts/check-links.mjs fails on one that is not, and on a page no menu,
+# index or link reaches).
+
+[[group]]
+label = "Overview"
+items = [
+  { label = "Home", path = "/", icon = "home" },
+  { label = "Architecture", path = "/architecture/", icon = "layers" },
+  { label = "Activity", path = "/activity/", icon = "graph" },
+]
+
+[[group]]
+label = "Platform"
+items = [
+  { label = "Applications", path = "/apps/", icon = "cube" },
+  { label = "Domains", path = "/domains/", icon = "squares", expand = "domains" },
+]
+
+[[group]]
+label = "Engineering"
+items = [
+  { label = "Doctrine", path = "/doctrine/", icon = "shield" },
+  { label = "Decisions", path = "/adrs/", icon = "document" },
+  { label = "Governance", path = "/governance/", icon = "scale" },
+]
+
+[[group]]
+label = "Site"
+items = [
+  { label = "About this site", path = "/about/", icon = "info" },
+]

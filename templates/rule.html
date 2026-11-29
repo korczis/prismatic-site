@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{%- set r = v.rules[page.extra.key] %}
+{% include "partials/header.html" %}
+<div class="grid gap-4 px-4 pt-4 xl:grid-cols-3">
+  {% <card cls="xl:col-span-2"> %}
+    <p class="text-base text-gray-700 dark:text-gray-300">{{ r.description | default(value="The rule carries no description the site can quote.") }}</p>
+    <p class="mt-6 text-xs text-gray-600 dark:text-gray-400">The rule's front matter at commit <span class="font-mono">{{ p.source.short }}</span>.</p>
+  {% </card> %}
+  {% <card> %}
+    <dl class="space-y-3 text-sm">
+      <div><dt class="text-gray-600 dark:text-gray-400">Identity</dt><dd class="font-mono text-gray-900 dark:text-white [overflow-wrap:anywhere]">{{ r.id }}@{{ r.version }}</dd></div>
+      <div><dt class="text-gray-600 dark:text-gray-400">Class</dt><dd>{% if r.class == "blocking" %}{{ <badge label="Blocking" tone="red" /> }}{% else %}{{ <badge label={v.label[r.class | default(value="unclassified")]} /> }}{% endif %}</dd></div>
+      <div><dt class="text-gray-600 dark:text-gray-400">Status</dt><dd class="text-gray-900 dark:text-white">{{ r.status | default(value="not stated") }}</dd></div>
+      <div><dt class="text-gray-600 dark:text-gray-400">Origin</dt><dd class="text-gray-900 dark:text-white">{% if r.origin == "project" %}Written for this project{% else %}Vendored from {{ r.origin | replace(from="vendor:", to="") }}{% endif %}</dd></div>
+      {%- if r.tags | length > 0 %}<div><dt class="text-gray-600 dark:text-gray-400">Tags</dt><dd class="mt-1 flex flex-wrap gap-1">{% for tg in r.tags %}{{ <badge label={tg} /> }}{% endfor %}</dd></div>{% endif %}
+    </dl>
+  {% </card> %}
+  <p class="xl:col-span-3"><a href="{{ config.base_url }}/governance/" class="inline-flex items-center text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{{ <icon name="chevron-left" class="me-1 h-4 w-4" /> }}Every rule and workflow</a></p>
+</div>
+{% endblock content %}

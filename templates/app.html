@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block viz %}{% set kinds = ["graph"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{%- set a = v.apps[page.extra.key] %}
+{%- set m = a.metrics %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid gap-4 xl:grid-cols-3">
+    {% <card cls="xl:col-span-2"> %}
+      {{ <card_head title="What it is" id="what-title" /> }}
+      {%- if a.description %}
+      <p class="text-base text-gray-700 dark:text-gray-300">{{ a.description }}</p>
+      <p class="mt-2 text-xs text-gray-600 dark:text-gray-400">From the application's {{ a.description_from }} at commit <span class="font-mono">{{ p.source.short }}</span>; the README's own claims are quoted, not verified.</p>
+      {%- else %}
+      <p class="text-base text-gray-700 dark:text-gray-300">The repository holds no English description of {{ a.name }} at commit <span class="font-mono">{{ p.source.short }}</span>; what follows is measured.</p>
+      {%- endif %}
+      <dl class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
+        {%- for kv in [["Modules", m.modules], ["Lines in lib/", m.lib_lines], ["Test files", m.test_files], ["Commits", a.activity.commits], ["LiveViews", m.live_views], ["GenServers", m.gen_servers], ["Mix tasks", m.mix_tasks], ["Other dependencies", a.external_deps]] %}
+        <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700"><dt class="text-xs text-gray-600 dark:text-gray-400">{{ kv[0] }}</dt><dd class="text-xl font-bold tabular-nums text-gray-900 dark:text-white">{{ kv[1] | num_format }}</dd></div>
+        {%- endfor %}
+      </dl>
+    {% </card> %}
+    {% <card> %}
+      {{ <card_head title="Facts" id="facts-title" /> }}
+      <dl class="space-y-3 text-sm">
+        <div><dt class="text-gray-600 dark:text-gray-400">Domain</dt><dd><a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ config.base_url }}/domains/{{ a.domain }}/">{{ v.domain_name[a.domain] }}</a></dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">First and last change</dt><dd class="font-medium text-gray-900 dark:text-white">{% if a.activity.first %}{{ a.activity.first | date(format="%-d %b %Y") }} – {{ a.activity.last | date(format="%-d %b %Y") }}{% else %}none recorded{% endif %}</dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">Library files</dt><dd class="font-medium tabular-nums text-gray-900 dark:text-white">{{ m.lib_files | num_format }}</dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">Size in the tree</dt><dd class="font-medium tabular-nums text-gray-900 dark:text-white">{{ a.size }}</dd></div>
+      </dl>
+      <a href="{{ a.source }}" class="mt-5 inline-flex items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ <icon name="github" class="me-2 h-4 w-4" /> }}Source on GitHub</a>
+    {% </card> %}
+  </div>
+  {{ <viz id="ego" kind="graph" label="Its neighbourhood" caption="What it depends on (below) and what depends on it (above), two steps out; click a neighbour to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '","depth":2}'} /> }}
+  <div class="grid gap-4 lg:grid-cols-3">
+    {% <card> %}
+      {{ <card_head title={"Depends on (" ~ (a.umbrella_deps | length) ~ ")"} id="deps-title" lead="Applications its mix.exs declares with in_umbrella: true." /> }}
+      {%- if a.umbrella_deps | length > 0 %}<ul class="flex flex-wrap gap-2">{% for d in a.umbrella_deps %}<li><a href="{{ config.base_url }}/apps/{{ d }}/" class="inline-flex rounded-lg border border-gray-200 bg-gray-50 px-2.5 py-1 font-mono text-xs font-medium text-gray-900 hover:border-primary-300 hover:bg-primary-50 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600">{{ d }}</a></li>{% endfor %}</ul>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No other application: it is a foundation.</p>{% endif %}
+    {% </card> %}
+    {% <card> %}
+      {{ <card_head title={"Used by (" ~ (a.dependents | length) ~ ")"} id="dependents-title" lead="Applications that declare it as a dependency." /> }}
+      {%- if a.dependents | length > 0 %}<ul class="flex flex-wrap gap-2">{% for d in a.dependents %}<li><a href="{{ config.base_url }}/apps/{{ d }}/" class="inline-flex rounded-lg border border-gray-200 bg-gray-50 px-2.5 py-1 font-mono text-xs font-medium text-gray-900 hover:border-primary-300 hover:bg-primary-50 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600">{{ d }}</a></li>{% endfor %}</ul>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No other application depends on it.</p>{% endif %}
+    {% </card> %}
+    {% <card> %}
+      {%- set ids = v.app_adrs[a.name] %}
+      {{ <card_head title={"Decisions that name it (" ~ (ids | length) ~ ")"} id="adrs-title" lead="Architecture decision records whose text mentions it." /> }}
+      {%- if ids | length > 0 %}<ul class="space-y-2 text-sm">{% for id in ids %}{% set d = v.adr[id] %}<li><a href="{{ config.base_url }}/adrs/{{ id }}/" class="font-medium text-gray-900 hover:text-primary-700 dark:text-white dark:hover:text-primary-400">ADR {{ d.number }}: {{ d.title }}</a></li>{% endfor %}</ul>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No decision record mentions it by name.</p>{% endif %}
+    {% </card> %}
+  </div>
+</div>
+{% endblock content %}

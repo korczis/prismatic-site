@@ -1,0 +1,27 @@
+{#- The command palette (⌘K / Ctrl+K / "/"): a Flowbite Pro modal over search.json, every page of
+    the site with its kind (static/js/components/palette.js). -#}
+<div id="palette" x-data="palette('{{ get_url(path='search.json') }}')" x-on:keydown.window="hotkey($event)" x-on:palette:open.window="show()" x-cloak>
+  <div x-show="open" x-transition.opacity class="fixed inset-0 z-50 bg-gray-900/50 dark:bg-gray-900/80" x-on:click="close()" aria-hidden="true"></div>
+  <div x-show="open" role="dialog" aria-modal="true" aria-labelledby="palette-title" class="fixed inset-x-0 top-16 z-50 mx-auto w-full max-w-2xl px-4" x-on:keydown.escape.prevent="close()">
+    <div class="overflow-hidden rounded-lg bg-white shadow-xl dark:bg-gray-800">
+      <h2 id="palette-title" class="sr-only">Search the site</h2>
+      <div class="relative border-b border-gray-200 dark:border-gray-700">
+        <span class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4 text-gray-500 dark:text-gray-400">{{ <icon name="search" class="h-5 w-5" /> }}</span>
+        <input x-ref="input" x-model="query" x-on:input="pick(0)" x-on:keydown.arrow-down.prevent="move(1)" x-on:keydown.arrow-up.prevent="move(-1)" x-on:keydown.enter.prevent="go()"
+          type="search" role="combobox" aria-expanded="true" aria-controls="palette-results" :aria-activedescendant="results.length ? 'palette-item-' + active : null" aria-autocomplete="list"
+          class="block w-full border-0 bg-transparent py-4 pl-12 pr-4 text-gray-900 placeholder:text-gray-500 focus:ring-0 dark:text-white dark:placeholder:text-gray-400" placeholder="Applications, decisions, pillars, rules…" aria-label="Search the site">
+      </div>
+      <ul id="palette-results" role="listbox" aria-label="Results" class="max-h-96 overflow-y-auto p-2">
+        <template x-for="(r, i) in results" :key="r.url">
+          <li :id="'palette-item-' + i" role="option" :aria-selected="i === active" x-on:mouseenter="active = i" x-on:click="go(i)"
+            :class="i === active ? 'bg-gray-100 dark:bg-gray-700' : ''" class="flex cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2">
+            <span class="min-w-0"><span class="block truncate font-medium text-gray-900 dark:text-white" x-text="r.title"></span><span class="block truncate text-xs text-gray-600 dark:text-gray-400" x-text="r.text"></span></span>
+            <span class="shrink-0 rounded-md bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-800 dark:bg-gray-700 dark:text-gray-300" x-text="r.kind"></span>
+          </li>
+        </template>
+        <li x-show="loaded && results.length === 0" class="px-3 py-6 text-center text-sm text-gray-600 dark:text-gray-400">Nothing matches.</li>
+      </ul>
+      <p class="border-t border-gray-200 px-4 py-2 text-xs text-gray-600 dark:border-gray-700 dark:text-gray-400"><kbd>↑</kbd> <kbd>↓</kbd> to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close</p>
+    </div>
+  </div>
+</div>

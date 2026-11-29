@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{%- set a = v.adrs[page.extra.key] %}
+{%- set nav = v.adr_nav[a.id] %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid gap-4 xl:grid-cols-3">
+    <article class="space-y-4 xl:col-span-2">
+      {% <card> %}
+        <div class="mb-4 flex flex-wrap items-center gap-3 text-sm text-gray-600 dark:text-gray-400">{{ <status value={a.status} /> }}{% if a.date %}<time datetime="{{ a.date }}">{{ a.date | date(format="%-d %B %Y") }}</time>{% endif %}<span>Record {{ a.number }} of {{ p.totals.adrs }}</span></div>
+        <h2 class="mb-2 text-lg font-bold text-gray-900 dark:text-white">Context</h2>
+        <p class="mb-6 text-base text-gray-700 dark:text-gray-300">{% if a.context %}{{ a.context }}{% else %}<span class="text-gray-600 dark:text-gray-400">The record states no English context the site can quote.</span>{% endif %}</p>
+        <h2 class="mb-2 text-lg font-bold text-gray-900 dark:text-white">Decision</h2>
+        <p class="text-base text-gray-700 dark:text-gray-300">{% if a.decision %}{{ a.decision }}{% else %}<span class="text-gray-600 dark:text-gray-400">The record states no English decision paragraph the site can quote.</span>{% endif %}</p>
+        <p class="mt-6 text-xs text-gray-600 dark:text-gray-400">The first paragraphs of the record's sections at commit <span class="font-mono">{{ p.source.short }}</span>.</p>
+        <a href="{{ a.source }}" class="mt-4 inline-flex items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ <icon name="github" class="me-2 h-4 w-4" /> }}The full record on GitHub</a>
+      {% </card> %}
+      <nav class="grid gap-4 sm:grid-cols-2" aria-label="Neighbouring decisions">
+        {%- if nav.prev %}{% set x = v.adr[nav.prev] %}{{ <link_card href={config.base_url ~ "/adrs/" ~ nav.prev ~ "/"} eyebrow="Previous" title={"ADR " ~ x.number ~ ": " ~ x.title} /> }}{% else %}<span></span>{% endif %}
+        {%- if nav.next %}{% set x = v.adr[nav.next] %}{{ <link_card href={config.base_url ~ "/adrs/" ~ nav.next ~ "/"} eyebrow="Next" title={"ADR " ~ x.number ~ ": " ~ x.title} cls="sm:text-right" /> }}{% endif %}
+      </nav>
+    </article>
+    <aside class="space-y-4">
+      {% <card> %}
+        {{ <card_head title="Related decisions" id="related-title" lead="Records this one cites by number." level="h2" /> }}
+        {%- if a.related | length > 0 %}<ul class="space-y-2 text-sm">{% for r in a.related %}{% set id = v.adr_by_number[r ~ ""] %}{% set x = v.adr[id] %}<li><a class="font-medium text-gray-900 hover:text-primary-700 dark:text-white dark:hover:text-primary-400" href="{{ config.base_url }}/adrs/{{ id }}/">ADR {{ x.number }}: {{ x.title }}</a></li>{% endfor %}</ul>
+        {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">It cites no other record.</p>{% endif %}
+      {% </card> %}
+      {% <card> %}
+        {{ <card_head title="Applications it names" id="apps-title" level="h2" /> }}
+        {%- if a.apps | length > 0 %}<ul class="flex flex-wrap gap-2">{% for x in a.apps %}<li><a href="{{ config.base_url }}/apps/{{ x }}/" class="inline-flex rounded-lg border border-gray-200 bg-gray-50 px-2.5 py-1 font-mono text-xs font-medium text-gray-900 hover:border-primary-300 hover:bg-primary-50 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600">{{ x }}</a></li>{% endfor %}</ul>
+        {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">It names no application.</p>{% endif %}
+      {% </card> %}
+    </aside>
+  </div>
+</div>
+{% endblock content %}

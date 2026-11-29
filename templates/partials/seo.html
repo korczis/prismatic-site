@@ -1,0 +1,56 @@
+{#- Every page's search and social metadata, derived from its front matter (scripts/derive.mjs
+    writes it from data/platform.json) and checked by scripts/check-seo.mjs over the built site:
+    title and description within length, one canonical, Open Graph and Twitter cards with a
+    1200x630 image of the page's own (scripts/build-og.mjs), and JSON-LD that parses. -#}
+{%- set_global t = config.title %}{% set_global d = config.description %}{% set_global kind = "website" %}
+{%- set_global schema = "WebPage" %}{% set_global date = "" %}
+{%- if page is defined %}
+  {%- set_global t = page.extra.seo_title | default(value=page.title) %}{% if page.description %}{% set_global d = page.description %}{% endif %}
+  {%- set_global kind = "article" %}{% set_global schema = page.extra.schema | default(value="WebPage") %}
+  {%- if page.date %}{% set_global date = page.date %}{% endif %}
+{%- elif section is defined and section.path != "/" %}
+  {%- set_global t = section.title %}{% if section.description %}{% set_global d = section.description %}{% endif %}
+  {%- set_global schema = section.extra.schema | default(value="CollectionPage") %}
+{%- endif %}
+{%- if current_path is defined and current_path != "/" %}{% set full = t ~ " · " ~ config.title %}{% else %}{% set full = config.title ~ " · " ~ "Decision-support and OSINT workspace" %}{% endif %}
+{%- set url = config.base_url ~ current_path | default(value="/") %}
+{%- set_global key = "index" %}{% if page is defined %}{% set_global key = page.extra.og %}{% elif section is defined %}{% set_global key = section.extra.og | default(value="index") %}{% endif %}
+{%- set og = config.base_url ~ "/og/" ~ key ~ ".png" %}
+  <title>{{ full }}</title>
+  <meta name="description" content="{{ d }}">
+  <link rel="canonical" href="{{ url }}">
+  <meta name="author" content="{{ config.extra.author }}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="{{ kind }}">
+  <meta property="og:site_name" content="{{ config.title }}">
+  <meta property="og:locale" content="{{ config.extra.locale }}">
+  <meta property="og:title" content="{{ t }}">
+  <meta property="og:description" content="{{ d }}">
+  <meta property="og:url" content="{{ url }}">
+  <meta property="og:image" content="{{ og }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ t }}: {{ config.title }}">
+  {%- if date %}
+  <meta property="article:published_time" content="{{ date }}">
+  {%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ t }}">
+  <meta name="twitter:description" content="{{ d }}">
+  <meta name="twitter:image" content="{{ og }}">
+  <meta name="twitter:image:alt" content="{{ t }}: {{ config.title }}">
+  {#- JSON-LD: the page itself, the site it belongs to and the trail that leads to it. -#}
+  {%- if page is defined %}{% set trail = page.ancestors %}{% set leaf_t = page.title %}{% set leaf_u = page.permalink %}{% elif section is defined and section.path != "/" %}{% set trail = section.ancestors %}{% set leaf_t = section.title %}{% set leaf_u = section.permalink %}{% else %}{% set trail = [] %}{% set leaf_t = "" %}{% endif %}
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@graph": [
+    {"@type": "WebSite", "@id": "{{ config.base_url }}/#website", "url": "{{ config.base_url }}/", "name": {{ config.title | json_encode | safe }}, "description": {{ config.description | json_encode | safe }}, "inLanguage": "en", "publisher": {"@id": "{{ config.base_url }}/#author"}},
+    {"@type": "Person", "@id": "{{ config.base_url }}/#author", "name": {{ config.extra.author | json_encode | safe }}, "url": "{{ config.extra.author_url }}", "sameAs": ["https://github.com/{{ config.extra.github }}"]},
+    {"@type": "SoftwareSourceCode", "@id": "{{ config.base_url }}/#software", "name": "Prismatic", "description": {{ config.description | json_encode | safe }}, "programmingLanguage": "Elixir", "runtimePlatform": "Erlang/OTP", "author": {"@id": "{{ config.base_url }}/#author"}, "url": "{{ config.base_url }}/"},
+    {"@type": {{ schema | json_encode | safe }}, "@id": "{{ url }}#page", "url": "{{ url }}", "name": {{ t | json_encode | safe }}, {% if schema == "TechArticle" %}"headline": {{ t | json_encode | safe }}, "author": {"@id": "{{ config.base_url }}/#author"}, {% if date %}"datePublished": "{{ date }}", {% endif %}{% endif %}"description": {{ d | json_encode | safe }}, "inLanguage": "en", "isPartOf": {"@id": "{{ config.base_url }}/#website"}, "about": {"@id": "{{ config.base_url }}/#software"}, "image": "{{ og }}"{% if leaf_t %}, "breadcrumb": {"@id": "{{ url }}#breadcrumb"}{% endif %}}
+    {%- if leaf_t %},
+    {%- set_global pos = 1 %}
+    {"@type": "BreadcrumbList", "@id": "{{ url }}#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ config.base_url }}/"}{% for a in trail %}{% set s = get_section(path=a, metadata_only=true) %}{% if s.path != "/" %}{% set_global pos = pos + 1 %}, {"@type": "ListItem", "position": {{ pos }}, "name": {{ s.title | json_encode | safe }}, "item": "{{ s.permalink }}"}{% endif %}{% endfor %}, {"@type": "ListItem", "position": {{ pos + 1 }}, "name": {{ leaf_t | json_encode | safe }}, "item": "{{ leaf_u }}"}]}
+    {%- endif %}
+  ]}
+  </script>

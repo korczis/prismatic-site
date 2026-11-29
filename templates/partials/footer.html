@@ -1,0 +1,17 @@
+{#- Flowbite Pro footer (admin dashboard 1.1.1): where the facts come from, and the machine views. -#}
+{%- set platform = load_data(path="data/platform.json") %}
+<footer class="m-4 rounded-lg bg-white p-4 shadow-sm dark:bg-gray-800 md:flex md:items-center md:justify-between md:p-6 xl:p-8">
+  <p class="mb-4 text-sm text-gray-600 dark:text-gray-400 md:mb-0">
+    Every number on this site is measured from the platform's repository at commit
+    <span class="font-mono">{{ platform.source.short }}</span> ({{ platform.source.date | date(format="%-d %B %Y") }}).
+    Built by <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ config.extra.author_url }}">{{ config.extra.author }}</a>,
+    supervised by <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ config.extra.majordomus_url }}">Majordomus</a>.
+  </p>
+  <ul class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+    <li><a href="{{ config.base_url }}/about/" class="text-gray-600 hover:underline dark:text-gray-400">About</a></li>
+    <li><a href="{{ get_url(path='site.json') }}" class="text-gray-600 hover:underline dark:text-gray-400">site.json</a></li>
+    <li><a href="{{ get_url(path='llms.txt') }}" class="text-gray-600 hover:underline dark:text-gray-400">llms.txt</a></li>
+    <li><a href="{{ get_url(path='atom.xml') }}" class="text-gray-600 hover:underline dark:text-gray-400">Decisions feed</a></li>
+    <li><a href="{{ get_url(path='sitemap.xml') }}" class="text-gray-600 hover:underline dark:text-gray-400">Sitemap</a></li>
+  </ul>
+</footer>

@@ -1,0 +1,15 @@
+# Majordomus: this checkout's own state is never committed.
+.ai/local/
+.ai/repo/**/.tmp.*
+
+# Build output and dependencies.
+/node_modules/
+/public/
+/coverage/
+/static/css/app.css
+/static/js/vendor/
+/static/fonts/
+
+# Local noise.
+.DS_Store
+npm-debug.log

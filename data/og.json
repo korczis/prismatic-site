@@ -1,0 +1,1270 @@
+{
+ "about": {
+  "svg": "3f93e510b638ec04",
+  "png": "75e0c2c365be6ce5"
+ },
+ "activity": {
+  "svg": "2d1d69718e8fa8d1",
+  "png": "7cdc2a33a5a62e36"
+ },
+ "adrs": {
+  "svg": "f17817de79c9ba93",
+  "png": "fe3446928e0190ef"
+ },
+ "adrs--adr-0001-core-system-instructions": {
+  "svg": "e83eb8996fe4c7eb",
+  "png": "22e0071d758c84ff"
+ },
+ "adrs--adr-0002-project-instructions-and-workflow": {
+  "svg": "6c2b6b432e7e98da",
+  "png": "7744575ac71e82fc"
+ },
+ "adrs--adr-0003-traits-vs-modalities": {
+  "svg": "58cd7daa63d018a3",
+  "png": "7f006e163e34e18e"
+ },
+ "adrs--adr-0004-replay-and-scoring-engine": {
+  "svg": "b9ad8eb7e4be1adb",
+  "png": "eaa9d0863e55bcd8"
+ },
+ "adrs--adr-0005-llm-client-architecture": {
+  "svg": "33eafc3ad68f8903",
+  "png": "07e858253ac586ad"
+ },
+ "adrs--adr-0006-documentation-synchronization-and-justfile-integration": {
+  "svg": "3112e3539637276d",
+  "png": "f3a81d3e04b19406"
+ },
+ "adrs--adr-0007-strict-compilation-and-ci-consistency": {
+  "svg": "388076b61f75ca52",
+  "png": "37ff6d0056d628c3"
+ },
+ "adrs--adr-0008-garden-read-only-legacy-integration": {
+  "svg": "d6ab88525ac5e9d3",
+  "png": "e2f5c8e8ee4dc547"
+ },
+ "adrs--adr-0009-mix-task-architecture-dot-notation": {
+  "svg": "704933ffcbe9fe88",
+  "png": "75058d1e9a6bec47"
+ },
+ "adrs--adr-0010-blackboard-system-architecture": {
+  "svg": "f6de2232ac13c99b",
+  "png": "e68d8612256b7f92"
+ },
+ "adrs--adr-0011-ideas-system-architecture": {
+  "svg": "4ca7f1c316ce9fda",
+  "png": "ecdf8f6642287b7d"
+ },
+ "adrs--adr-0012-due-diligence-mvp": {
+  "svg": "036ec92b69b7f167",
+  "png": "1abd875925325079"
+ },
+ "adrs--adr-0013-enhanced-zed-agent-profiles": {
+  "svg": "b5fee50bd195fe96",
+  "png": "5b66d8be68fd5019"
+ },
+ "adrs--adr-0014-feature-system-architecture": {
+  "svg": "466b43c1d516799c",
+  "png": "c773745cd87038b5"
+ },
+ "adrs--adr-0015-reality-driven-development": {
+  "svg": "17bf41f939627ab4",
+  "png": "7dc9bd5fd47b7a4e"
+ },
+ "adrs--adr-0016-prismatic-ui-architecture": {
+  "svg": "95ef1a6dbb98abfa",
+  "png": "49e0a3454663a0c9"
+ },
+ "adrs--adr-0017-multi-agent-chat-interface": {
+  "svg": "190542b8d272bd1e",
+  "png": "32dd23ba5a431268"
+ },
+ "adrs--adr-0018-system-dashboard-implementation": {
+  "svg": "8ed45dc26f2cf3cd",
+  "png": "fb517a244766961b"
+ },
+ "adrs--adr-0019-ui-ux-polish-irc-improvements": {
+  "svg": "031895cea4876263",
+  "png": "1693777037006fff"
+ },
+ "adrs--adr-0020-exdocs-integration-documentation-browser": {
+  "svg": "108680719a2eb966",
+  "png": "a062175ff9fe61a3"
+ },
+ "adrs--adr-0021-localtunnel-integration-external-access": {
+  "svg": "e7a6d64e6626071e",
+  "png": "ba2fe1413fef1996"
+ },
+ "adrs--adr-0022-documentation-browsers-navigation-integration": {
+  "svg": "8cb0875e44167c42",
+  "png": "9ec042cae7017e4e"
+ },
+ "adrs--adr-0023-ollama-model-integration-architecture": {
+  "svg": "4beb2e18541aef73",
+  "png": "b4c7a125716c13f2"
+ },
+ "adrs--adr-0024-prismatic-ui-ux-design-standards": {
+  "svg": "eb2dec1f9eb8707f",
+  "png": "b53fa85c2a5b7fa4"
+ },
+ "adrs--adr-0025-anti-procrastination-system": {
+  "svg": "bedb44f2d9372079",
+  "png": "df5f93df551a63d8"
+ },
+ "adrs--adr-0026-openapi-swagger-standards": {
+  "svg": "f1f0925dcffdd146",
+  "png": "bf351a56fc9279d2"
+ },
+ "adrs--adr-0027-chat-channel-url-routing": {
+  "svg": "48e977642fb9b64e",
+  "png": "97cdd22c0b9748f8"
+ },
+ "adrs--adr-0028-mandatory-regression-testing": {
+  "svg": "7f93de1a64e63504",
+  "png": "20be7225d5e48c8b"
+ },
+ "adrs--adr-0029-static-documentation-route": {
+  "svg": "627b897cfc887d89",
+  "png": "9b1b7d2f0aca4ffe"
+ },
+ "adrs--adr-0030-ideas-documentation-integration": {
+  "svg": "57295b2750b3893d",
+  "png": "6e78de5546aba9a7"
+ },
+ "adrs--adr-0031-enhanced-markdown-processing-and-documentation-visibility": {
+  "svg": "5624bf3e14a75a86",
+  "png": "71d1c6065f3d38cc"
+ },
+ "adrs--adr-0032-documentation-naming-convention-exdoc-enhancement": {
+  "svg": "4d15a3f223a5e18d",
+  "png": "d699eebb7ea1d582"
+ },
+ "adrs--adr-0033-daisyui-removal-pure-tailwind": {
+  "svg": "63fe11fcf9387971",
+  "png": "0f9591076ed5bc96"
+ },
+ "adrs--adr-0034-ui-rebuild-typescript-flowbite": {
+  "svg": "d47efab97e3094e3",
+  "png": "7fd33482e049bea7"
+ },
+ "adrs--adr-0035-typescript-coding-standards": {
+  "svg": "9d7b4a8699fdb17e",
+  "png": "b56e818547cb270d"
+ },
+ "adrs--adr-0036-single-source-of-truth-documentation": {
+  "svg": "084c8004a83af92f",
+  "png": "9943bc3cecbda3db"
+ },
+ "adrs--adr-0037-comprehensive-llm-implementation": {
+  "svg": "1d32559e10cbab34",
+  "png": "d1782c16df04e6fd"
+ },
+ "adrs--adr-0038-automated-git-workflow-with-tagging": {
+  "svg": "7b090dde454a8406",
+  "png": "c6bb1805b252f8b0"
+ },
+ "adrs--adr-0039-nebulex-caching-optimization": {
+  "svg": "4f48395f4715c8e6",
+  "png": "575f2fde74604598"
+ },
+ "adrs--adr-0050-comprehensive-osint-system": {
+  "svg": "c81022d59a0fd9db",
+  "png": "509affc8f338f759"
+ },
+ "adrs--adr-0051-multi-database-persistence-architecture": {
+  "svg": "40aa199bbdf79874",
+  "png": "bdb203a8e2f4a103"
+ },
+ "adrs--adr-0052-advanced-search-system-architecture": {
+  "svg": "6867d5405c7704d3",
+  "png": "ac0a266d56b7379f"
+ },
+ "adrs--adr-0053-meilisearch-vector-search-integration": {
+  "svg": "8bf37550c6733491",
+  "png": "7d561cdea6b5f49a"
+ },
+ "adrs--adr-0054-rust-nifs-embedding-performance": {
+  "svg": "fb0ae74e04bfdeb0",
+  "png": "56b29a851173a2dd"
+ },
+ "adrs--adr-0055-comprehensive-agent-society-osint-integration": {
+  "svg": "a929b0915673875f",
+  "png": "c593e9ce365e6ccc"
+ },
+ "adrs--adr-0056-smalltalk-ide-integration": {
+  "svg": "1adbe6cf66c2443a",
+  "png": "e2f8fa11a1ef5e2e"
+ },
+ "adrs--adr-0057-unified-multi-agent-platform-integration": {
+  "svg": "fd00c312dd60dd9f",
+  "png": "1928f7e97acf55a1"
+ },
+ "adrs--adr-0058-mcp-completion-and-self-healing": {
+  "svg": "d09e3228b329df22",
+  "png": "3893dc4d0d712ea9"
+ },
+ "adrs--adr-0059-phase-4-integration-test-adr": {
+  "svg": "bdc5193af3327fa7",
+  "png": "6baf56bfb69d6d37"
+ },
+ "adrs--adr-0060-process-sleep-prohibition": {
+  "svg": "78cdafa31695aff7",
+  "png": "6b298685026c6301"
+ },
+ "adrs--adr-0061-decimal-guard-elimination": {
+  "svg": "8725094453114866",
+  "png": "aecd03adea200277"
+ },
+ "adrs--adr-0062-ops-suite-taxonomy-implementation": {
+  "svg": "a818773285e58c98",
+  "png": "da5e2c941373911c"
+ },
+ "adrs--adr-0063-apps-registry-production-deployment": {
+  "svg": "f0e6197f15342887",
+  "png": "4fcbde1344bdb4ac"
+ },
+ "adrs--adr-0064-string-to-atom-whitelist-policy": {
+  "svg": "2db767dd291352bf",
+  "png": "170dea11d8f1fc27"
+ },
+ "adrs--adr-0065-labs-sandboxed-environments": {
+  "svg": "10e14e331f339bbb",
+  "png": "1bc89ff5b3fa5f68"
+ },
+ "adrs--adr-0066-telemetry-standardization": {
+  "svg": "b789337fc78b5b4b",
+  "png": "5af9ea73f529987c"
+ },
+ "adrs--adr-0067-lean4-formal-verification-integration": {
+  "svg": "f5da4b7cdac5ee67",
+  "png": "4609e877c0189630"
+ },
+ "adrs--adr-0068-static-analysis-enforcement": {
+  "svg": "499a83240e2b1e84",
+  "png": "1bfeb2e34d9d229f"
+ },
+ "adrs--adr-0069-smalltalk-cognitive-modeling-integration": {
+  "svg": "3b2269c6658d0c37",
+  "png": "7812d7544f5daf44"
+ },
+ "adrs--adr-0070-self-improving-adr-system": {
+  "svg": "f381938c397a1491",
+  "png": "8cac41431a1d6d63"
+ },
+ "adrs--adr-0071-carousel-real-time-integration": {
+  "svg": "6f1c34b3bbf3a344",
+  "png": "7426111306fea385"
+ },
+ "adrs--adr-0072-enhanced-security-rbac-classification": {
+  "svg": "6d10453147c38277",
+  "png": "2a5ec6ae66f98d6d"
+ },
+ "adrs--adr-0073-telemetry-enhanced-monitoring": {
+  "svg": "5225e5ff233cc669",
+  "png": "40e148ec696d9c70"
+ },
+ "adrs--adr-0074-cognitive-trait-modality-system": {
+  "svg": "5452ab0df08925f0",
+  "png": "d9b55061ebcd5d69"
+ },
+ "adrs--adr-0075-agent-society-ops-integration": {
+  "svg": "ea9978f4bfb4d075",
+  "png": "8e467c6c9b8ba8f7"
+ },
+ "adrs--adr-0076-to-026-comprehensive-implementation-adrs": {
+  "svg": "607d21aeeb92a217",
+  "png": "259487a0f7ff23a2"
+ },
+ "adrs--adr-0077-implementation-strategy-and-sequencing": {
+  "svg": "9290efa877d75d72",
+  "png": "34717f385ba90528"
+ },
+ "adrs--adr-0078-meilisearch-vector-memory-integration": {
+  "svg": "4c22571cf0f52c87",
+  "png": "9cf00cb7542ba494"
+ },
+ "adrs--adr-0079-process-sleep-ban-in-production": {
+  "svg": "23c82db75d4bbf57",
+  "png": "d4d26f400071ed3d"
+ },
+ "adrs--adr-0080-decimal-guard-function-restriction": {
+  "svg": "93d5faf567685214",
+  "png": "c0f4fe2416b7f3ab"
+ },
+ "adrs--adr-0081-string-to-atom-whitelist-policy": {
+  "svg": "2febe187c368c448",
+  "png": "af72fbbfa1de456b"
+ },
+ "adrs--adr-0082-claude-code-v2-integration-strategy": {
+  "svg": "5b1fa7404e761020",
+  "png": "c84623daf5533317"
+ },
+ "adrs--adr-0083-telemetry-event-standardization": {
+  "svg": "96387e0e5377db31",
+  "png": "0e808e082c000507"
+ },
+ "adrs--adr-0084-wmd-contestability-contract": {
+  "svg": "4074bb5c53fa0813",
+  "png": "0bba265c71f644bb"
+ },
+ "adrs--adr-0085-wmd-contestability-foundation": {
+  "svg": "f1dd75e6a41baab8",
+  "png": "8ebf915644705b15"
+ },
+ "adrs--adr-0086-platform-scalability-renaissance": {
+  "svg": "057c2a819bdd03f7",
+  "png": "98e495569c5cb021"
+ },
+ "adrs--adr-0087-umbrella-structure": {
+  "svg": "ca9100e57b03295a",
+  "png": "6fbfac1254be3f0c"
+ },
+ "adrs--adr-0088-security-model": {
+  "svg": "58e317914882dc7c",
+  "png": "b40f5675c6a580a4"
+ },
+ "adrs--adr-0089-models-directory": {
+  "svg": "1d8f57df4ba3c949",
+  "png": "f681709ed1d4fc6a"
+ },
+ "adrs--adr-0090-osint-provider-architecture": {
+  "svg": "4eb43046025a2c23",
+  "png": "739886c5b618abbd"
+ },
+ "adrs--adr-0091-ui-component-system-implementation": {
+  "svg": "1b73a781f8a53b2c",
+  "png": "b270963dc88cd616"
+ },
+ "adrs--adr-0092-frontend-conventions-governance": {
+  "svg": "49756cae05ab9854",
+  "png": "c9591fc9ec17213e"
+ },
+ "adrs--adr-0093-enhanced-livedashboard-telemetry-implementation": {
+  "svg": "57a348a34cf70538",
+  "png": "193d00462b10ca9c"
+ },
+ "adrs--adr-0094-prismatic-singularity-ui-architecture": {
+  "svg": "42477b297665ae9d",
+  "png": "41773348321bfabd"
+ },
+ "adrs--adr-0095-production-asset-retention-strategy": {
+  "svg": "518f8ce2faff6f4e",
+  "png": "e354c459468376bd"
+ },
+ "adrs--adr-0096-hot-code-swap-module-versioning": {
+  "svg": "d4d1ce93cf71c2aa",
+  "png": "236836bdb49b3d22"
+ },
+ "adrs--adr-0097-workspace-scoping-architecture": {
+  "svg": "3b6cad629e4335ff",
+  "png": "b7fa9a45d4df1b17"
+ },
+ "adrs--adr-0098-browser-e2e-mcp-integration": {
+  "svg": "bc5e9fbb83eceb87",
+  "png": "f9e335d1dbaecaa4"
+ },
+ "adrs--adr-0099-aiad-prompt-artifact-contract": {
+  "svg": "5263d160af9cce22",
+  "png": "391e5d14f56e68b2"
+ },
+ "adrs--adr-0100-epistemic-maintenance-control-plane": {
+  "svg": "3e078ad7903449dd",
+  "png": "10b0ce5c1c90a742"
+ },
+ "adrs--adr-0101-docs-prompt-corpus-lifecycle": {
+  "svg": "455e5abf8abcb899",
+  "png": "502932636fd4a762"
+ },
+ "adrs--adr-0102-provenance-spine-chain-of-custody": {
+  "svg": "e24ae2a7a4f528c2",
+  "png": "6e8aa61ea8b8d5ca"
+ },
+ "adrs--adr-0103-canonical-cognitive-domain-model": {
+  "svg": "d9330c0cb72a8a7b",
+  "png": "a2da3e86fa169689"
+ },
+ "adrs--adr-0104-transformation-architecture": {
+  "svg": "c0d5951576d41412",
+  "png": "df19387084087309"
+ },
+ "adrs--adr-0105-artifact-provenance-graph-architecture": {
+  "svg": "a0b98f3c000f401a",
+  "png": "d8ef77d146ebcb5a"
+ },
+ "adrs--adr-0106-case-consolidation": {
+  "svg": "ce2fa5c5f570a318",
+  "png": "55d7106e95bc5466"
+ },
+ "adrs--adr-0107-product-positioning-competitive-landscape": {
+  "svg": "4d734001845cbeac",
+  "png": "5f8b7cbb612354c7"
+ },
+ "adrs--adr-0108-migration-roadmap-deletion-strategy": {
+  "svg": "3484928d27d83f91",
+  "png": "934f58e2f729c2a3"
+ },
+ "adrs--adr-0109-reference-topology-core": {
+  "svg": "a70349ef1bb7925b",
+  "png": "920fe74d2ef703a6"
+ },
+ "adrs--adr-0110-obsidian-knowledge-vault-and-markdown-compiler": {
+  "svg": "628c3b8f37ca5271",
+  "png": "058e263df88b5258"
+ },
+ "adrs--adr-0111-authority-boundary-for-self-modifying-subsystems": {
+  "svg": "cda62a89b4bccdf6",
+  "png": "4020ff56f05e8907"
+ },
+ "adrs--adr-0112-milestone-execution-protocol": {
+  "svg": "dc1f146e35d9adad",
+  "png": "2ee313a3ede15842"
+ },
+ "adrs--adr-0113-vendor-neutral-session-continuity-protocol": {
+  "svg": "f50af3ebfb68b731",
+  "png": "14158b414872f729"
+ },
+ "adrs--adr-0114-majordomus-supervisory-control-layer": {
+  "svg": "104bb9132c0ed2da",
+  "png": "839da1b22f2423c0"
+ },
+ "apps": {
+  "svg": "68221164d1cf1103",
+  "png": "bb90c8fa286a9e93"
+ },
+ "apps--ai_compliance_audit": {
+  "svg": "d5ab0bac29d63ca9",
+  "png": "411d41c45d9afa88"
+ },
+ "apps--app_ai_evo_monitor": {
+  "svg": "d11d09282d4ceb8d",
+  "png": "df07b035f5266394"
+ },
+ "apps--app_ai_interpretability": {
+  "svg": "476310f22cf4ff40",
+  "png": "77f010d7d337e536"
+ },
+ "apps--app_ai_metacognitive": {
+  "svg": "4ac9f16051b02db5",
+  "png": "35ff3e6bc68413bd"
+ },
+ "apps--app_ai_safety": {
+  "svg": "f89adec22661181d",
+  "png": "d9bfacf7d2fc99c0"
+ },
+ "apps--app_ai_transparency": {
+  "svg": "44a7623798ef0a08",
+  "png": "2fafd4db5e83e1fc"
+ },
+ "apps--app_ai_value_align": {
+  "svg": "9f051c6635c2404c",
+  "png": "e3adb79c2553070e"
+ },
+ "apps--app_ide": {
+  "svg": "2264e33e2c2a0b3e",
+  "png": "59abba8c4897df35"
+ },
+ "apps--prismatic": {
+  "svg": "ee372c336fd1190e",
+  "png": "59371fef3d9c0943"
+ },
+ "apps--prismatic_3nl": {
+  "svg": "c7b7d2eac78546a7",
+  "png": "52a8b6fe39cbb4e2"
+ },
+ "apps--prismatic_academy": {
+  "svg": "a81dfb98923fbf95",
+  "png": "1c0d086f059dfb7c"
+ },
+ "apps--prismatic_agents": {
+  "svg": "cbb7660e6ab6eab2",
+  "png": "edca3c1fdc24d531"
+ },
+ "apps--prismatic_ai_alignment_core": {
+  "svg": "6a9d3a10ce4b243b",
+  "png": "ab61167cb06c9521"
+ },
+ "apps--prismatic_algorithms": {
+  "svg": "c0a4f2d06ba76fbf",
+  "png": "06ba20a64a7d0122"
+ },
+ "apps--prismatic_api": {
+  "svg": "36b5da5af026501e",
+  "png": "f2993579f0f12dcf"
+ },
+ "apps--prismatic_audio": {
+  "svg": "02cde4055261c0a8",
+  "png": "149157aacda2ea73"
+ },
+ "apps--prismatic_audit": {
+  "svg": "41cc059535b71f58",
+  "png": "c899b60106ec5af8"
+ },
+ "apps--prismatic_auth": {
+  "svg": "c6cf342127af483b",
+  "png": "3ae5ec8807ba7ca2"
+ },
+ "apps--prismatic_bifurcation": {
+  "svg": "d04045d7de70bc0e",
+  "png": "18daecbdb832860e"
+ },
+ "apps--prismatic_blackboard": {
+  "svg": "88645e142140d4c1",
+  "png": "5d5a445286fbf0a9"
+ },
+ "apps--prismatic_browser": {
+  "svg": "9aa4410f16ded8af",
+  "png": "55d4983fa05e84ae"
+ },
+ "apps--prismatic_browser_orchestrator": {
+  "svg": "141e12cd3b85cac4",
+  "png": "4edad06be4b83d6a"
+ },
+ "apps--prismatic_cer": {
+  "svg": "ecc9a4bc3993d443",
+  "png": "ba55ccf5eb6c2786"
+ },
+ "apps--prismatic_claude": {
+  "svg": "b51d1914c9f8c79c",
+  "png": "88b1d57b71f1b03b"
+ },
+ "apps--prismatic_compliance": {
+  "svg": "777657bdb4a74f18",
+  "png": "d0016ae1e13ae3c0"
+ },
+ "apps--prismatic_conversations": {
+  "svg": "3bbfceec5c1798a5",
+  "png": "38e903d39add3f61"
+ },
+ "apps--prismatic_core": {
+  "svg": "720d7bcc5c70c59b",
+  "png": "3b47ed7e324a0ba6"
+ },
+ "apps--prismatic_crawler": {
+  "svg": "f92f5edd26749968",
+  "png": "ee78b23154e940a8"
+ },
+ "apps--prismatic_crawler_core": {
+  "svg": "2a4ca24985fa532f",
+  "png": "667d549a08fb3934"
+ },
+ "apps--prismatic_credo": {
+  "svg": "f81f2da69cb39a66",
+  "png": "7e2c23b644c98eb3"
+ },
+ "apps--prismatic_czech_autocrawler": {
+  "svg": "94458a0a4557d6ba",
+  "png": "99adcf370e84db8e"
+ },
+ "apps--prismatic_czech_courts": {
+  "svg": "bd229af8937572d1",
+  "png": "80ef7806aca875d1"
+ },
+ "apps--prismatic_dd": {
+  "svg": "db6b3a6d0eccf6c8",
+  "png": "a3f5b2b71c2590ed"
+ },
+ "apps--prismatic_deduction": {
+  "svg": "ada9d8a29195e64a",
+  "png": "f5cc6a359bad5703"
+ },
+ "apps--prismatic_detection_engine": {
+  "svg": "13bdc772028dfb7e",
+  "png": "cac38bb826953040"
+ },
+ "apps--prismatic_dev": {
+  "svg": "890c4eefeaf43de4",
+  "png": "d4f0b2d4432c25ff"
+ },
+ "apps--prismatic_embodiment": {
+  "svg": "5c2a64b3c880713b",
+  "png": "4440532dd72b8c9d"
+ },
+ "apps--prismatic_flatzone": {
+  "svg": "e8e68cfbc20d11c5",
+  "png": "c59cd0f36dc30036"
+ },
+ "apps--prismatic_hawkeye": {
+  "svg": "354bcb5556b26130",
+  "png": "add92d7133a7b96d"
+ },
+ "apps--prismatic_hawkeye_web": {
+  "svg": "7ae33c578c73c2c9",
+  "png": "525e7ced6e1377eb"
+ },
+ "apps--prismatic_health": {
+  "svg": "3e914dfb72979115",
+  "png": "f3abf4d3e3c3fa07"
+ },
+ "apps--prismatic_hydra": {
+  "svg": "6d50d79eeb5ca9b3",
+  "png": "e24807367cb98339"
+ },
+ "apps--prismatic_intelligence": {
+  "svg": "085e0a41961275a9",
+  "png": "8d3ec7e5ba433287"
+ },
+ "apps--prismatic_intelligence_fusion": {
+  "svg": "0690bc3e788d1e52",
+  "png": "db8aeecbc5865d91"
+ },
+ "apps--prismatic_ir_pvm": {
+  "svg": "3c0f2585e4903035",
+  "png": "a6eaaf30854d98c5"
+ },
+ "apps--prismatic_ir_pvm_web": {
+  "svg": "b3cddfc749f23cd9",
+  "png": "47a2d45715d51d46"
+ },
+ "apps--prismatic_isds": {
+  "svg": "c0ecd141fb41b355",
+  "png": "86208371c360fedd"
+ },
+ "apps--prismatic_issue_intel": {
+  "svg": "b6cf2337ac730b31",
+  "png": "565b4ac8a1307e0a"
+ },
+ "apps--prismatic_kernel": {
+  "svg": "06f2b51378394b81",
+  "png": "a834cdaae55f8623"
+ },
+ "apps--prismatic_labs": {
+  "svg": "59ce24804f529300",
+  "png": "008f23a4266637b7"
+ },
+ "apps--prismatic_lean": {
+  "svg": "625bc6418bac8272",
+  "png": "1662f0abe487a425"
+ },
+ "apps--prismatic_logic_prolog": {
+  "svg": "e7114134c0e3fe6e",
+  "png": "79623112862af8e1"
+ },
+ "apps--prismatic_manipulation": {
+  "svg": "9ed14852357fbd3b",
+  "png": "0ef65b90def60490"
+ },
+ "apps--prismatic_mcp": {
+  "svg": "ef5f8b725d58c44e",
+  "png": "3509b312f7720831"
+ },
+ "apps--prismatic_meta_registry": {
+  "svg": "993136457cdd8b89",
+  "png": "1d879c6f539067da"
+ },
+ "apps--prismatic_monte_carlo": {
+  "svg": "f6484ddbd67103a0",
+  "png": "87f97f7d3c219402"
+ },
+ "apps--prismatic_mycelial_nx": {
+  "svg": "30c8f8cef9a60169",
+  "png": "0dbc110d1e81d530"
+ },
+ "apps--prismatic_nabla": {
+  "svg": "7b64069146eda05e",
+  "png": "e35ad345b01ca0dc"
+ },
+ "apps--prismatic_nexus": {
+  "svg": "d604bd01a20004f8",
+  "png": "0a52a84d8c07061a"
+ },
+ "apps--prismatic_ollama": {
+  "svg": "ebd3b6fc72e6bb3d",
+  "png": "c5e41f0c43c3366d"
+ },
+ "apps--prismatic_osint_business_financial": {
+  "svg": "52b85c2c5416d6b9",
+  "png": "ceea49fd975a3a3e"
+ },
+ "apps--prismatic_osint_core": {
+  "svg": "0ac49bbe65420e8c",
+  "png": "fe4222adf801214f"
+ },
+ "apps--prismatic_osint_czech_legal": {
+  "svg": "71393b9bbe1a1275",
+  "png": "2f11f7e019c66221"
+ },
+ "apps--prismatic_osint_eu_institutions": {
+  "svg": "8679a4ec36b1eed9",
+  "png": "343a0eca46ad813a"
+ },
+ "apps--prismatic_osint_network": {
+  "svg": "149535b569a906e6",
+  "png": "a4bf7d147ebf48a9"
+ },
+ "apps--prismatic_osint_social_media": {
+  "svg": "4f7dd090eb2c38c1",
+  "png": "8739217282d9aa52"
+ },
+ "apps--prismatic_osint_sources": {
+  "svg": "19d1c519809da646",
+  "png": "585aa17390411db9"
+ },
+ "apps--prismatic_patterns": {
+  "svg": "10685525caeb17d6",
+  "png": "22106ea7f7b21179"
+ },
+ "apps--prismatic_perimeter": {
+  "svg": "14faad9a2222efae",
+  "png": "49fedb2d2d2ba24f"
+ },
+ "apps--prismatic_perimeter_core": {
+  "svg": "13f74beca7468d61",
+  "png": "0a90f5614b73050a"
+ },
+ "apps--prismatic_perimeter_web": {
+  "svg": "6e5c26496af08da7",
+  "png": "a72db060e4de19d9"
+ },
+ "apps--prismatic_power_graph": {
+  "svg": "32191d6c7634ee14",
+  "png": "abeba5d050f26935"
+ },
+ "apps--prismatic_presales": {
+  "svg": "804be561398e4ba2",
+  "png": "e55d50165e3203d2"
+ },
+ "apps--prismatic_prisc": {
+  "svg": "874f3fd4b1f78a20",
+  "png": "6fbe4158945992ed"
+ },
+ "apps--prismatic_property_intelligence": {
+  "svg": "8c358f4cce607313",
+  "png": "89e30901d79e15b7"
+ },
+ "apps--prismatic_quality_intelligence": {
+  "svg": "c8e5cece4df26ff0",
+  "png": "a8cdf026eef1cd16"
+ },
+ "apps--prismatic_quantum_security": {
+  "svg": "d7cea8815454f654",
+  "png": "b7dfdf57b33f85b7"
+ },
+ "apps--prismatic_re_sources": {
+  "svg": "225fb5912f88c4c4",
+  "png": "7dfc33faf17cfcb7"
+ },
+ "apps--prismatic_resilience": {
+  "svg": "09b8996cb259a49d",
+  "png": "b59b296ef04dc947"
+ },
+ "apps--prismatic_safety": {
+  "svg": "c6b328b0b0bc45a5",
+  "png": "7a0d85b7e491a5ea"
+ },
+ "apps--prismatic_simulation": {
+  "svg": "bc5b3c337e94fcb2",
+  "png": "f3f883a46c7c270e"
+ },
+ "apps--prismatic_storage": {
+  "svg": "19302e233375615a",
+  "png": "25161c96cce6fba3"
+ },
+ "apps--prismatic_storage_core": {
+  "svg": "b78765324f7de08f",
+  "png": "1b2c1edc14a8e35a"
+ },
+ "apps--prismatic_storage_duckdb": {
+  "svg": "98dc760bda6060ac",
+  "png": "427d8fbebfa2010e"
+ },
+ "apps--prismatic_storage_ecto": {
+  "svg": "c9aa590b31ccddc2",
+  "png": "77ecfcc428b08366"
+ },
+ "apps--prismatic_storage_ets": {
+  "svg": "d91ef3ec0e470e7e",
+  "png": "d4182dcbe1338358"
+ },
+ "apps--prismatic_storage_kuzudb": {
+  "svg": "ddc5b7595cef6fb6",
+  "png": "352b03b2a643d8a7"
+ },
+ "apps--prismatic_storage_meilisearch": {
+  "svg": "6b06c51968f7d961",
+  "png": "4e173464f18ea96f"
+ },
+ "apps--prismatic_storage_redis": {
+  "svg": "b1f9dee21c8b5ac3",
+  "png": "c822e2103ffc54a9"
+ },
+ "apps--prismatic_supervisor": {
+  "svg": "dc33f30248a3cdb0",
+  "png": "f5fe17435d9bbc26"
+ },
+ "apps--prismatic_system": {
+  "svg": "62d6c21b2878e961",
+  "png": "8feb157756adec3e"
+ },
+ "apps--prismatic_telemetry": {
+  "svg": "875003facdc5391e",
+  "png": "3b74bf30d4fc50df"
+ },
+ "apps--prismatic_tooling": {
+  "svg": "bef7985dcf74e46f",
+  "png": "7f38172694c203fb"
+ },
+ "apps--prismatic_tracking": {
+  "svg": "5143be4197bea9e3",
+  "png": "a3af636d4bfdcd4c"
+ },
+ "apps--prismatic_transcendence": {
+  "svg": "e97fa1a7cb68c060",
+  "png": "46a543d2147dc499"
+ },
+ "apps--prismatic_visitor_intelligence": {
+  "svg": "c92441964ebcd997",
+  "png": "d370c8046b3c9f82"
+ },
+ "apps--prismatic_web": {
+  "svg": "74f11d1710507283",
+  "png": "cc7c86d5c496eb3d"
+ },
+ "architecture": {
+  "svg": "3f5236c5d1f489e9",
+  "png": "e8edc69009988a03"
+ },
+ "doctrine": {
+  "svg": "39a7ef1d296d37a2",
+  "png": "04d9b6aaf386db0e"
+ },
+ "doctrine--3nl": {
+  "svg": "3cc8fbebe2983cea",
+  "png": "3a32b5bfde7947b0"
+ },
+ "doctrine--burl": {
+  "svg": "6249bd158370bc54",
+  "png": "6834a34a5101b374"
+ },
+ "doctrine--cdup": {
+  "svg": "ae1d9e6956e2d0cb",
+  "png": "aea7e593212c879e"
+ },
+ "doctrine--deps": {
+  "svg": "a4ee49e0ed72d152",
+  "png": "ba7da9af1a91ab50"
+ },
+ "doctrine--docs": {
+  "svg": "050eea3429e05029",
+  "png": "9286b6cb5d98a5e2"
+ },
+ "doctrine--fast": {
+  "svg": "e84d0bafbb6f67ee",
+  "png": "41b48f7ca7227b29"
+ },
+ "doctrine--fllm": {
+  "svg": "bcaaec1f3a263606",
+  "png": "2d5f6712faa26750"
+ },
+ "doctrine--gitl": {
+  "svg": "ae67a35320d04531",
+  "png": "45f9f780da66ca2f"
+ },
+ "doctrine--hygiene": {
+  "svg": "45e1f4dcf237a8a4",
+  "png": "8767929ce99331fd"
+ },
+ "doctrine--know": {
+  "svg": "c1fee1191c77d12a",
+  "png": "ff81b9ddf1d48ae7"
+ },
+ "doctrine--m5m": {
+  "svg": "7714f0d907b412b0",
+  "png": "b5ecd6e3791e821e"
+ },
+ "doctrine--nclb": {
+  "svg": "9469377dbe9963e8",
+  "png": "96f6f20a78bf1fbb"
+ },
+ "doctrine--nllb": {
+  "svg": "90cee2aa8540c2f7",
+  "png": "a02771e6cd334b28"
+ },
+ "doctrine--nmnd": {
+  "svg": "d742223cf5ca3eb6",
+  "png": "1799957d7199436c"
+ },
+ "doctrine--nwb": {
+  "svg": "5908fcec6d61c372",
+  "png": "5eee5df9b60a4f9a"
+ },
+ "doctrine--otel": {
+  "svg": "cc536afa6b26a867",
+  "png": "67c0d0582d56febf"
+ },
+ "doctrine--perf": {
+  "svg": "cca34ef50d823051",
+  "png": "75a92929a2564a26"
+ },
+ "doctrine--rdme": {
+  "svg": "d325a543694a38f5",
+  "png": "46dd0c6929524730"
+ },
+ "doctrine--sctx": {
+  "svg": "cff18b21c874deaa",
+  "png": "aed0c7d5152b1b18"
+ },
+ "doctrine--seal": {
+  "svg": "3f3a4cb97e9c4a63",
+  "png": "a7b1a5c0b67f39d9"
+ },
+ "doctrine--tach": {
+  "svg": "9875955c77987da1",
+  "png": "a941da6104a72f36"
+ },
+ "doctrine--team": {
+  "svg": "4feb0c0d60ba5075",
+  "png": "fbc346db9d0bc797"
+ },
+ "doctrine--zero": {
+  "svg": "3ff364bccdf43b0c",
+  "png": "963efac403946bb4"
+ },
+ "domains": {
+  "svg": "8bbe2221f8eec9ae",
+  "png": "9d0812a24696efa8"
+ },
+ "domains--agents": {
+  "svg": "39a8e8446f340068",
+  "png": "ac0ab57ae9548238"
+ },
+ "domains--ai-safety": {
+  "svg": "92bb72e28f629057",
+  "png": "c3b46ce3ea537e37"
+ },
+ "domains--due-diligence": {
+  "svg": "a9f079c8599b716a",
+  "png": "34efb9cdd690c75e"
+ },
+ "domains--experience": {
+  "svg": "2ac7e2cb501cde2d",
+  "png": "a4474dc596f2d42e"
+ },
+ "domains--ir-pvm": {
+  "svg": "77448f22f6eadafb",
+  "png": "8d0240fe7402c3d9"
+ },
+ "domains--osint": {
+  "svg": "0b28af2882e73f56",
+  "png": "d371eded663fdd1d"
+ },
+ "domains--perimeter": {
+  "svg": "6b15eec9c6a63f63",
+  "png": "e305ca9349de881b"
+ },
+ "domains--platform": {
+  "svg": "97e6f4ec991adb4e",
+  "png": "c2f299a639b6253b"
+ },
+ "domains--reasoning": {
+  "svg": "dbc283929679c92e",
+  "png": "7693ccca3def7a27"
+ },
+ "domains--storage": {
+  "svg": "b91650b9d5e297d8",
+  "png": "d573ad2cd7f1afdf"
+ },
+ "domains--tooling": {
+  "svg": "3dc0bd0c25af4d86",
+  "png": "bc4cdb166782dd81"
+ },
+ "governance": {
+  "svg": "34f6e3ec661ebc04",
+  "png": "3c61982625fc2aed"
+ },
+ "governance--rule-majordomus-adr-integrity": {
+  "svg": "f2fbc25cd8febaa7",
+  "png": "697f2356c9152a22"
+ },
+ "governance--rule-majordomus-ai-layout-integrity": {
+  "svg": "21038fed92505c81",
+  "png": "241becbfbe7718e5"
+ },
+ "governance--rule-majordomus-blocker-resolution": {
+  "svg": "5f9ab5f1671e57c2",
+  "png": "ef48c5cf657ce6b5"
+ },
+ "governance--rule-majordomus-bootstrap-integrity": {
+  "svg": "33b30b828f158d65",
+  "png": "e0a4da434e843ee5"
+ },
+ "governance--rule-majordomus-candidates-reviewed": {
+  "svg": "51cd18fa225525d4",
+  "png": "ef4b2567b2f9ac53"
+ },
+ "governance--rule-majordomus-catalogue-integrity": {
+  "svg": "dff5948de0a75727",
+  "png": "c416281c2fdd015e"
+ },
+ "governance--rule-majordomus-checkpoint-freshness": {
+  "svg": "7bdb1baff09eb1d9",
+  "png": "a16299996aa68690"
+ },
+ "governance--rule-majordomus-command-coverage": {
+  "svg": "636e02f3c175afeb",
+  "png": "f9ff0cfdebd85a2a"
+ },
+ "governance--rule-majordomus-command-surface": {
+  "svg": "12dd96634bb39fdd",
+  "png": "baf9263661bbc8d4"
+ },
+ "governance--rule-majordomus-completion-gates": {
+  "svg": "851231865d51b041",
+  "png": "9eba64ae2f9370f5"
+ },
+ "governance--rule-majordomus-context-budget": {
+  "svg": "d85a90e69ebc5203",
+  "png": "9905e39288be26a9"
+ },
+ "governance--rule-majordomus-context-integrity": {
+  "svg": "6d7287dd2f38434d",
+  "png": "461c86b96db3c178"
+ },
+ "governance--rule-majordomus-dag-integrity": {
+  "svg": "384fd31aab7b89a0",
+  "png": "5b3a67c1a455569c"
+ },
+ "governance--rule-majordomus-decision-records": {
+  "svg": "53adec53d36c0659",
+  "png": "0c0feaa443b78fd1"
+ },
+ "governance--rule-majordomus-decision-threshold": {
+  "svg": "56f32f0078fd9cfa",
+  "png": "1b38328790e1096f"
+ },
+ "governance--rule-majordomus-define-done-first": {
+  "svg": "f3cdbd9b1e3fdc5a",
+  "png": "a2891450bb45f907"
+ },
+ "governance--rule-majordomus-deployment-contract": {
+  "svg": "ee2d6deea3c97c85",
+  "png": "aa256627f3191b72"
+ },
+ "governance--rule-majordomus-depth-is-not-verbosity": {
+  "svg": "03f941c7938f8b39",
+  "png": "0a6108f849971a0e"
+ },
+ "governance--rule-majordomus-doctrine-wiring-integrity": {
+  "svg": "d2bd9f56bbbbf969",
+  "png": "ca984c77566069b3"
+ },
+ "governance--rule-majordomus-enforcement-wiring": {
+  "svg": "e1f96c6c1634c029",
+  "png": "67d83fa816897afd"
+ },
+ "governance--rule-majordomus-externalise-decisions": {
+  "svg": "8b4b8d1ad3a54c49",
+  "png": "05534a6a6bf96b30"
+ },
+ "governance--rule-majordomus-handover-integrity": {
+  "svg": "9a18a8b62cd7670d",
+  "png": "d2dfd1cf6bfc0696"
+ },
+ "governance--rule-majordomus-handovers-carry-state": {
+  "svg": "06642e9f3b9c7062",
+  "png": "a0cf4978da7ba82e"
+ },
+ "governance--rule-majordomus-isolated-parallelism": {
+  "svg": "c270d2df1faeb615",
+  "png": "2b5bc54314bb2cdf"
+ },
+ "governance--rule-majordomus-justified-escalation": {
+  "svg": "62f62e8e814a831d",
+  "png": "acc4ac7c83362f9c"
+ },
+ "governance--rule-majordomus-knowledge-graph": {
+  "svg": "0b05fc0c778c3260",
+  "png": "6a0e47b0054c2b97"
+ },
+ "governance--rule-majordomus-knowledge-integrity": {
+  "svg": "b776f02c82dba62a",
+  "png": "3273138ca7482389"
+ },
+ "governance--rule-majordomus-knowledge-observed": {
+  "svg": "384f07cc8209d94e",
+  "png": "5889c03d61a5daa6"
+ },
+ "governance--rule-majordomus-layout-integrity": {
+  "svg": "cb6383e2063b15e1",
+  "png": "5b6aaf8dfe343e08"
+ },
+ "governance--rule-majordomus-ledger-integrity": {
+  "svg": "6f2744211eee49ae",
+  "png": "4553dce7a738e23e"
+ },
+ "governance--rule-majordomus-lifecycle-observed": {
+  "svg": "c7d62d86b27a8df9",
+  "png": "184194f76197a8a8"
+ },
+ "governance--rule-majordomus-minimum-sufficient-context": {
+  "svg": "2d1632471ddcacd6",
+  "png": "957cbc77b8b2131c"
+ },
+ "governance--rule-majordomus-note-integrity": {
+  "svg": "bc0d54a9c4ffd3be",
+  "png": "93987c797c280301"
+ },
+ "governance--rule-majordomus-obligation-closure": {
+  "svg": "ff6ac9dca929a2c3",
+  "png": "3fe18682faada003"
+ },
+ "governance--rule-majordomus-one-worker-one-scope": {
+  "svg": "33ef3e1aee383ab7",
+  "png": "72601cce349a6770"
+ },
+ "governance--rule-majordomus-policy-completeness": {
+  "svg": "449a9c47310087f6",
+  "png": "cb1b110b6db9a5ca"
+ },
+ "governance--rule-majordomus-policy-integrity": {
+  "svg": "2633a719e0a5b9bd",
+  "png": "0e80402dcc4ef18e"
+ },
+ "governance--rule-majordomus-profile-requirements": {
+  "svg": "015e9fbe52085288",
+  "png": "bab5cd0a52e4e527"
+ },
+ "governance--rule-majordomus-project-integrity": {
+  "svg": "86d216ab7e8473ca",
+  "png": "31a6cec8f85edf1b"
+ },
+ "governance--rule-majordomus-projection-integrity": {
+  "svg": "000f738309229d97",
+  "png": "05c91582ff193f4e"
+ },
+ "governance--rule-majordomus-prompt-capture": {
+  "svg": "c0f62f0dc3a580d4",
+  "png": "43f7cc6d479775f2"
+ },
+ "governance--rule-majordomus-prompt-continuity": {
+  "svg": "262a519a07478bb4",
+  "png": "d00326206e1773ca"
+ },
+ "governance--rule-majordomus-prompt-integrity": {
+  "svg": "81ead978bede77a7",
+  "png": "82a5da3a135b1be3"
+ },
+ "governance--rule-majordomus-publication-currency": {
+  "svg": "896d0a8ae9d9d5c6",
+  "png": "300f9afe82de538d"
+ },
+ "governance--rule-majordomus-questions-store-integrity": {
+  "svg": "0d448acc6280cd66",
+  "png": "e7bcd01372d5ba80"
+ },
+ "governance--rule-majordomus-record-changed-files": {
+  "svg": "e6ad3271736c3f74",
+  "png": "1ef986f84966ea6a"
+ },
+ "governance--rule-majordomus-retention-caps": {
+  "svg": "c339c15a56568c65",
+  "png": "6d0f96c6e4a64c81"
+ },
+ "governance--rule-majordomus-roadmap-integrity": {
+  "svg": "e88316b1206f18fe",
+  "png": "fe309871652c3f51"
+ },
+ "governance--rule-majordomus-rule-package-integrity": {
+  "svg": "34933d826daed95b",
+  "png": "45f9cd1f0e3d3976"
+ },
+ "governance--rule-majordomus-schema-integrity": {
+  "svg": "fdf75cea273448e7",
+  "png": "1e3973f951db7b2c"
+ },
+ "governance--rule-majordomus-scope-integrity": {
+  "svg": "0ca0ddc3a1de7c18",
+  "png": "96502019bccf0823"
+ },
+ "governance--rule-majordomus-session-lifecycle": {
+  "svg": "1d2ed08fb49f7668",
+  "png": "816d52c5d700c631"
+ },
+ "governance--rule-majordomus-session-records": {
+  "svg": "970f9be9ac995c2c",
+  "png": "f19b64a09492a6ff"
+ },
+ "governance--rule-majordomus-sessions-are-workers": {
+  "svg": "487f8fdc260058b1",
+  "png": "5c1d823eba575d28"
+ },
+ "governance--rule-majordomus-skill-integrity": {
+  "svg": "d081ba70b0128615",
+  "png": "f4dccaf6f5d508dd"
+ },
+ "governance--rule-majordomus-state-consistency": {
+  "svg": "cbdb6dfa3406bb52",
+  "png": "2948b672a77ac5e0"
+ },
+ "governance--rule-majordomus-task-continuity": {
+  "svg": "4cbcc5fcb35349c7",
+  "png": "e736bf04f9137d1c"
+ },
+ "governance--rule-majordomus-task-on-the-mesh": {
+  "svg": "251e21641684e6d4",
+  "png": "c60803d0253177c9"
+ },
+ "governance--rule-majordomus-use-case-coverage": {
+  "svg": "482885a8a240c932",
+  "png": "27ccab3f2dee9de7"
+ },
+ "governance--rule-majordomus-verification-integrity": {
+  "svg": "8186e23ca77ceee3",
+  "png": "e32e1ab8629d1444"
+ },
+ "governance--rule-majordomus-verify-outcomes": {
+  "svg": "ec6b20ecaa25fda4",
+  "png": "00f8453a4e2add39"
+ },
+ "governance--rule-project-mesh-consulted-every-step": {
+  "svg": "e1f76b1a9554a876",
+  "png": "fa90f39a8b320fa8"
+ },
+ "governance--rule-project-overlap-settled-by-peers": {
+  "svg": "bbe99126d6014398",
+  "png": "8e9406629c9eca89"
+ },
+ "governance--rule-project-research-evidence": {
+  "svg": "ec1a8fe4e90787c6",
+  "png": "6f685f5e92be4f7d"
+ },
+ "governance--rule-project-task-in-own-checkout": {
+  "svg": "88e1490710584048",
+  "png": "5d8d8d5467b79ce7"
+ },
+ "governance--rule-project-tests-leave-the-tree-clean": {
+  "svg": "f8ec7ac0c3caef55",
+  "png": "55ad09d6fd2e3c23"
+ },
+ "governance--workflow-continuity": {
+  "svg": "363d8cf1a74d2e2e",
+  "png": "0101acf6a3fd7d44"
+ },
+ "governance--workflow-large-task": {
+  "svg": "cf5972172ba337fa",
+  "png": "294dccc0d39b14cd"
+ },
+ "governance--workflow-mesh-coordination": {
+  "svg": "415b8eec35b5059e",
+  "png": "19ed2670aa94cb7d"
+ },
+ "governance--workflow-peer-overlap": {
+  "svg": "1a81ad82e55b8dc1",
+  "png": "1fc1521f6b520171"
+ },
+ "governance--workflow-plan": {
+  "svg": "865e74d684a29b12",
+  "png": "edb986f9d595ae2f"
+ },
+ "governance--workflow-task-lifecycle": {
+  "svg": "e4aa01f5ff1e833a",
+  "png": "6aaa7e203ce6c1d5"
+ },
+ "governance--workflow-use-cases": {
+  "svg": "f8b8418eed0bffc7",
+  "png": "82b43158a68409a2"
+ },
+ "index": {
+  "svg": "54b63d6eac1d2773",
+  "png": "958cc26aa2d8e51a"
+ }
+}

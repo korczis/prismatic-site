@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set g = load_data(path="data/gates.toml") %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  {% <card> %}
+    {{ <card_head title="From the repository to a public page" id="pipeline-title" lead="Four steps, each a script in this site's repository." /> }}
+    <ol class="relative border-s border-gray-200 dark:border-gray-700">
+      {%- for s in [
+        ["Mine", "scripts/mine.mjs reads the platform's repository at one commit through git plumbing, never a working tree. It counts files, lines and modules, reads the applications' READMEs and mix.exs, the decision records, the doctrine and the .ai/ layer, and only the dates and conventional types of commits. It never opens cases/, garden/ or data/."],
+        ["Guard", "Every sentence it keeps passes a guard first: no name from the denylist of clients and subjects (kept outside every repository), no e-mail or IP address, no eight-digit company id, no local path or private host. A sentence that fails is dropped whole; at commit " ~ p.source.short ~ " the guard dropped " ~ p.redacted ~ "."],
+        ["Derive", "scripts/derive.mjs turns data/platform.json into every page, the visuals' data, the search index, site.json and llms.txt. Groupings and the domains' summaries are the only words written by hand (data/domains.toml)."],
+        ["Gate and publish", "The gates below run on every change and before every deployment; GitHub Pages serves the result. Majordomus supervises the repository, as it supervises the platform."]
+      ] %}
+      <li class="mb-8 ms-6 last:mb-0">
+        <span class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-primary-100 text-xs font-bold text-primary-800 ring-8 ring-white dark:bg-primary-900 dark:text-primary-300 dark:ring-gray-800">{{ loop.index }}</span>
+        <h3 class="mb-1 text-lg font-semibold text-gray-900 dark:text-white">{{ s[0] }}</h3>
+        <p class="text-base text-gray-600 dark:text-gray-400">{{ s[1] }}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+  {% </card> %}
+  {% <card> %}
+    {{ <card_head title={"The gates (" ~ (g.gate | length) ~ ")"} id="gates-title" lead="From data/gates.toml, the list scripts/gates.mjs runs; local gates need what CI cannot have and say so when skipped." /> }}
+    <div class="overflow-x-auto"><table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+      <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300"><tr><th scope="col" class="px-4 py-3">Gate</th><th scope="col" class="px-4 py-3">What it refuses</th><th scope="col" class="px-4 py-3">Runs</th></tr></thead>
+      <tbody>{% for x in g.gate %}<tr class="border-b border-gray-200 dark:border-gray-700"><th scope="row" class="px-4 py-2 font-mono font-medium text-gray-900 dark:text-white">{{ x.id }}</th><td class="px-4 py-2">{{ x.what }}</td><td class="px-4 py-2">{% if x.where == "all" %}{{ <badge label="Local and CI" tone="green" /> }}{% else %}{{ <badge label="Local" tone="yellow" /> }}{% endif %}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  {% </card> %}
+  <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+    {{ <link_card href={get_url(path="site.json")} eyebrow="Data" title="site.json" note="Every fact on the site and every page's address, as JSON." /> }}
+    {{ <link_card href={get_url(path="llms.txt")} eyebrow="For language models" title="llms.txt" note="The site in the llms.txt format; llms-full.txt carries every page." /> }}
+    {{ <link_card href={get_url(path="atom.xml")} eyebrow="Feed" title="Decisions feed" note="Architecture decisions, newest first (Atom)." /> }}
+    {{ <link_card href={config.extra.repo_url} eyebrow="Source" title="The site's repository" note="The miner, the generators, the templates and the gates, on GitHub." /> }}
+  </div>
+</div>
+{% endblock content %}

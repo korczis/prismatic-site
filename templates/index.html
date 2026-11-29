@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{#- The landing page: what Prismatic is, measured; its domains; how it is built and governed.
+    Every number comes from data/platform.json (scripts/mine.mjs) at the commit the footer names. -#}
+{% block viz %}{% set kinds = ["treemap", "activity"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set t = p.totals %}
+<div class="px-4 pt-6">
+  <section class="relative overflow-hidden rounded-lg bg-white shadow-sm dark:bg-gray-800" aria-labelledby="hero-title">
+    <div class="grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:p-10">
+      <div class="lg:col-span-7">
+        <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-primary-100 px-3 py-1 text-xs font-medium text-primary-800 dark:bg-primary-900 dark:text-primary-300">{{ <icon name="layers" class="h-4 w-4" /> }}Elixir/OTP umbrella · Phoenix LiveView · {{ t.apps }} applications</p>
+        <h1 id="hero-title" class="mb-4 text-3xl font-extrabold leading-tight tracking-tight text-gray-900 dark:text-white sm:text-4xl xl:text-5xl">Due diligence and OSINT you can check, as one platform.</h1>
+        <p class="mb-6 max-w-2xl text-lg text-gray-600 dark:text-gray-400">{{ config.description }}</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="{{ config.base_url }}/architecture/" class="inline-flex items-center rounded-lg bg-primary-700 px-5 py-3 text-base font-medium text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">Explore the architecture{{ <icon name="arrow-right" class="ms-2 h-5 w-5" /> }}</a>
+          <a href="{{ config.base_url }}/apps/" class="inline-flex items-center rounded-lg border border-gray-300 bg-white px-5 py-3 text-base font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">Browse the applications</a>
+        </div>
+      </div>
+      <ul class="grid grid-cols-2 gap-4 self-center lg:col-span-5" aria-label="Measured at commit {{ p.source.short }}">
+        {%- for kv in [["Applications", t.apps, "/apps/"], ["Modules", t.modules, "/apps/"], ["Decisions", t.adrs, "/adrs/"], ["Doctrine pillars", t.pillars, "/doctrine/"]] %}
+        <li><a href="{{ config.base_url }}{{ kv[2] }}" class="block rounded-lg border border-gray-200 p-4 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
+          <span class="block text-sm text-gray-600 dark:text-gray-400">{{ kv[0] }}</span>
+          <span class="mt-1 block text-3xl font-bold tabular-nums text-gray-900 dark:text-white">{{ kv[1] | num_format }}</span>
+        </a></li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+
+  <section class="mt-4" aria-labelledby="measures-title">
+    <h2 id="measures-title" class="sr-only">Measured at commit {{ p.source.short }}</h2>
+    <div class="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-6">
+      {{ <stat value={t.lib_lines | num_format} label="Lines of library code" icon="code" href={config.base_url ~ "/apps/"} note="Elixir under apps/*/lib" /> }}
+      {{ <stat value={t.test_files | num_format} label="Test files" icon="check" href={config.base_url ~ "/apps/"} note="*_test.exs across the tree" /> }}
+      {{ <stat value={t.live_views | num_format} label="LiveView modules" icon="window" href={config.base_url ~ "/domains/experience/"} note="use … :live_view" /> }}
+      {{ <stat value={t.gen_servers | num_format} label="GenServers" icon="cpu" href={config.base_url ~ "/architecture/"} note="use GenServer" /> }}
+      {{ <stat value={t.mix_tasks | num_format} label="Mix tasks" icon="wrench" href={config.base_url ~ "/domains/tooling/"} note="lib/mix/tasks" /> }}
+      {{ <stat value={t.commits | num_format} label="Commits" icon="graph" href={config.base_url ~ "/activity/"} note={(t.merges | num_format) ~ " merges"} /> }}
+    </div>
+  </section>
+
+  <section class="mt-4" aria-labelledby="domains-title">
+    {% <card> %}
+      {{ <card_head title={(p.domains | length) ~ " domains, one umbrella"} id="domains-title" lead="Every application belongs to exactly one domain; the counts are measured, the groupings are written by hand in data/domains.toml." action="All domains" href={config.base_url ~ "/domains/"} /> }}
+      <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+        {%- for d in p.domains %}
+        {%- set mods = 0 %}
+        <a href="{{ config.base_url }}/domains/{{ d.id }}/" class="group flex gap-4 rounded-lg border border-gray-200 p-4 hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
+          <span class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={d.icon} class="h-5 w-5" /> }}</span>
+          <span class="min-w-0">
+            <span class="flex items-center gap-2 font-semibold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-400">{{ d.name }}<span class="rounded-full bg-gray-100 px-2 text-xs font-medium tabular-nums text-gray-800 dark:bg-gray-700 dark:text-gray-300">{{ d.apps | length }}</span></span>
+            <span class="mt-1 line-clamp-2 block text-sm text-gray-600 dark:text-gray-400">{{ d.summary }}</span>
+          </span>
+        </a>
+        {%- endfor %}
+      </div>
+    {% </card> %}
+  </section>
+
+  <div class="mt-4 grid gap-4 xl:grid-cols-2">
+    {{ <viz id="size" kind="treemap" label="Where the code is" caption="Every application sized by a measure you choose, inside its domain. Click a domain to zoom in, an application to open it." height="440" src="data/graph.json" /> }}
+    {{ <viz id="pulse" kind="activity" label="Week by week" caption="Commits and merges per week from the commit log; drag the slider to change the range." height="440" src="data/activity.json" /> }}
+  </div>
+
+  <div class="mt-4 grid gap-4 xl:grid-cols-3">
+    {% <card> %}
+      {{ <card_head title="Doctrine" id="doctrine-title" lead="The pillars the repository's contract names, each described from its own sources." action="All pillars" href={config.base_url ~ "/doctrine/"} /> }}
+      <ul class="flex flex-wrap gap-2">
+        {%- for x in p.pillars %}
+        <li><a href="{{ config.base_url }}/doctrine/{{ x.id }}/" class="inline-flex items-center rounded-lg border border-gray-200 bg-gray-50 px-3 py-1.5 font-mono text-sm font-medium text-gray-900 hover:border-primary-300 hover:bg-primary-50 hover:text-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600 dark:focus:ring-primary-800"{% if x.expansion %} title="{{ x.expansion }}"{% endif %}>{{ x.code }}</a></li>
+        {%- endfor %}
+      </ul>
+    {% </card> %}
+    {% <card> %}
+      {{ <card_head title="Latest decisions" id="adrs-title" lead="Architecture decision records, newest first." action="All decisions" href={config.base_url ~ "/adrs/"} /> }}
+      <ul class="divide-y divide-gray-200 dark:divide-gray-700">
+        {%- set v = load_data(path="data/views.json") %}{% for a in v.recent %}
+        <li class="py-3 first:pt-0 last:pb-0">
+          <a href="{{ config.base_url }}/adrs/{{ a.id }}/" class="block font-medium text-gray-900 hover:text-primary-700 dark:text-white dark:hover:text-primary-400">ADR {{ a.number }}: {{ a.title }}</a>
+          <span class="mt-1 flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400">{{ <status value={a.status} /> }}<time datetime="{{ a.date }}">{{ a.date | date(format="%-d %b %Y") }}</time></span>
+        </li>
+        {%- endfor %}
+      </ul>
+    {% </card> %}
+    {% <card> %}
+      {{ <card_head title="Governance" id="gov-title" lead="Majordomus supervises every worker, human or AI, through rules and workflows in the repository's .ai/ layer." action="The layer" href={config.base_url ~ "/governance/"} /> }}
+      {%- set blocking = v.blocking %}
+      <dl class="grid grid-cols-2 gap-4">
+        <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700"><dt class="text-sm text-gray-600 dark:text-gray-400">Rules</dt><dd class="text-2xl font-bold tabular-nums">{{ t.rules }}</dd></div>
+        <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700"><dt class="text-sm text-gray-600 dark:text-gray-400">Blocking</dt><dd class="text-2xl font-bold tabular-nums">{{ blocking }}</dd></div>
+        <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700"><dt class="text-sm text-gray-600 dark:text-gray-400">Workflows</dt><dd class="text-2xl font-bold tabular-nums">{{ t.workflows }}</dd></div>
+        <div class="rounded-lg border border-gray-200 p-4 dark:border-gray-700"><dt class="text-sm text-gray-600 dark:text-gray-400">Claude skills</dt><dd class="text-2xl font-bold tabular-nums">{{ t.claude_skills }}</dd></div>
+      </dl>
+    {% </card> %}
+  </div>
+</div>
+{% endblock content %}

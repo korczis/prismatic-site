@@ -1,0 +1,1525 @@
+# Prismatic
+
+> Prismatic is a decision-support and OSINT workspace for due diligence, investigation and M&A analysis: an Elixir/Phoenix umbrella of applications, governed by a written engineering doctrine and supervised by Majordomus. This site is generated from the platform's private repository; every number is measured at one commit.
+
+Source commit: b6df70205d (2026-10-22). 97 applications, 7,597 modules, 2,967,664 lines of library code, 7,455 test files, 104 architecture decisions, 23 doctrine pillars, 66 governance rules.
+
+## Pages
+
+- [Home](https://korczis.github.io/prismatic-site/): Overview of the platform
+- [Architecture](https://korczis.github.io/prismatic-site/architecture/): The dependency graph of every application
+- [Activity](https://korczis.github.io/prismatic-site/activity/): Commits and merges week by week
+- [Applications](https://korczis.github.io/prismatic-site/apps/): All 97 applications
+- [Domains](https://korczis.github.io/prismatic-site/domains/): 11 domains
+- [Architecture decisions](https://korczis.github.io/prismatic-site/adrs/): 104 decision records
+- [Doctrine](https://korczis.github.io/prismatic-site/doctrine/): 23 pillars
+- [Governance](https://korczis.github.io/prismatic-site/governance/): 66 rules, 7 workflows
+- [About this site](https://korczis.github.io/prismatic-site/about/): How every fact here is mined, guarded and gated
+
+## Domains
+
+- [OSINT and sources](https://korczis.github.io/prismatic-site/domains/osint/): Adapters to public registries, courts, sanctions lists, networks and the open web, with the crawlers and browser automation that reach the sources without an API.
+- [Due diligence and compliance](https://korczis.github.io/prismatic-site/domains/due-diligence/): Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report.
+- [Perimeter and security](https://korczis.github.io/prismatic-site/domains/perimeter/): External attack surface management: asset discovery, security ratings and the posture checks behind NIS2-style obligations.
+- [Intelligence and reasoning](https://korczis.github.io/prismatic-site/domains/reasoning/): Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is.
+- [Agents and models](https://korczis.github.io/prismatic-site/domains/agents/): The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them.
+- [AI safety and alignment](https://korczis.github.io/prismatic-site/domains/ai-safety/): Interpretability, transparency, value alignment and the safety layer that is meant to keep automated work inside its bounds.
+- [IR and process VM](https://korczis.github.io/prismatic-site/domains/ir-pvm/): An intermediate representation for investigation workflows, compiled to bytecode and run on a process virtual machine that can trace every instruction.
+- [Storage](https://korczis.github.io/prismatic-site/domains/storage/): Polyglot persistence behind one interface: PostgreSQL, ETS, DuckDB, a graph database and full-text search.
+- [Platform core](https://korczis.github.io/prismatic-site/domains/platform/): The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health.
+- [Web and learning](https://korczis.github.io/prismatic-site/domains/experience/): The Phoenix LiveView workspace people use, and the academy and labs that teach and demonstrate the methods.
+- [Developer tooling](https://korczis.github.io/prismatic-site/domains/tooling/): What keeps the code honest: custom Credo checks, the architecture doctrine as code, developer tasks and an IDE integration.
+
+## Machine-readable
+
+- [site.json](https://korczis.github.io/prismatic-site/site.json): every fact on the site and every page
+- [llms-full.txt](https://korczis.github.io/prismatic-site/llms-full.txt): every page as text
+- [Decisions feed](https://korczis.github.io/prismatic-site/atom.xml): architecture decisions, newest first
+- [Sitemap](https://korczis.github.io/prismatic-site/sitemap.xml)
+
+## Applications
+
+### ai_compliance_audit
+
+AI Compliance Audit provides automated regulatory compliance assessment for AI systems within the Prismatic Platform. It orchestrates comprehensive audits covering AI safety, transparency, value alignment, and evolution monitoring.
+
+Domain: AI safety and alignment. 8 modules, 4,221 lines, 7 test files. Depends on: app_ai_evo_monitor, app_ai_safety, app_ai_transparency, app_ai_value_align, prismatic_algorithms, prismatic_audit, prismatic_compliance, prismatic_core, prismatic_storage_core, prismatic_storage_ets. Used by: no other application. https://korczis.github.io/prismatic-site/apps/ai_compliance_audit/
+
+### app_ai_evo_monitor
+
+app_ai_evo_monitor is a sophisticated, real-time monitoring and control system for Artificial Intelligence system evolution within the Prismatic Platform.
+
+Domain: AI safety and alignment. 10 modules, 2,421 lines, 9 test files. Depends on: prismatic_ai_alignment_core. Used by: ai_compliance_audit, prismatic_embodiment. https://korczis.github.io/prismatic-site/apps/app_ai_evo_monitor/
+
+### app_ai_interpretability
+
+app_ai_interpretability serves as a core component for enhancing the transparency and trustworthiness of Artificial Intelligence systems within the Prismatic Platform.
+
+Domain: AI safety and alignment. 9 modules, 1,102 lines, 8 test files. Depends on: prismatic_ai_alignment_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/app_ai_interpretability/
+
+### app_ai_metacognitive
+
+app_ai_metacognitive is a critical component for introspective AI governance within the Prismatic Platform. It functions as a second-order reasoning analysis engine, enabling AI systems to reason about their own reasoning processes.
+
+Domain: AI safety and alignment. 9 modules, 1,941 lines, 8 test files. Depends on: prismatic_ai_alignment_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/app_ai_metacognitive/
+
+### app_ai_safety
+
+app_ai_safety is a critical engineering component designed for the operationalization of AI safety within the Prismatic Platform. It provides a robust framework for real-time safety verification and continuous monitoring of AI systems.
+
+Domain: AI safety and alignment. 10 modules, 1,008 lines, 9 test files. Depends on: prismatic_ai_alignment_core. Used by: ai_compliance_audit. https://korczis.github.io/prismatic-site/apps/app_ai_safety/
+
+### app_ai_transparency
+
+app_ai_transparency is a critical engineering component designed for operationalizing transparency and accountability within AI systems across the Prismatic Platform.
+
+Domain: AI safety and alignment. 9 modules, 1,365 lines, 8 test files. Depends on: prismatic_ai_alignment_core. Used by: ai_compliance_audit. https://korczis.github.io/prismatic-site/apps/app_ai_transparency/
+
+### app_ai_value_align
+
+Value elicitation, assessment, and integration engine for AI systems within the Prismatic Platform.
+
+Domain: AI safety and alignment. 10 modules, 780 lines, 5 test files. Depends on: prismatic_ai_alignment_core. Used by: ai_compliance_audit. https://korczis.github.io/prismatic-site/apps/app_ai_value_align/
+
+### app_ide
+
+Browser-based Claude Code IDE -- Secure job-based interface for AI-assisted development.
+
+Domain: Developer tooling. 38 modules, 10,734 lines, 25 test files. Depends on: prismatic_core, prismatic_kernel, prismatic_telemetry. Used by: no other application. https://korczis.github.io/prismatic-site/apps/app_ide/
+
+### prismatic
+
+Supervision Strategy: :one_for_one - Independent failure isolation. Each child can crash and restart without affecting siblings.
+
+Domain: Platform core. 2,390 modules, 981,893 lines, 1,388 test files. Depends on: prismatic_agents, prismatic_bifurcation, prismatic_core, prismatic_dd, prismatic_intelligence, prismatic_ir_pvm, prismatic_kernel, prismatic_mcp, prismatic_nabla, prismatic_osint_core, prismatic_osint_sources, prismatic_power_graph, prismatic_quality_intelligence, prismatic_storage, prismatic_storage_core, prismatic_storage_duckdb, prismatic_storage_ecto, prismatic_storage_ets, prismatic_storage_kuzudb, prismatic_storage_meilisearch, prismatic_storage_redis. Used by: prismatic_academy, prismatic_agents, prismatic_api, prismatic_claude, prismatic_compliance, prismatic_crawler_core, prismatic_czech_autocrawler, prismatic_czech_courts, prismatic_hawkeye, prismatic_intelligence_fusion, prismatic_ir_pvm_web, prismatic_labs, prismatic_perimeter_web, prismatic_presales, prismatic_system, prismatic_visitor_intelligence, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic/
+
+### prismatic_3nl
+
+prismatic_3nl implements the L3 Language Layer within the innovative Three Nested Layers (3NL) cognitive architecture of the Prismatic Platform.
+
+Domain: Developer tooling. 41 modules, 21,075 lines, 24 test files. Depends on: prismatic_blackboard, prismatic_core, prismatic_logic_prolog, prismatic_safety. Used by: prismatic_perimeter_core, prismatic_quality_intelligence. https://korczis.github.io/prismatic-site/apps/prismatic_3nl/
+
+### prismatic_academy
+
+Prismatic Academy is the interactive learning and knowledge management hub for the Prismatic Platform. It provides a structured, hands-on educational experience designed to accelerate developer onboarding and foster deep mastery of the platform's…
+
+Domain: Web and learning. 61 modules, 30,528 lines, 33 test files. Depends on: prismatic, prismatic_labs, prismatic_storage_core, prismatic_storage_ecto. Used by: prismatic_api, prismatic_intelligence_fusion, prismatic_meta_registry, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_academy/
+
+### prismatic_agents
+
+prismatic_agents provides an enterprise-grade, OTP-based runtime and coordination system for managing, executing, and orchestrating a diverse ecosystem of specialized AI agents within the Prismatic Platform.
+
+Domain: Agents and models. 78 modules, 35,583 lines, 41 test files. Depends on: prismatic, prismatic_core, prismatic_logic_prolog, prismatic_mcp. Used by: prismatic, prismatic_manipulation, prismatic_presales, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_agents/
+
+### prismatic_ai_alignment_core
+
+Foundational trait-based architecture for AI alignment operations across the Prismatic Platform.
+
+Domain: AI safety and alignment. 55 modules, 7,122 lines, 2 test files. Depends on: no other application. Used by: app_ai_evo_monitor, app_ai_interpretability, app_ai_metacognitive, app_ai_safety, app_ai_transparency, app_ai_value_align, prismatic_embodiment. https://korczis.github.io/prismatic-site/apps/prismatic_ai_alignment_core/
+
+### prismatic_algorithms
+
+prismatic_algorithms is a comprehensive library of pure functional, deterministic algorithms designed for robust, high-performance mathematical computations across the Prismatic Platform.
+
+Domain: Intelligence and reasoning. 38 modules, 30,212 lines, 7 test files. Depends on: prismatic_bifurcation, prismatic_blackboard. Used by: ai_compliance_audit. https://korczis.github.io/prismatic-site/apps/prismatic_algorithms/
+
+### prismatic_api
+
+Auto-introspecting REST API gateway -- discovers all Prismatic facade modules and exposes them as OpenAPI 3.0 endpoints with zero manual configuration.
+
+Domain: Platform core. 133 modules, 43,135 lines, 135 test files. Depends on: prismatic, prismatic_academy, prismatic_core, prismatic_dd, prismatic_labs, prismatic_mcp, prismatic_monte_carlo, prismatic_web. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_api/
+
+### prismatic_audio
+
+prismatic_audio is a high-performance, real-time Speech-to-Text (STT) processing system designed as a foundational component for voice-enabled AI applications within the Prismatic Platform.
+
+Domain: Agents and models. 11 modules, 2,265 lines, 17 test files. Depends on: prismatic_core. Used by: prismatic_embodiment, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_audio/
+
+### prismatic_audit
+
+prismatic_audit serves as a robust, immutable audit trail and versioning system for the Prismatic Platform, providing comprehensive capabilities for tracking and verifying all modifications to monitored entities.
+
+Domain: Perimeter and security. 4 modules, 879 lines, 5 test files. Depends on: prismatic_core. Used by: ai_compliance_audit. https://korczis.github.io/prismatic-site/apps/prismatic_audit/
+
+### prismatic_auth
+
+prismatic_auth serves as the native, multi-model authorization system for the Prismatic Platform, implementing sophisticated Access Control Lists (ACL), Role-Based Access Control (RBAC), and Attribute-Based Access Control (ABAC) patterns.
+
+Domain: Perimeter and security. 10 modules, 2,029 lines, 10 test files. Depends on: prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_auth/
+
+### prismatic_bifurcation
+
+prismatic_bifurcation is a production-grade, pure functional engine for the real-time detection and rigorous analysis of bifurcation points in complex dynamic systems within the Prismatic Platform.
+
+Domain: Intelligence and reasoning. 71 modules, 49,533 lines, 148 test files. Depends on: prismatic_blackboard, prismatic_core, prismatic_logic_prolog, prismatic_monte_carlo. Used by: prismatic, prismatic_algorithms, prismatic_manipulation. https://korczis.github.io/prismatic-site/apps/prismatic_bifurcation/
+
+### prismatic_blackboard
+
+prismatic_blackboard implements the classic Blackboard Architecture pattern, serving as a central, shared knowledge repository for multi-agent collaboration and loosely-coupled component coordination within the Prismatic Platform.
+
+Domain: Agents and models. 23 modules, 7,451 lines, 27 test files. Depends on: prismatic_storage_core. Used by: prismatic_3nl, prismatic_algorithms, prismatic_bifurcation, prismatic_osint_sources, prismatic_prisc. https://korczis.github.io/prismatic-site/apps/prismatic_blackboard/
+
+### prismatic_browser
+
+prismatic_browser is a specialized, high-performance headless browser automation engine meticulously engineered for Open-Source Intelligence (OSINT) data extraction from complex and dynamic web sources.
+
+Domain: OSINT and sources. 27 modules, 3,660 lines, 19 test files. Depends on: no other application. Used by: prismatic_browser_orchestrator, prismatic_osint_sources. https://korczis.github.io/prismatic-site/apps/prismatic_browser/
+
+### prismatic_browser_orchestrator
+
+prismatic_browser_orchestrator coordinates the plan-validate-execute-persist loop for browser automation tasks within the Prismatic Platform.
+
+Domain: OSINT and sources. 11 modules, 1,374 lines, 5 test files. Depends on: prismatic_browser, prismatic_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_browser_orchestrator/
+
+### prismatic_cer
+
+prismatic_cer is a specialized, production-grade compliance platform enabling Critical Infrastructure Operators (CIOs) in the Czech Republic to achieve and maintain adherence to national legislation, specifically Law 266/2025 Sb.
+
+Domain: Due diligence and compliance. 61 modules, 32,366 lines, 68 test files. Depends on: prismatic_czech_courts, prismatic_osint_core, prismatic_osint_czech_legal, prismatic_osint_sources, prismatic_storage, prismatic_storage_ecto, prismatic_storage_ets. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_cer/
+
+### prismatic_claude
+
+prismatic_claude is the dedicated module for integrating Claude AI models into the Prismatic Platform, providing advanced session context management, AIAD (AI-Assisted Development) ecosystem coordination, and robust analytical capabilities.
+
+Domain: Agents and models. 161 modules, 76,992 lines, 232 test files. Depends on: prismatic, prismatic_core, prismatic_ir_pvm. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_claude/
+
+### prismatic_compliance
+
+prismatic_compliance is an automated, declarative compliance assessment and reporting framework within the Prismatic Platform.
+
+Domain: Due diligence and compliance. 64 modules, 14,420 lines, 51 test files. Depends on: prismatic, prismatic_ir_pvm. Used by: ai_compliance_audit, prismatic_perimeter, prismatic_perimeter_web. https://korczis.github.io/prismatic-site/apps/prismatic_compliance/
+
+### prismatic_conversations
+
+prismatic_conversations is a provider-agnostic, local-first archive of AI conversations (ChatGPT, Claude, Gemini, Codex, and generic JSON/JSONL exports) as an immutable, citable knowledge corpus.
+
+Domain: Agents and models. 15 modules, 1,122 lines, 15 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_conversations/
+
+### prismatic_core
+
+prismatic_core serves as the architectural backbone of the Prismatic Platform, a sophisticated intelligence and analytics ecosystem.
+
+Domain: Platform core. 204 modules, 72,520 lines, 222 test files. Depends on: no other application. Used by: ai_compliance_audit, app_ide, prismatic, prismatic_3nl, prismatic_agents, prismatic_api, prismatic_audio, prismatic_audit, prismatic_auth, prismatic_bifurcation, prismatic_browser_orchestrator, prismatic_claude, prismatic_crawler, prismatic_health, prismatic_intelligence_fusion, prismatic_ir_pvm, prismatic_issue_intel, prismatic_kernel, prismatic_mcp, prismatic_mycelial_nx, prismatic_osint_core, prismatic_osint_sources, prismatic_patterns, prismatic_perimeter, prismatic_perimeter_core, prismatic_prisc, prismatic_property_intelligence, prismatic_quality_intelligence, prismatic_quantum_security, prismatic_resilience, prismatic_safety, prismatic_storage, prismatic_supervisor, prismatic_tooling, prismatic_visitor_intelligence, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_core/
+
+### prismatic_crawler
+
+prismatic_crawler is a sophisticated, ethical web crawling and data acquisition system within the Prismatic Platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources.
+
+Domain: OSINT and sources. 39 modules, 15,418 lines, 46 test files. Depends on: prismatic_core, prismatic_storage, prismatic_web. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_crawler/
+
+### prismatic_crawler_core
+
+prismatic_crawler_core serves as the foundational module for the Prismatic Platform's distributed web crawling ecosystem.
+
+Domain: OSINT and sources. 11 modules, 2,198 lines, 15 test files. Depends on: prismatic, prismatic_osint_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_crawler_core/
+
+### prismatic_credo
+
+prismatic_credo is a specialized static analysis module within the Prismatic Platform, providing a suite of custom Credo checks.
+
+Domain: Developer tooling. 103 modules, 8,423 lines, 40 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_credo/
+
+### prismatic_czech_autocrawler
+
+prismatic_czech_autocrawler is an intelligent, autonomous crawling engine specifically engineered for high-fidelity Open-Source Intelligence (OSINT) data acquisition from Czech business registries.
+
+Domain: OSINT and sources. 14 modules, 8,624 lines, 24 test files. Depends on: prismatic, prismatic_osint_sources, prismatic_storage_core, prismatic_storage_meilisearch. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_czech_autocrawler/
+
+### prismatic_czech_courts
+
+prismatic_czech_courts is a specialized module providing comprehensive legal intelligence gathering and analysis from Czech court systems.
+
+Domain: OSINT and sources. 10 modules, 2,979 lines, 14 test files. Depends on: prismatic, prismatic_property_intelligence, prismatic_storage_core. Used by: prismatic_cer. https://korczis.github.io/prismatic-site/apps/prismatic_czech_courts/
+
+### prismatic_dd
+
+Comprehensive Due Diligence platform -- multi-source OSINT investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine.
+
+Domain: Due diligence and compliance. 169 modules, 48,126 lines, 182 test files. Depends on: prismatic_intelligence, prismatic_isds, prismatic_nabla, prismatic_ollama, prismatic_osint_core, prismatic_osint_sources, prismatic_power_graph, prismatic_re_sources. Used by: prismatic, prismatic_api, prismatic_intelligence_fusion, prismatic_meta_registry, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_dd/
+
+### prismatic_deduction
+
+prismatic_deduction serves as a deterministic, pure-functional logic engine within the Prismatic Platform, providing comprehensive capabilities for evidential reasoning over claim graphs.
+
+Domain: Intelligence and reasoning. 21 modules, 8,882 lines, 29 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_deduction/
+
+### prismatic_detection_engine
+
+prismatic_detection_engine is a universal, multi-vector detection and comparison platform engineered for advanced white-hat intelligence operations within the Prismatic Platform.
+
+Domain: Intelligence and reasoning. 9 modules, 13,164 lines, 15 test files. Depends on: prismatic_osint_business_financial, prismatic_osint_core, prismatic_osint_czech_legal, prismatic_osint_eu_institutions, prismatic_osint_social_media, prismatic_osint_sources, prismatic_storage_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_detection_engine/
+
+### prismatic_dev
+
+prismatic_dev is the platform's canonical developer substrate — the home of the single implementation of validation semantics for every execution context (developer, Claude Code, worktree, pre-commit, pre-push, local CI, GitLab CI).
+
+Domain: Developer tooling. 54 modules, 11,062 lines, 58 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_dev/
+
+### prismatic_embodiment
+
+No English description in the repository.
+
+Domain: Agents and models. 13 modules, 612 lines, 10 test files. Depends on: app_ai_evo_monitor, prismatic_ai_alignment_core, prismatic_audio, prismatic_telemetry. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_embodiment/
+
+### prismatic_flatzone
+
+No English description in the repository.
+
+Domain: Web and learning. 17 modules, 2,016 lines, 17 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_flatzone/
+
+### prismatic_hawkeye
+
+prismatic_hawkeye is designed as the dedicated domain application for the Prismatic Platform's advanced visitor intelligence and probabilistic decision-maker inference capabilities.
+
+Domain: Due diligence and compliance. 17 modules, 3,966 lines, 16 test files. Depends on: prismatic. Used by: prismatic_hawkeye_web, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_hawkeye/
+
+### prismatic_hawkeye_web
+
+prismatic_hawkeye_web is designed as the dedicated web application within the Prismatic Platform, serving as the primary user interface and API gateway for Hawkeye's visitor intelligence domain.
+
+Domain: Due diligence and compliance. 14 modules, 767 lines, 13 test files. Depends on: prismatic_hawkeye. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_hawkeye_web/
+
+### prismatic_health
+
+Back to Apps Overview
+
+Domain: Platform core. 20 modules, 11,045 lines, 10 test files. Depends on: prismatic_core, prismatic_supervisor, prismatic_system. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_health/
+
+### prismatic_hydra
+
+Prismatic Hydra is the continuous intelligence pipeline engine for the Prismatic Platform. It provides auto-discovery of all 127+ OSINT adapters, Broadway streaming pipelines with backpressure management, content-addressable change detection via SHA-256…
+
+Domain: Agents and models. 16 modules, 3,034 lines, 11 test files. Depends on: prismatic_nexus. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_hydra/
+
+### prismatic_intelligence
+
+Created by Tomas Korcak (korczis)
+
+Domain: Intelligence and reasoning. 21 modules, 4,293 lines, 12 test files. Depends on: no other application. Used by: prismatic, prismatic_dd. https://korczis.github.io/prismatic-site/apps/prismatic_intelligence/
+
+### prismatic_intelligence_fusion
+
+Prismatic Intelligence Fusion is the cross-system intelligence correlation and integration hub of the Prismatic Platform.
+
+Domain: Intelligence and reasoning. 13 modules, 5,899 lines, 11 test files. Depends on: prismatic, prismatic_academy, prismatic_core, prismatic_dd, prismatic_osint_core, prismatic_storage_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_intelligence_fusion/
+
+### prismatic_ir_pvm
+
+prismatic_ir_pvm is a revolutionary workflow engine within the Prismatic Platform, designed to bridge the gap between human intent and machine execution for complex, dynamic processes.
+
+Domain: IR and process VM. 201 modules, 83,443 lines, 277 test files. Depends on: prismatic_core, prismatic_mcp, prismatic_storage. Used by: prismatic, prismatic_claude, prismatic_compliance, prismatic_ir_pvm_web. https://korczis.github.io/prismatic-site/apps/prismatic_ir_pvm/
+
+### prismatic_ir_pvm_web
+
+prismatic_ir_pvm_web serves as the dedicated web-based interface for the Prismatic Intermediate Representation (IR) and Process Virtual Machine (PVM) systems.
+
+Domain: IR and process VM. 17 modules, 2,552 lines, 15 test files. Depends on: prismatic, prismatic_ir_pvm. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_ir_pvm_web/
+
+### prismatic_isds
+
+prismatic_isds provides a comprehensive Elixir SOAP client for the Czech Republic's Informacni system datovych schranek (ISDS) -- the official electronic data box system for government communication.
+
+Domain: OSINT and sources. 19 modules, 1,455 lines, 5 test files. Depends on: no other application. Used by: prismatic_dd. https://korczis.github.io/prismatic-site/apps/prismatic_isds/
+
+### prismatic_issue_intel
+
+Engineering Intelligence Issue System for the Prismatic Platform.
+
+Domain: Intelligence and reasoning. 31 modules, 6,260 lines, 32 test files. Depends on: prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_issue_intel/
+
+### prismatic_kernel
+
+prismatic_kernel serves as the autonomous, self-healing core component of the Prismatic Platform, embodying principles of autonomic computing for robust system health management.
+
+Domain: Platform core. 32 modules, 9,612 lines, 27 test files. Depends on: prismatic_core. Used by: app_ide, prismatic, prismatic_mcp, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_kernel/
+
+### prismatic_labs
+
+Prismatic Labs provides a high-fidelity, sandboxed environment for the experimentation, stress-testing, and validation of autonomous agents, complex algorithms, and distributed systems developed on the Prismatic Platform.
+
+Domain: Web and learning. 15 modules, 4,180 lines, 17 test files. Depends on: prismatic, prismatic_ollama. Used by: prismatic_academy, prismatic_api, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_labs/
+
+### prismatic_lean
+
+No English description in the repository.
+
+Domain: Intelligence and reasoning. 4 modules, 196 lines, 6 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_lean/
+
+### prismatic_logic_prolog
+
+PrismaticLogicProlog provides a pure Elixir implementation of a Prolog inference engine with logical reasoning capabilities.
+
+Domain: Intelligence and reasoning. 9 modules, 2,982 lines, 25 test files. Depends on: prismatic_storage_core. Used by: prismatic_3nl, prismatic_agents, prismatic_bifurcation. https://korczis.github.io/prismatic-site/apps/prismatic_logic_prolog/
+
+### prismatic_manipulation
+
+Prismatic Manipulation Detection and Prevention Framework.
+
+Domain: Intelligence and reasoning. 28 modules, 7,955 lines, 4 test files. Depends on: prismatic_agents, prismatic_bifurcation, prismatic_safety, prismatic_storage_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_manipulation/
+
+### prismatic_mcp
+
+MCP (Model Context Protocol) Gateway for the Prismatic Platform.
+
+Domain: Agents and models. 120 modules, 58,569 lines, 106 test files. Depends on: prismatic_core, prismatic_kernel. Used by: prismatic, prismatic_agents, prismatic_api, prismatic_ir_pvm, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_mcp/
+
+### prismatic_meta_registry
+
+Unified meta-registry facade for the Prismatic Platform.
+
+Domain: Platform core. 9 modules, 808 lines, 2 test files. Depends on: prismatic_academy, prismatic_dd, prismatic_osint_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_meta_registry/
+
+### prismatic_monte_carlo
+
+prismatic_monte_carlo is a high-performance, pure-functional probabilistic simulation engine within the Prismatic Platform.
+
+Domain: Intelligence and reasoning. 88 modules, 42,242 lines, 498 test files. Depends on: no other application. Used by: prismatic_api, prismatic_bifurcation. https://korczis.github.io/prismatic-site/apps/prismatic_monte_carlo/
+
+### prismatic_mycelial_nx
+
+Part of the Prismatic Platform - Enterprise-grade unified intelligence operations platform.
+
+Domain: Intelligence and reasoning. 113 modules, 30,826 lines, 34 test files. Depends on: prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_mycelial_nx/
+
+### prismatic_nabla
+
+Implements NABLA-Infinity cognitive architecture for hierarchical belief processing, epistemic reasoning, and paradox handling.
+
+Domain: Intelligence and reasoning. 63 modules, 28,794 lines, 51 test files. Depends on: prismatic_storage_core. Used by: prismatic, prismatic_dd, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_nabla/
+
+### prismatic_nexus
+
+Prismatic Nexus is the unified entity resolution engine for the Prismatic Platform. It provides a canonical entity model with 10 entity types, full provenance tracking through evidence chains with confidence tiers, deterministic SHA-256 identity generation…
+
+Domain: Intelligence and reasoning. 14 modules, 3,404 lines, 12 test files. Depends on: no other application. Used by: prismatic_hydra. https://korczis.github.io/prismatic-site/apps/prismatic_nexus/
+
+### prismatic_ollama
+
+prismatic_ollama is a standalone OTP application providing a clean, fully typed interface to local Ollama AI models. It wraps the Ollama HTTP API behind a facade pattern with 10 public functions, all introspectable by the Prismatic API auto-discovery system.
+
+Domain: Agents and models. 13 modules, 2,349 lines, 12 test files. Depends on: no other application. Used by: prismatic_dd, prismatic_labs. https://korczis.github.io/prismatic-site/apps/prismatic_ollama/
+
+### prismatic_osint_business_financial
+
+Domain aggregation layer for business and financial intelligence, unifying data from 8 international OSINT sources.
+
+Domain: OSINT and sources. 10 modules, 2,243 lines, 10 test files. Depends on: prismatic_osint_core, prismatic_osint_sources. Used by: prismatic_detection_engine. https://korczis.github.io/prismatic-site/apps/prismatic_osint_business_financial/
+
+### prismatic_osint_core
+
+prismatic_osint_core serves as the foundational module for the Prismatic OSINT (Open-Source Intelligence) ecosystem, establishing core behaviors, protocols, and infrastructure for standardized, extensible, and fault-tolerant intelligence gathering and…
+
+Domain: OSINT and sources. 85 modules, 27,197 lines, 65 test files. Depends on: prismatic_core, prismatic_storage_redis. Used by: prismatic, prismatic_cer, prismatic_crawler_core, prismatic_dd, prismatic_detection_engine, prismatic_intelligence_fusion, prismatic_meta_registry, prismatic_osint_business_financial, prismatic_osint_czech_legal, prismatic_osint_eu_institutions, prismatic_osint_network, prismatic_osint_social_media, prismatic_osint_sources, prismatic_power_graph, prismatic_re_sources, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_osint_core/
+
+### prismatic_osint_czech_legal
+
+Domain aggregation layer for Czech legal intelligence, correlating data from 4 production Czech legal OSINT sources.
+
+Domain: OSINT and sources. 8 modules, 1,744 lines, 16 test files. Depends on: prismatic_osint_core, prismatic_osint_sources. Used by: prismatic_cer, prismatic_detection_engine. https://korczis.github.io/prismatic-site/apps/prismatic_osint_czech_legal/
+
+### prismatic_osint_eu_institutions
+
+Domain aggregation layer for European Union institutional intelligence, unifying data from 13 EU institutional OSINT sources.
+
+Domain: OSINT and sources. 22 modules, 3,495 lines, 6 test files. Depends on: prismatic_osint_core, prismatic_osint_sources. Used by: prismatic_detection_engine. https://korczis.github.io/prismatic-site/apps/prismatic_osint_eu_institutions/
+
+### prismatic_osint_network
+
+Provides network intelligence for OSINT investigations, including infrastructure mapping, domain analysis, and topology discovery.
+
+Domain: OSINT and sources. 37 modules, 18,816 lines, 55 test files. Depends on: prismatic_osint_core, prismatic_osint_sources. Used by: prismatic_perimeter, prismatic_perimeter_web. https://korczis.github.io/prismatic-site/apps/prismatic_osint_network/
+
+### prismatic_osint_social_media
+
+Domain aggregation layer for social media intelligence (SOCMINT), unifying data from 8 social media OSINT sources.
+
+Domain: OSINT and sources. 24 modules, 5,120 lines, 23 test files. Depends on: prismatic_osint_core, prismatic_osint_sources. Used by: prismatic_detection_engine. https://korczis.github.io/prismatic-site/apps/prismatic_osint_social_media/
+
+### prismatic_osint_sources
+
+Source adapter implementations and registry for Prismatic OSINT ecosystem with 27,000+ intelligence source definitions.
+
+Domain: OSINT and sources. 181 modules, 88,849 lines, 382 test files. Depends on: prismatic_blackboard, prismatic_browser, prismatic_core, prismatic_osint_core, prismatic_safety, prismatic_storage_kuzudb, prismatic_storage_meilisearch. Used by: prismatic, prismatic_cer, prismatic_czech_autocrawler, prismatic_dd, prismatic_detection_engine, prismatic_osint_business_financial, prismatic_osint_czech_legal, prismatic_osint_eu_institutions, prismatic_osint_network, prismatic_osint_social_media, prismatic_perimeter, prismatic_perimeter_web, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_osint_sources/
+
+### prismatic_patterns
+
+Prismatic Patterns is the platform's shared OTP pattern library, providing reusable, battle-tested patterns for common distributed systems challenges.
+
+Domain: Intelligence and reasoning. 14 modules, 2,136 lines, 4 test files. Depends on: prismatic_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_patterns/
+
+### prismatic_perimeter
+
+External Attack Surface Management (EASM) capabilities for continuous discovery, monitoring, and risk assessment of external-facing assets.
+
+Domain: Perimeter and security. 82 modules, 39,522 lines, 82 test files. Depends on: prismatic_compliance, prismatic_core, prismatic_osint_network, prismatic_osint_sources, prismatic_perimeter_core, prismatic_storage_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_perimeter/
+
+### prismatic_perimeter_core
+
+Foundational components for External Attack Surface Management (EASM) including workspace and evidence chain management.
+
+Domain: Perimeter and security. 8 modules, 5,313 lines, 17 test files. Depends on: prismatic_3nl, prismatic_core, prismatic_safety, prismatic_storage. Used by: prismatic_perimeter, prismatic_perimeter_web. https://korczis.github.io/prismatic-site/apps/prismatic_perimeter_core/
+
+### prismatic_perimeter_web
+
+Web interface for External Attack Surface Management (EASM), enabling continuous discovery and risk assessment of external assets.
+
+Domain: Perimeter and security. 123 modules, 39,629 lines, 89 test files. Depends on: prismatic, prismatic_compliance, prismatic_osint_network, prismatic_osint_sources, prismatic_perimeter_core, prismatic_storage_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_perimeter_web/
+
+### prismatic_power_graph
+
+Prismatic PowerGraph is a high-performance, versioned graph storage engine designed to bridge the gap between in-memory transactional speed and persistent graph analytical capabilities.
+
+Domain: Due diligence and compliance. 13 modules, 6,011 lines, 5 test files. Depends on: prismatic_osint_core, prismatic_storage_core, prismatic_storage_kuzudb. Used by: prismatic, prismatic_dd, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_power_graph/
+
+### prismatic_presales
+
+Presales intelligence platform providing competitive analysis, opportunity scoring, and deal qualification for sales teams.
+
+Domain: Due diligence and compliance. 9 modules, 2,727 lines, 12 test files. Depends on: prismatic, prismatic_agents, prismatic_storage. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_presales/
+
+### prismatic_prisc
+
+Cryptographically verifiable dead-man switch system with Guardian Council governance and controlled secret release management.
+
+Domain: Intelligence and reasoning. 24 modules, 4,276 lines, 23 test files. Depends on: prismatic_blackboard, prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_prisc/
+
+### prismatic_property_intelligence
+
+Real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities.
+
+Domain: OSINT and sources. 11 modules, 3,158 lines, 12 test files. Depends on: prismatic_core, prismatic_storage. Used by: prismatic_czech_courts. https://korczis.github.io/prismatic-site/apps/prismatic_property_intelligence/
+
+### prismatic_quality_intelligence
+
+Quality assurance and intelligence platform for test coverage analysis, code quality metrics, and continuous improvement.
+
+Domain: Intelligence and reasoning. 8 modules, 7,047 lines, 11 test files. Depends on: prismatic_3nl, prismatic_core, prismatic_safety. Used by: prismatic. https://korczis.github.io/prismatic-site/apps/prismatic_quality_intelligence/
+
+### prismatic_quantum_security
+
+prismatic_quantum_security provides Generation 21+ post-quantum cryptographic primitives for the Prismatic Platform, implementing NIST-approved algorithms resistant to quantum computer attacks.
+
+Domain: Perimeter and security. 14 modules, 5,352 lines, 3 test files. Depends on: prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_quantum_security/
+
+### prismatic_re_sources
+
+Real-estate source adapters — pluggable external market-signal connectors (Sreality.cz) feeding the Prismatic DD residential RE audit pipeline.
+
+Domain: OSINT and sources. 3 modules, 775 lines, 3 test files. Depends on: prismatic_osint_core. Used by: prismatic_dd. https://korczis.github.io/prismatic-site/apps/prismatic_re_sources/
+
+### prismatic_resilience
+
+Prismatic Resilience is the unified fault tolerance library for the Prismatic Platform, consolidating circuit breaker, rate limiter, and retry patterns into a single reusable library.
+
+Domain: AI safety and alignment. 5 modules, 805 lines, 4 test files. Depends on: prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_resilience/
+
+### prismatic_safety
+
+Safety and threat detection system providing risk assessment, security monitoring, and incident response capabilities.
+
+Domain: AI safety and alignment. 80 modules, 60,766 lines, 68 test files. Depends on: prismatic_core. Used by: prismatic_3nl, prismatic_manipulation, prismatic_osint_sources, prismatic_perimeter_core, prismatic_quality_intelligence, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_safety/
+
+### prismatic_simulation
+
+The pure core is testable without Phoenix, LiveView, Ecto, an LLM, or any external service.
+
+Domain: Intelligence and reasoning. 23 modules, 2,418 lines, 24 test files. Depends on: no other application. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_simulation/
+
+### prismatic_storage
+
+prismatic_storage provides a unified, polymorphic abstraction layer for data persistence and retrieval within the Prismatic Platform.
+
+Domain: Storage. 48 modules, 26,929 lines, 40 test files. Depends on: prismatic_core, prismatic_storage_core. Used by: prismatic, prismatic_cer, prismatic_crawler, prismatic_ir_pvm, prismatic_perimeter_core, prismatic_presales, prismatic_property_intelligence, prismatic_visitor_intelligence. https://korczis.github.io/prismatic-site/apps/prismatic_storage/
+
+### prismatic_storage_core
+
+Prismatic Storage Core is the foundational component of the Prismatic Storage ecosystem. It defines a formal system of traits, protocols, and behaviors that implement a Rust-inspired abstraction layer for persistence in Elixir.
+
+Domain: Storage. 41 modules, 10,164 lines, 29 test files. Depends on: no other application. Used by: ai_compliance_audit, prismatic, prismatic_academy, prismatic_blackboard, prismatic_czech_autocrawler, prismatic_czech_courts, prismatic_detection_engine, prismatic_intelligence_fusion, prismatic_logic_prolog, prismatic_manipulation, prismatic_nabla, prismatic_perimeter, prismatic_perimeter_web, prismatic_power_graph, prismatic_storage, prismatic_storage_duckdb, prismatic_storage_ecto, prismatic_storage_ets, prismatic_storage_kuzudb, prismatic_storage_meilisearch, prismatic_storage_redis, prismatic_tracking, prismatic_transcendence. https://korczis.github.io/prismatic-site/apps/prismatic_storage_core/
+
+### prismatic_storage_duckdb
+
+DuckDB storage backend integration for analytical queries, columnar storage, and in-process data warehousing.
+
+Domain: Storage. 9 modules, 4,595 lines, 15 test files. Depends on: prismatic_storage_core. Used by: prismatic, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_storage_duckdb/
+
+### prismatic_storage_ecto
+
+Ecto storage abstraction layer providing SQL database integration, migrations, and relational data management.
+
+Domain: Storage. 3 modules, 571 lines, 5 test files. Depends on: prismatic_storage_core. Used by: prismatic, prismatic_academy, prismatic_cer, prismatic_tracking, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_storage_ecto/
+
+### prismatic_storage_ets
+
+ETS (Erlang Term Storage) in-memory key-value storage backend for distributed caching and real-time data access.
+
+Domain: Storage. 2 modules, 1,325 lines, 6 test files. Depends on: prismatic_storage_core. Used by: ai_compliance_audit, prismatic, prismatic_cer, prismatic_tracking. https://korczis.github.io/prismatic-site/apps/prismatic_storage_ets/
+
+### prismatic_storage_kuzudb
+
+KuzuDB graph database storage integration for relationship mapping, knowledge graphs, and graph analytics.
+
+Domain: Storage. 15 modules, 6,642 lines, 11 test files. Depends on: prismatic_storage_core. Used by: prismatic, prismatic_osint_sources, prismatic_power_graph. https://korczis.github.io/prismatic-site/apps/prismatic_storage_kuzudb/
+
+### prismatic_storage_meilisearch
+
+Meilisearch search engine integration for full-text search, faceting, and relevance-ranked result discovery.
+
+Domain: Storage. 2 modules, 702 lines, 8 test files. Depends on: prismatic_storage_core. Used by: prismatic, prismatic_czech_autocrawler, prismatic_osint_sources. https://korczis.github.io/prismatic-site/apps/prismatic_storage_meilisearch/
+
+### prismatic_storage_redis
+
+Redis cache backend integration for distributed caching, sessions, and high-performance data structures.
+
+Domain: Storage. 4 modules, 1,112 lines, 5 test files. Depends on: prismatic_storage_core. Used by: prismatic, prismatic_osint_core. https://korczis.github.io/prismatic-site/apps/prismatic_storage_redis/
+
+### prismatic_supervisor
+
+Dependency-aware startup orchestration with domain-based supervision, pluggable registry backends (ETS/Horde), auto-discovery across umbrella apps, and comprehensive health monitoring.
+
+Domain: Platform core. 13 modules, 3,769 lines, 10 test files. Depends on: prismatic_core. Used by: prismatic_health. https://korczis.github.io/prismatic-site/apps/prismatic_supervisor/
+
+### prismatic_system
+
+Prismatic System is the platform-wide system intelligence and self-healing engine for the Prismatic Platform. It provides crash intelligence analysis, structured event routing, automatic healing of degraded services, persistent event storage, real-time stream…
+
+Domain: Platform core. 9 modules, 3,460 lines, 10 test files. Depends on: prismatic. Used by: prismatic_health, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_system/
+
+### prismatic_telemetry
+
+Telemetry and observability platform collecting metrics, logs, and traces for system monitoring and performance analysis.
+
+Domain: Platform core. 27 modules, 14,232 lines, 14 test files. Depends on: no other application. Used by: app_ide, prismatic_embodiment, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_telemetry/
+
+### prismatic_tooling
+
+Developer tooling and utilities providing CLI commands, build tools, and development infrastructure support.
+
+Domain: Developer tooling. 27 modules, 8,063 lines, 16 test files. Depends on: prismatic_core. Used by: no other application. https://korczis.github.io/prismatic-site/apps/prismatic_tooling/
+
+### prismatic_tracking
+
+Request tracking and tracing infrastructure for distributed request tracking, performance monitoring, and debugging.
+
+Domain: Platform core. 18 modules, 8,590 lines, 19 test files. Depends on: prismatic_storage_core, prismatic_storage_ecto, prismatic_storage_ets. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_tracking/
+
+### prismatic_transcendence
+
+Advanced reasoning and cognition platform providing multi-agent orchestration and complex problem-solving capabilities.
+
+Domain: Agents and models. 36 modules, 18,051 lines, 13 test files. Depends on: prismatic_storage_core. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_transcendence/
+
+### prismatic_visitor_intelligence
+
+Visitor analytics and behavioral intelligence platform tracking user interactions, engagement patterns, and conversion analysis.
+
+Domain: OSINT and sources. 66 modules, 26,754 lines, 38 test files. Depends on: prismatic, prismatic_core, prismatic_storage. Used by: prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_visitor_intelligence/
+
+### prismatic_web
+
+prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire Prismatic Platform.
+
+Domain: Web and learning. 1,595 modules, 631,440 lines, 1,365 test files. Depends on: prismatic, prismatic_academy, prismatic_agents, prismatic_audio, prismatic_browser_orchestrator, prismatic_cer, prismatic_claude, prismatic_core, prismatic_crawler, prismatic_dd, prismatic_hawkeye, prismatic_health, prismatic_kernel, prismatic_labs, prismatic_manipulation, prismatic_mcp, prismatic_meta_registry, prismatic_nabla, prismatic_osint_core, prismatic_osint_sources, prismatic_patterns, prismatic_perimeter, prismatic_perimeter_web, prismatic_power_graph, prismatic_safety, prismatic_storage_duckdb, prismatic_storage_ecto, prismatic_system, prismatic_telemetry, prismatic_tracking, prismatic_transcendence, prismatic_visitor_intelligence. Used by: prismatic_api, prismatic_crawler. https://korczis.github.io/prismatic-site/apps/prismatic_web/
+
+## Architecture decisions
+
+### ADR 1: Core System Instructions (accepted, 2024-08-23)
+
+Context: The Sig project integrates distributed AI agents, complex architectures, and multiple subsystems. Without strict discipline and enforced constraints, development could fracture into silos or regress into unsafe practices.
+
+Decision: Implement and enforce Core System Instructions as non-negotiable rules that govern all development activities. These instructions codify principles like "no fabrication," "Elixir-first," "always reproducible," and "no code until aligned."
+
+https://korczis.github.io/prismatic-site/adrs/adr-0001-core-system-instructions/
+
+### ADR 2: Project Instructions & Workflow (accepted, 2025-08-23)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0002-project-instructions-and-workflow/
+
+### ADR 3: Traits vs Modalities Design (accepted, 2025-08-23)
+
+Decision: The comprehensive dual-system provides the depth and breadth required for advanced multi-agent systems while maintaining scientific rigor and practical usability. This approach supports both personality research and natural agent interactions.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0003-traits-vs-modalities/
+
+### ADR 4: Replay & Scoring Engine (accepted, 2025-08-23)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0004-replay-and-scoring-engine/
+
+### ADR 5: LLM Client Architecture (accepted, 2025-08-23)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0005-llm-client-architecture/
+
+### ADR 6: Documentation Synchronization and Justfile Integration (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0006-documentation-synchronization-and-justfile-integration/
+
+### ADR 7: Strict Compilation and CI Consistency (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0007-strict-compilation-and-ci-consistency/
+
+### ADR 8: Garden Read-Only Legacy Integration (accepted, 2024-12-19)
+
+Context: The project follows strict alpine-climbing methodology per ADR-0002, requiring small, safe, sequential steps with full alignment before implementation.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0008-garden-read-only-legacy-integration/
+
+### ADR 9: Mix Task Architecture - Dot Notation and One Module Per File (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0009-mix-task-architecture-dot-notation/
+
+### ADR 10: Blackboard System Architecture (accepted, 2024-12-19)
+
+Context: Without a unified blackboard architecture, agents resort to ad-hoc communication patterns, state becomes fragmented across processes, and multi-agent scenarios (societies, negotiation, crisis simulations) cannot scale effectively.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0010-blackboard-system-architecture/
+
+### ADR 11: Ideas System Architecture - Innovation Management for Multi-Agent Development (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0011-ideas-system-architecture/
+
+### ADR 12: Due Diligence MVP Architecture (accepted, 2025-10-04)
+
+Context: The Prismatic platform has comprehensive multi-agent orchestration, blackboard pattern, LiveView infrastructure, and chat/slash command system. We need to create the fastest path to a monetizable "Due Diligence as a Service" product without introducing new external dependencies or rebuilding existing infrastructure.
+
+Decision: Location: apps/prismatic/lib/prismatic/agents/societies/due_diligence_society.ex
+
+https://korczis.github.io/prismatic-site/adrs/adr-0012-due-diligence-mvp/
+
+### ADR 13: Enhanced Zed Agent Profiles for Sig Project Development (unknown)
+
+Decision: We will implement 12 additional specialized Zed agent profiles that provide deep, contextual assistance for the Sig project's unique development challenges. These agents will complement the existing 8 basic agents with advanced, domain-specific expertise.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0013-enhanced-zed-agent-profiles/
+
+### ADR 14: FEATURE System Architecture - Implementation Specification Management (proposed, 2024-12-19)
+
+Context: The Sig project has established robust systems for innovation management (IDEAS) and architectural decision making (ADRs), but lacks a structured approach for managing the implementation and delivery of user-facing features. This creates a gap between strategic decisions and actual user value delivery.
+
+Decision: Implement a comprehensive FEATURE System with branching workflow architecture enabling features to originate from multiple sources while maintaining strict quality and traceability standards.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0014-feature-system-architecture/
+
+### ADR 15: Reality-Driven Development Flow (proposed, 2025-01-12)
+
+Context: Our current workflow has evolved organically but lacks formal philosophical grounding and systematic documentation.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0015-reality-driven-development/
+
+### ADR 16: Prismatic UI Architecture & Navigation System (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0016-prismatic-ui-architecture/
+
+### ADR 17: Multi-Agent Chat Interface Implementation (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0017-multi-agent-chat-interface/
+
+### ADR 18: System Dashboard & Landing Page Implementation (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0018-system-dashboard-implementation/
+
+### ADR 19: UI/UX Polish & IRC Chat Interface Improvements (accepted, 2024-12-19)
+
+Decision: Implement systematic improvements across all interface components to achieve professional polish and optimal user experience.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0019-ui-ux-polish-irc-improvements/
+
+### ADR 20: ExDocs Integration and Documentation Browser (accepted, 2024-01-09)
+
+Context: The Prismatic system needs comprehensive documentation accessibility directly within the web interface. Currently, documentation exists as markdown files, but there's no integrated way to browse generated ExDocs or navigate through ADRs, ideas, and requirements systematically.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0020-exdocs-integration-documentation-browser/
+
+### ADR 21: LocalTunnel Integration for External Access (accepted, 2024-01-09)
+
+Context: Development and demonstration of Prismatic requires easy sharing with stakeholders, users, and collaborators. Currently, the system runs locally and isn't accessible externally without complex networking configuration.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0021-localtunnel-integration-external-access/
+
+### ADR 22: Documentation Browsers and Navigation Integration (accepted, 2024-01-09)
+
+Context: Prismatic has rich documentation in various formats (ADRs, Ideas, Requirements) but lacks integrated browsing capabilities. Users need easy navigation through documentation hierarchy with search, cross-referencing, and contextual access.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0022-documentation-browsers-navigation-integration/
+
+### ADR 23: Ollama Model Integration Architecture (accepted, 2025-01-09)
+
+Context: The Prismatic system requires local LLM model management capabilities that integrate seamlessly with the multi-agent cognitive architecture. Currently, there's no standardized approach for managing, versioning, and deploying local models within the Prismatic ecosystem.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0023-ollama-model-integration-architecture/
+
+### ADR 24: Prismatic UI/UX Design Standards & Component Guidelines (accepted, 2024-12-19)
+
+Decision: 1. Information Hierarchy Excellence
+
+https://korczis.github.io/prismatic-site/adrs/adr-0024-prismatic-ui-ux-design-standards/
+
+### ADR 25: Anti-Procrastination System (accepted, 2025-01-28)
+
+Context: The HRA_00.md reflection identified a critical pattern: excessive documentation and meta-analysis without corresponding implementation. This creates "paper castles" - elaborate architectural plans that never materialize into working code.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0025-anti-procrastination-system/
+
+### ADR 26: OpenAPI/Swagger API Documentation Standards (accepted, 2025-09-12)
+
+Context: Poor API documentation creates friction, increases support burden, and reduces adoption. Excellent API documentation becomes a competitive advantage and accelerates development.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0026-openapi-swagger-standards/
+
+### ADR 27: Chat Channel URL Routing (accepted, 2025-01-28)
+
+Context: Currently, channel switching happens only through UI interactions without URL updates.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0027-chat-channel-url-routing/
+
+### ADR 28: Mandatory Regression Testing for Bug Fixes (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0028-mandatory-regression-testing/
+
+### ADR 29: Static Documentation Route Implementation (accepted, 2024-12-20)
+
+Context: The Prismatic system has comprehensive ExDocs configuration (ADR-0020) and extensive documentation available, but generated API documentation is not accessible through a static route. Users need direct access to generated ExDocs via the web interface with clear navigation from the top bar.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0029-static-documentation-route/
+
+### ADR 30: IDEAS Documentation Integration in ExDocs (accepted, 2024-12-20)
+
+Context: The Prismatic system has extensive IDEAS documentation in docs/ideas/*.md containing innovative concepts, feature proposals, and system architecture ideas. Currently, these IDEAS are not integrated into the ExDocs generated documentation, making them difficult to discover and access alongside other system documentation.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0030-ideas-documentation-integration/
+
+### ADR 31: Enhanced Markdown Processing and Documentation Visibility (proposed, 2025-09-10)
+
+Decision: Update AdrsLive.load_adrs/0 to remove hardcoded 5-document limit and process all available ADRs and IDEAs.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0031-enhanced-markdown-processing-and-documentation-visibility/
+
+### ADR 32: 🏗️ ADR-0032: Documentation Naming Convention & ExDoc Enhancement (accepted, 2024-12-19)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0032-documentation-naming-convention-exdoc-enhancement/
+
+### ADR 33: Daisy UI Removal - Pure Tailwind CSS Architecture (implemented, 2024-12-28)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0033-daisyui-removal-pure-tailwind/
+
+### ADR 34: Complete UI Rebuild - TypeScript + Flowbite Architecture (unknown, 2024-12-28)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0034-ui-rebuild-typescript-flowbite/
+
+### ADR 35: TypeScript Coding Standards and Best Practices (unknown, 2024-12-28)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0035-typescript-coding-standards/
+
+### ADR 36: Single Source of Truth Documentation (accepted, 2025-01-10)
+
+Decision: CRITICAL REQUIREMENT: Establish and enforce Single Source of Truth (SSOT) principles across all project documentation with zero tolerance for knowledge duplication.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0036-single-source-of-truth-documentation/
+
+### ADR 37: Comprehensive Multi-Backend LLM Implementation (accepted, 2025-01-11)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0037-comprehensive-llm-implementation/
+
+### ADR 38: Automated Git Workflow with Semantic Tagging (accepted, 2025-01-11)
+
+Decision: Command: mix git.commit
+
+https://korczis.github.io/prismatic-site/adrs/adr-0038-automated-git-workflow-with-tagging/
+
+### ADR 39: Nebulex Caching Optimization for Markdown Documentation (accepted, 2025-09-12)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0039-nebulex-caching-optimization/
+
+### ADR 50: Comprehensive OSINT System for Czech Public Registries (proposed)
+
+Context: The system needs comprehensive Open Source Intelligence (OSINT) capabilities to aggregate data from 100+ Czech public registries and data sources. This feature will enable users to perform unified searches across all sources with a simple, intuitive interface that accepts basic inputs (name, address, ID) and returns comprehensive intelligence reports.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0050-comprehensive-osint-system/
+
+### ADR 51: Multi-Database Persistence Architecture (accepted)
+
+Context: A single database technology cannot efficiently satisfy all these requirements.
+
+Decision: Each technology will be responsible for what it does best, with synchronization mechanisms to maintain consistency.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0051-multi-database-persistence-architecture/
+
+### ADR 52: Advanced Search System Architecture (proposed)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0052-advanced-search-system-architecture/
+
+### ADR 53: MeiliSearch Vector Search Integration (accepted)
+
+Context: MeiliSearch v1.6+ includes experimental vector search capabilities that align perfectly with our requirements, allowing us to leverage our existing search infrastructure while adding advanced semantic capabilities.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0053-meilisearch-vector-search-integration/
+
+### ADR 54: Rust NIFs for High-Performance Embedding Generation (proposed)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0054-rust-nifs-embedding-performance/
+
+### ADR 55: Comprehensive Agent-Society OSINT Integration with Vector Search (accepted)
+
+Context: The convergence of these systems creates an opportunity to build the world's most advanced multi-agent OSINT intelligence platform with semantic understanding, real-time coordination, and sophisticated agent societies.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0055-comprehensive-agent-society-osint-integration/
+
+### ADR 56: Smalltalk-like IDE Integration for Live System Development (accepted, 2025-01-13)
+
+Context: Traditional development tools lack the live, interactive capabilities needed for multi-agent system development. Smalltalk's IDE paradigm provides the perfect model for live system interaction and exploration.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0056-smalltalk-ide-integration/
+
+### ADR 57: Unified Multi-Agent Platform Integration (accepted, 2025-01-13)
+
+Context: These systems require comprehensive integration to achieve maximum synergy and create a unified multi-agent platform that exceeds the sum of its parts.
+
+Decision: We will implement a Unified Multi-Agent Platform Integration that creates deep, bi-directional integration between all subsystems, enabling emergent intelligence capabilities through system synergy.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0057-unified-multi-agent-platform-integration/
+
+### ADR 58: MCP Completion & Self-Healing Architecture (proposed, 2025-10-08)
+
+Context: Without completion, MCP cannot fulfill its core value proposition: enabling Claude Code and other AI agents to introspect, coordinate, and self-heal the Prismatic platform.
+
+Decision: Goal: Unblock all blocked tools
+
+https://korczis.github.io/prismatic-site/adrs/adr-0058-mcp-completion-and-self-healing/
+
+### ADR 59: ADR-NNNN: [Title] (unknown)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0059-phase-4-integration-test-adr/
+
+### ADR 60: Process.sleep Prohibition in lib/ Directories (accepted, 2025-10-19)
+
+Decision: FORBIDDEN: Use of Process.sleep/1 or :timer.sleep/1 in any lib/ directory
+
+https://korczis.github.io/prismatic-site/adrs/adr-0060-process-sleep-prohibition/
+
+### ADR 61: Decimal Function Guard Clause Elimination (accepted, 2025-10-19)
+
+Decision: FORBIDDEN: Any function call in guard clauses except allowed BIFs
+
+https://korczis.github.io/prismatic-site/adrs/adr-0061-decimal-guard-elimination/
+
+### ADR 62: Ops Suite Taxonomy Implementation (proposed, 2025-10-07)
+
+Context: The Prismatic Platform requires a comprehensive Ops Suite with a sophisticated data taxonomy supporting white/black/gray/tactical/strategic/psychological/cognitive classifications. This taxonomy must integrate with existing systems while providing enhanced operational capabilities.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0062-ops-suite-taxonomy-implementation/
+
+### ADR 63: Apps Registry Production Deployment System (proposed, 2025-10-07)
+
+Context: The Prismatic Platform needs a production-ready application registry for cognitive applications with automated deployment, health monitoring, and lifecycle management. Current /apps interface is mock-based and requires full implementation.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0063-apps-registry-production-deployment/
+
+### ADR 64: String.to_atom Whitelist Policy at Input Boundaries (accepted, 2025-10-19)
+
+Decision: FORBIDDEN: Use of String.to_atom/1 on any untrusted input
+
+https://korczis.github.io/prismatic-site/adrs/adr-0064-string-to-atom-whitelist-policy/
+
+### ADR 65: Labs Sandboxed Environments for Cognitive Development (proposed, 2025-10-07)
+
+Context: The /labs interface requires production-ready sandboxed environments for safe cognitive model development and testing. Current implementation lacks isolation, resource management, and automated cleanup capabilities.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0065-labs-sandboxed-environments/
+
+### ADR 66: Telemetry Standardization for Hygiene Operations (accepted, 2025-10-19)
+
+Context: Without standardized telemetry, each hygiene operation would require custom instrumentation, making it difficult to compare results, aggregate metrics, or build unified dashboards.
+
+Decision: Pattern: [:prismatic, :hygiene, :category, :operation, :lifecycle]
+
+https://korczis.github.io/prismatic-site/adrs/adr-0066-telemetry-standardization/
+
+### ADR 67: Lean4 Formal Verification Integration with NIF Fallback (proposed, 2025-10-07)
+
+Context: The Prismatic Platform requires formal verification capabilities for cognitive models and system properties. Lean4 integration must provide both high-performance NIF implementation and reliable Port-based fallback for maximum system reliability.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0067-lean4-formal-verification-integration/
+
+### ADR 68: Static Analysis Quality Gates Enforcement Policy (accepted, 2025-10-19)
+
+Decision: Location: .githooks/pre-commit
+
+https://korczis.github.io/prismatic-site/adrs/adr-0068-static-analysis-enforcement/
+
+### ADR 69: Smalltalk Cognitive Modeling Integration (proposed, 2025-10-07)
+
+Context: Cognitive modeling requires sophisticated object-oriented capabilities that Smalltalk provides. Integration must support interactive development, model execution, and seamless communication with the Elixir platform.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0069-smalltalk-cognitive-modeling-integration/
+
+### ADR 70: Self-Improving ADR System with AI Analysis (proposed, 2025-10-07)
+
+Context: The current ADR system needs enhancement to support self-improvement through AI analysis, automated quality assessment, and decision impact tracking. This will enable the kernel to learn from its decisions and improve over time.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0070-self-improving-adr-system/
+
+### ADR 71: Carousel Real-Time Integration with Phoenix LiveView (proposed, 2025-10-07)
+
+Context: The Ops Suite requires a sophisticated carousel system for real-time operational awareness. Integration must leverage Phoenix LiveView capabilities for seamless updates and user interaction.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0071-carousel-real-time-integration/
+
+### ADR 72: Enhanced Security RBAC with Classification-Based Access Control (proposed, 2025-10-07)
+
+Context: The Ops Suite taxonomy requires sophisticated security controls that go beyond current RBAC. Classification-based access control must integrate with existing authentication while supporting white/black/gray/tactical/strategic/psychological/cognitive security levels.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0072-enhanced-security-rbac-classification/
+
+### ADR 73: Enhanced Telemetry Integration for Ops Suite (proposed, 2025-10-07)
+
+Context: The Ops Suite requires comprehensive telemetry integration that extends beyond current Phoenix telemetry to support classification-aware monitoring, real-time analytics, and predictive insights.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0073-telemetry-enhanced-monitoring/
+
+### ADR 74: Cognitive Trait and Modality System Integration (proposed, 2025-10-07)
+
+Context: The existing cognition dashboard requires deeper integration with Labs and Apps for trait/modality development. The system needs to support dynamic trait composition and modality switching for advanced cognitive modeling.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0074-cognitive-trait-modality-system/
+
+### ADR 75: Agent Society Integration with Ops Suite (proposed, 2025-10-07)
+
+Context: The existing PrismaticAgents system with 100+ specialized agents and society coordination must integrate with the Ops Suite to provide automated operational capabilities and intelligent task routing.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0075-agent-society-ops-integration/
+
+### ADR 76: to ADR-026: Comprehensive Implementation ADRs (proposed, 2025-10-07)
+
+Context: Ops Suite requires integration with existing PrismaticStorage adapters for classified data persistence and retrieval across multiple storage backends.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0076-to-026-comprehensive-implementation-adrs/
+
+### ADR 77: Implementation Strategy and Sequencing for Ops Suite (proposed, 2025-10-07)
+
+Context: The comprehensive Ops Suite implementation requires careful sequencing to maintain system stability while delivering maximum value. The strategy must leverage existing infrastructure and ensure seamless integration.
+
+Decision: Priority: Critical Infrastructure Dependencies: None
+
+https://korczis.github.io/prismatic-site/adrs/adr-0077-implementation-strategy-and-sequencing/
+
+### ADR 78: Meilisearch Vector Memory Integration for Unified Semantic Search (proposed, 2025-10-12)
+
+Decision: Implement Meilisearch + REST Embedder hybrid approach for unified vector memory across all domains.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0078-meilisearch-vector-memory-integration/
+
+### ADR 79: Process.sleep Ban in Production Code (unknown, 2025-10-19)
+
+Decision: BAN Process.sleep/1 and :timer.sleep/1 in all lib/ directories
+
+https://korczis.github.io/prismatic-site/adrs/adr-0079-process-sleep-ban-in-production/
+
+### ADR 80: Decimal.* Function Guard Restriction (unknown, 2025-10-19)
+
+Context: Elixir guard clauses are restricted to a whitelist of built-in functions (BIFs) for compilation efficiency and performance. Custom function calls, including Decimal.* functions, cause compilation failures.
+
+Decision: BAN all non-BIF function calls in guard clauses, including Decimal.*
+
+https://korczis.github.io/prismatic-site/adrs/adr-0080-decimal-guard-function-restriction/
+
+### ADR 81: String.to_atom Whitelist Policy (unknown, 2025-10-19)
+
+Context: Comprehensive codebase scan revealed 175 String.to_atom calls across the platform. This function creates unbounded atoms from runtime strings, posing a critical memory exhaustion vulnerability.
+
+Decision: BAN String.to_atom/1 in production code; REQUIRE String.to_existing_atom/1 with explicit whitelists
+
+https://korczis.github.io/prismatic-site/adrs/adr-0081-string-to-atom-whitelist-policy/
+
+### ADR 82: Claude Code v2.0.42+ Comprehensive Integration Strategy (unknown, 2025-11-15)
+
+Decision: Focus: Highest ROI features with immediate impact
+
+https://korczis.github.io/prismatic-site/adrs/adr-0082-claude-code-v2-integration-strategy/
+
+### ADR 83: Telemetry Event Standardization (unknown, 2025-10-19)
+
+Context: Analysis of existing telemetry infrastructure revealed inconsistent event naming, fragmented metadata, and missing instrumentation across critical paths, making observability difficult and monitoring unreliable.
+
+Decision: STANDARDIZE telemetry events with [:prismatic, module, action, phase] convention and mandatory metadata
+
+https://korczis.github.io/prismatic-site/adrs/adr-0083-telemetry-event-standardization/
+
+### ADR 84: WMD Contestability Contract (accepted, 2026-03-27)
+
+Context: Prismatic is a complex platform that produces decisions — risk scores, entity assessments, investigation verdicts, compliance recommendations. These decisions carry real consequences for real people.
+
+Decision: Introduce a minimal contestability contract as a structural checkpoint: Prismatic.Contestability.DecisionArtifact + Prismatic.Contestability.Validator.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0084-wmd-contestability-contract/
+
+### ADR 85: WMD Contestability Foundation (accepted, 2026-03-27)
+
+Context: Prismatic produces decisions through multi-agent orchestration, evidence aggregation, and confidence scoring. The existing PrismaticIntelligence app provides typed decisions with hypotheses, reasoning traces, and evaluation feedback.
+
+Decision: Scope boundary: This ADR covers only the type definitions and validation logic. It does NOT cover integration with the existing Decision pipeline, UI changes, new agents, or platform-wide enforcement.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0085-wmd-contestability-foundation/
+
+### ADR 86: Platform Scalability Renaissance (proposed)
+
+Context: The Prismatic Platform has reached a critical scalability inflection point with 5 CRITICAL architectural bottlenecks preventing evolution beyond Generation 18 Full Autonomy. Current platform statistics (1,090 agents, 223 commands, 141 apps, 2.7M LOC) are creating systemic failures that violate core doctrine principles.
+
+Decision: Implement COSMIC CLEARANCE Architecture Renaissance with 5 simultaneous interventions following ARCHER SUPREME protocols.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0086-platform-scalability-renaissance/
+
+### ADR 87: Umbrella Application Structure (accepted, 2024-01-15)
+
+Context: Structure: Traditional single Phoenix application with contexts.
+
+Decision: Purpose: Business logic, data models, and domain rules.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0087-umbrella-structure/
+
+### ADR 88: Security Model (accepted, 2024-01-20)
+
+Decision: Purpose: First line of defense against external threats.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0088-security-model/
+
+### ADR 89: Models Directory Architecture (unknown)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0089-models-directory/
+
+### ADR 90: OSINT Provider Architecture for Czech Registry Integration (accepted)
+
+Context: The Sig platform requires extensive Open Source Intelligence (OSINT) capabilities to access and integrate data from hundreds of Czech public and commercial registries.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0090-osint-provider-architecture/
+
+### ADR 91: UI Component System Implementation (accepted, 2025-01-28)
+
+Context: The current UI lacks reusable components. Chat interface has basic functionality but no component structure. Dashboard exists but components are not modularized.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0091-ui-component-system-implementation/
+
+### ADR 92: Front-end Conventions & Governance (TypeScript + Composition) (accepted, 2024-12-19)
+
+Context: These issues compound as the system grows, making refactoring risky and onboarding difficult.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0092-frontend-conventions-governance/
+
+### ADR 93: Enhanced LiveDashboard and Telemetry Implementation (accepted, 2025-01-10)
+
+Context: The system's complexity demands professional-grade monitoring and observability tools that can provide actionable insights into system behavior and performance characteristics.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0093-enhanced-livedashboard-telemetry-implementation/
+
+### ADR 94: Prismatic Singularity UI Architecture (accepted, 2025-10-06)
+
+Context: Current platform interfaces are fragmented across multiple dashboards without a unified consciousness-aware entry point that demonstrates the platform's transcendent capabilities and guides users through the journey toward technological singularity.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0094-prismatic-singularity-ui-architecture/
+
+### ADR 95: Production Asset Retention Strategy for Development Artifacts (accepted, 2025-01-13)
+
+Context: The user has specifically requested: "keep docs, tests, etc output assets event in docker image, in prod environment, so it can be accessed as static assets."
+
+https://korczis.github.io/prismatic-site/adrs/adr-0095-production-asset-retention-strategy/
+
+### ADR 96: Hot Code Swap and Module Versioning System (accepted, 2025-01-13)
+
+Context: Modern distributed systems require zero-downtime updates and maintenance capabilities. The Sig platform, being a mission-critical OSINT and multi-agent coordination system, needs the ability to update core modules without service interruption.
+
+Decision: We implement a comprehensive hot code swap and module versioning system that focuses on critical system modules while maintaining safety and auditability.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0096-hot-code-swap-module-versioning/
+
+### ADR 97: Workspace Scoping Architecture (implemented, 2025-12-21)
+
+Context: HAWKEYE visitor intelligence system needed to support multiple users with complete data isolation. Each user should only see their own tracking data, with no possibility of data leakage between users. The challenge was implementing this without massive schema changes or complex multi-tenancy infrastructure.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0097-workspace-scoping-architecture/
+
+### ADR 98: Browser E2E + MCP browser tooling (accepted, 2026-05-01)
+
+Context: These are the same problem viewed from two angles: something has to drive a real browser, capture screenshots/DOM/console/network, and surface the result to either a developer (CLI report) or an agent (MCP tool response).
+
+Decision: Build a single browser automation spine and expose it through two thin frontends.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0098-browser-e2e-mcp-integration/
+
+### ADR 99: AIAD Prompt Artifact Contract (unknown, 2026-07-19)
+
+Context: The committed AIAD prompt corpus (.aiad/prompts/), its shell tooling (scripts/aiad-prompt-{list,render,validate}.sh), its registry (PROMPT_REGISTRY.md) and its documentation do not agree: the registry documents 6 of 14 artifacts and advertises 6 nonexistent CLI verbs plus fabricated analytics; the validator crashes on its own corpus; the renderer permits…
+
+Decision: A file matching *.prompt.md located directly in the canonical root (flat, no recursion, symlinks excluded). Everything else in the root (README.md, PROMPT_REGISTRY.md, loose .md notes, subdirectories) is not an artifact and is invisible to discovery.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0099-aiad-prompt-artifact-contract/
+
+### ADR 100: Epistemic Maintenance Control Plane (accepted, 2026-07-14)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0100-epistemic-maintenance-control-plane/
+
+### ADR 101: docs/prompts Corpus Lifecycle (accepted, 2025-09-30)
+
+Decision: (63/66 files carried zero unique content). 6-8. Ownership/status/consumers: archive artifacts carry a required header block (Status: HISTORICAL, provenance commit, "no current implementation" disclaimer). Active ownership/consumer declarations are not applicable — nothing remains ACTIVE.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0101-docs-prompt-corpus-lifecycle/
+
+### ADR 102: Provenance Spine — Chain of Custody (Phase 07, slice P0) (proposed, 2026-07-20)
+
+Context: SHA-256, request_fingerprint, chain Source → Request → Artifact → Extraction → Assertion) and AssertionContract (claims carrying artifact_hash, corroboration math) are only ever validated (VerdictArtifactEnforcer, mix epistemic.enforce_contracts), never constructed by the collection pipeline.
+
+Decision: Introduce a provenance spine: every raw acquisition becomes a content-addressed, persisted Artifact; every derived claim carries its artifact_hash; every evidence/report link is a real FK; every exported report ships with a signed, immutable manifest.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0102-provenance-spine-chain-of-custody/
+
+### ADR 103: Canonical Cognitive Domain Model (Phase 07A) (proposed, 2026-07-21)
+
+Context: (apps/prismatic_dd/lib/prismatic_dd/schemas/case_record.ex:14), investigation_cases (apps/prismatic/lib/prismatic/investigations/case.ex:79), catch_cases (apps/prismatic/lib/prismatic/catch/case.ex:21), dd_decision_cases (apps/prismatic_dd/lib/prismatic_dd/schemas/decision_case.ex:37), ir_cases…
+
+Decision: (sesterská) — target product, jobs-to-be-done 16 alternativ, moat, NCLB embargo.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0103-canonical-cognitive-domain-model/
+
+### ADR 104: Transformation Architecture — One Engine, Two Kinds, Explicit Escapes (Phase 07, P1) (proposed, 2026-07-21)
+
+Decision: :derivation transformace (spec().id = "prompt.<definition_id>", template + output contract = input_schema/output_schema).
+
+https://korczis.github.io/prismatic-site/adrs/adr-0104-transformation-architecture/
+
+### ADR 105: Artifact, Provenance & Graph Architecture (proposed, 2026-07-21)
+
+Context: SHA-256 content addressing — konvergence je tedy levná (viz Decision 1).
+
+Decision: state_hash pro fidelity verifikaci, full+delta sekvence, unique (session_id, sequence) — mutable session, immutable hash-verifikovaný snapshot.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0105-artifact-provenance-graph-architecture/
+
+### ADR 106: Case Consolidation — jeden kanonický Case (Phase 07, slice P1.3) (proposed, 2026-07-20)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0106-case-consolidation/
+
+### ADR 107: Product Positioning & Competitive Landscape (proposed, 2026-07-20)
+
+Decision: Case konsolidace P1, Continuous Case P1,5), nikoli feature paritou s konkurencí.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0107-product-positioning-competitive-landscape/
+
+### ADR 108: Migration Roadmap & Deletion Strategy (Phase 07) (proposed, 2026-07-21)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0108-migration-roadmap-deletion-strategy/
+
+### ADR 109: Rekurzivní bidirekcionální referenční topologie — jádrová vrstva (schema + resolver + NLLB rozšíření) (accepted, 2026-07-22)
+
+https://korczis.github.io/prismatic-site/adrs/adr-0109-reference-topology-core/
+
+### ADR 110: Obsidian Knowledge Vault + Markdown Knowledge Compiler (Phase 1) (accepted, 2026-08-23)
+
+Context: The repository holds 21,714 tracked Markdown files (excluding the garden/ submodule) with no unified cross-referenced knowledge layer — docs/, .aiad/, and apps/*/docs/ each have their own local structure, ADR numbering is not globally consistent (see _system/conflicts.md in the generated vault for live-detected drift examples), and there is no single place…
+
+Decision: Both are recorded as "sibling systems, not duplicates, with a real future integration point" — see Consequences below. mix check.doctrines's CDUP pillar concerns new definitions of existing components; Knowledge.Node is not a redefinition of Prismatic.Evidence.Reference.Node (different module, different persistence model, different invocation path), but the naming similarity is exactly the kind of thing CDUP exists to make someone write down, so it's written down here.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0110-obsidian-knowledge-vault-and-markdown-compiler/
+
+### ADR 111: Authority Boundary for Self-Modifying Subsystems (proposed, 2026-08-27)
+
+Context: Prismatic contains a large autonomy and safety surface: a metacognitive self-model, a capability registry with self-registration, dynamic agent lifecycle management, several evolution engines, a code generator, an IR→PVM execution pipeline, and an extensive prismatic_safety application (58 modules, ~60k LOC).
+
+Decision: PrismaticAgents.Capability.Registry records what an agent can do. It is not, and must not become, a record of what an agent may do. Authority is a separate concept requiring a separate mechanism; until that mechanism exists, no code may treat registry membership, self-registration, or capability discovery as permission.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0111-authority-boundary-for-self-modifying-subsystems/
+
+### ADR 112: Milestone Execution Protocol — a planning plane over GitLab (proposed, 2026-08-31)
+
+Context: /gitlab and /commit skills). It creates one rich issue at a time, dedupes by exact open title, and defaults the milestone to the first active one (the 2026-05-08 hygiene audit attributed 105 misrouted issues to that default).
+
+Decision: Introduce a planning plane — Prismatic.Milestones in apps/prismatic — that compiles a typed milestone specification into a validated issue DAG and projects it into GitLab, and keep the control/record plane in GitLab and the execution plane behind a seam.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0112-milestone-execution-protocol/
+
+### ADR 113: Vendor-neutral session continuity protocol (.ai/) (superseded, 2026-09-01)
+
+Context: Prismatic's existing session-continuity surface, .claude/session-context/, is Claude-native: its store is driven by the /session skill and its conventions are written for one client.
+
+Decision: /session (Claude-native notes), with disjoint descriptions cross-referencing each other; /backup restricted to tagging and pushing already-committed work.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0113-vendor-neutral-session-continuity-protocol/
+
+### ADR 114: Majordomus as the supervisory control layer (.ai/) (proposed, 2026-09-13)
+
+Context: ADR-0113 ported hzs_radar's .ai/ session-continuity protocol as hand-maintained POSIX shell: scripts/handover, scripts/ai-context, scripts/prompt-log, a UserPromptSubmit adapter and an aggregator of six test scripts. Every one of those is code this repository has to keep alive.
+
+Decision: Adopt Majordomus (v0.6.0 at adoption) and retire the ADR-0113 port.
+
+https://korczis.github.io/prismatic-site/adrs/adr-0114-majordomus-supervisory-control-layer/
+
+## Doctrine
+
+### 3NL: Three-Nested-Loops
+
+- L1: Logic Layer Active
+- L2: Neural Layer Active
+- L3: Linguistic Layer Active
+- Cross-layer validation
+- No enforcement module; serves as design heuristic.
+
+https://korczis.github.io/prismatic-site/doctrine/3nl/
+
+### NMND: No Mercy, No Doubts
+
+- Zero tolerance: no incomplete implementations, no quality violations, no untested code
+- Test file coverage: changed modules MUST have corresponding test files + regression tests for bug fixes
+- Zero shortcuts: NO stubs/mocks/placeholders/FIXME/TODO in lib/ code
+- Session discipline: GitLab issues + continuous commits + push to remote + --no-verify FORBIDDEN
+- Pre-commit hooks MUST validate NMND compliance
+
+https://korczis.github.io/prismatic-site/doctrine/nmnd/
+
+### NWB: No Way Back
+
+- Permanent architecture; no temporary hacks
+- No rollback scenarios; design solutions that cannot be reverted without breaking the system
+- Progressive enhancement; each change improves the system permanently
+- No backwards compatibility shims; clean breaks preferred over compatibility shims
+- Architecture reviews MUST validate NWB compliance
+
+https://korczis.github.io/prismatic-site/doctrine/nwb/
+
+### FLLM: Flowbite LLM
+
+- No inline styles (style="...")
+- No <style> tag blocks in templates
+- No custom CSS class definitions in source .css files
+- Tailwind utility classes preferred (or @apply)
+- Pre-commit advisory + CI blocking. Does NOT verify specific Flowbite component usage.
+
+https://korczis.github.io/prismatic-site/doctrine/fllm/
+
+### M5M: Max 5 Minutes
+
+- All tasks broken into steps of ≤5 minutes
+- Mandatory 1-minute break after every 5-minute step
+- Real-time step completion + duration tracking
+- Advisory enforcement across agents and workflows
+
+https://korczis.github.io/prismatic-site/doctrine/m5m/
+
+### NCLB: No Claim Left Behind
+
+- Universal claim validation: every platform claim MUST be backed by verifiable evidence
+- Dynamic evidence collection: real-time data from live systems, no hardcoded values
+- Validation pipeline: batch claim-evidence validation in CI via mix truth.validate and mix check.consistency
+- Cross-platform consistency: all docs synchronized with live evidence
+- Pre-commit hooks + CI gates MUST validate all claims
+
+https://korczis.github.io/prismatic-site/doctrine/nclb/
+
+### TACH: Total Assurance Comprehensive Hardened
+
+- Unit tests: every lib/*.ex module MUST have corresponding _test.exs with assertions
+- Property tests: pure/stateless modules (validators, parsers, encoders) MUST use ExUnitProperties
+- Integration tests: cross-app modules MUST have @tag :integration tests
+- E2E tests: LiveView/Controller changes MUST have Wallaby @tag :e2e tests
+- Benchmarks: performance-critical code (GenServer/ETS-heavy) MUST have Benchee benchmarks
+- Pre-commit hook 20-tach-enforcement BLOCKS commits missing test coverage
+
+https://korczis.github.io/prismatic-site/doctrine/tach/
+
+### ZERO: Zero Error Runtime Operations
+
+- No bare rescue _ -> ... blocks
+- No String.to_atom/1 on untrusted input
+- No unsafe :erlang.binary_to_term/1 (must use :safe option)
+- No Process.sleep in GenServer handlers
+- Structured error handling required
+
+https://korczis.github.io/prismatic-site/doctrine/zero/
+
+### PERF: Performance Engineering Runtime Fence
+
+- No N+1 queries
+- No unbounded Repo.all
+- No sync calls in async handlers
+- No length/1 for emptiness checks (use [] == or Enum.empty?/1)
+- Efficient data structures required
+
+https://korczis.github.io/prismatic-site/doctrine/perf/
+
+### SEAL: Security Enforcement Absolute Lock
+
+- No SQL injection (parameterized queries only)
+- No hardcoded secrets (System.get_env/1)
+- No Code.eval_string/1 with user input
+- No command injection
+- OWASP compliance
+
+https://korczis.github.io/prismatic-site/doctrine/seal/
+
+### DEPS: Dependency Engineering Protection Standard
+
+- Version constraints mandatory
+- No unstable git branches as deps
+- Runtime/compile separation
+- Override justification required
+
+https://korczis.github.io/prismatic-site/doctrine/deps/
+
+### DOCS: Documentation Omnipresent Comprehensive Standard
+
+- @moduledoc mandatory on every module
+- @doc + iex> doctests mandatory on public functions
+- @spec for public functions
+- Executable documentation (NMND-aligned)
+
+https://korczis.github.io/prismatic-site/doctrine/docs/
+
+### OTEL: Observability Telemetry Enforcement Layer
+
+- GenServer telemetry mandatory
+- Controller/LiveView logging
+- Rescue block logging (no silent rescues)
+- API call instrumentation
+
+https://korczis.github.io/prismatic-site/doctrine/otel/
+
+### GITL: GitLab Integration & Traceability Linkage
+
+- Conventional commit format validation (feat:/fix:/refactor:/perf:/build:/ci:/style:/test:/revert:/docs:/chore:/session:)
+- Commit-issue linkage STRICTLY BLOCKING under NMND (hook v3.0.0+, 2026-05-03) — every commit MUST contain #NNN reference.
+- Label taxonomy advisory
+- Milestone tracking advisory
+
+https://korczis.github.io/prismatic-site/doctrine/gitl/
+
+### KNOW: Knowledge Coverage
+
+- Glossary coverage for new modules (advisory)
+- Academy topics advisory
+- Labs exercises advisory
+
+https://korczis.github.io/prismatic-site/doctrine/know/
+
+### RDME: README Required In Every App
+
+- README.md in every umbrella app
+- Parent navigation links
+- Standard structure enforced
+
+https://korczis.github.io/prismatic-site/doctrine/rdme/
+
+### NLLB: No Link Left Behind
+
+- All internal links resolve
+- Pre-commit hook enforced
+- Zola content symlink validated
+- Skip list: http://, https://, mailto:, #anchor, /absolute, @/ (Zola content-root)
+- Excluded dirs: .aiad/agents/backups/, .claude/archive/, .claude/archives/, .claude/backups/, .claude/modernization-2025-10-30/, session-context dirs
+
+https://korczis.github.io/prismatic-site/doctrine/nllb/
+
+### HYGIENE: Repository Hygiene
+
+- No .DS_Store or Apple metadata files
+- Untracked artifact prevention (e.g., backup tarballs)
+- Pre-commit blocking via .githooks/pre-commit.d/50-apple-metadata-prevention
+
+https://korczis.github.io/prismatic-site/doctrine/hygiene/
+
+### BURL: Base URL Hygiene
+
+- Every absolute href, src, fetch() URL, and window.location assignment in promo templates (sites/promo/templates/**/*.html), promo static JS (sites/promo/static/**/*.js), and case-shared JS (cases/_shared/*.js) that targets a site sub-tree (e.g. /cases/…
+
+https://korczis.github.io/prismatic-site/doctrine/burl/
+
+### CDUP: Component Duplication Prevention
+
+- Five UI-helper function names are RESERVED for the canonical shared module PrismaticWeb.Components.CaseBadges. Defining them as defp (or def) elsewhere under apps/prismatic_web/lib/prismatic_web/{live,components}/** is FORBIDDEN.
+
+https://korczis.github.io/prismatic-site/doctrine/cdup/
+
+### TEAM: Team Doctrine: Never Bypass Quality Gates
+
+- When a quality gate fails, fix the underlying violation — regardless of who introduced it, even if it's pre-existing platform debt. Bypass mechanisms exist only for documented infrastructure narrow cases, never for legitimate violations.
+
+https://korczis.github.io/prismatic-site/doctrine/team/
+
+### SCTX: Session Context Timestamp Enforcement Doctrine
+
+- Scans for new .md files in .claude/session-context/
+- Validates format: preferred YYYY-MM-DD-{slug}.md OR legacy {anything}.md
+- Accepts both UPPERCASE and lowercase in slugs (for backwards compat)
+- Blocks only non-.md files (e.g., .txt, .json)
+- Provides helpful error message with examples
+- Does NOT rename files; error message guides user to rename before retry
+
+https://korczis.github.io/prismatic-site/doctrine/sctx/
+
+### FAST
+
+
+https://korczis.github.io/prismatic-site/doctrine/fast/
+
+## Governance rules
+
+- majordomus.adr-integrity (blocking): Architecture decision integrity. Every architecture decision the repository holds parses against the decision contract, claims an identity nothing else claims, and every relation and reference it makes resolves. https://korczis.github.io/prismatic-site/governance/rule-majordomus-adr-integrity/
+- majordomus.ai-layout-integrity (blocking): AI layer integrity. The repository's AI layer is real: the manifest declares a format this executable reads and every section it names exists, the checkout-local half is ignored by git and nothing under it is tracked, and no project data remains under the pre-.ai .majordomus/ path. https://korczis.github.io/prismatic-site/governance/rule-majordomus-ai-layout-integrity/
+- majordomus.blocker-resolution (blocking): Blocker resolution. No task can be completed while any question on this branch is unresolved; it can still be finished as blocked, partial, no_match or failed. https://korczis.github.io/prismatic-site/governance/rule-majordomus-blocker-resolution/
+- majordomus.bootstrap-integrity (blocking): Bootstrap integrity. The path from a human reader to the AI layer is unbroken — README.md names AGENTS.md, every generated instruction file points at .ai/README.md, and none of them carries a rule of its own. https://korczis.github.io/prismatic-site/governance/rule-majordomus-bootstrap-integrity/
+- majordomus.candidates-reviewed (advisory): Candidates are reviewed. A review queue that grows without bound is not reviewed. More candidates than the policy cap, a candidate that has waited longer than the policy age, or a candidate the tree does not track, is reported, not stopped; both numbers are declared once in the policy. https://korczis.github.io/prismatic-site/governance/rule-majordomus-candidates-reviewed/
+- majordomus.catalogue-integrity (blocking): Catalogue integrity. Every use case and application describes the tool in terms the tool has — each command, doctrine and claim it names exists, and the two catalogues reference each other in both directions. https://korczis.github.io/prismatic-site/governance/rule-majordomus-catalogue-integrity/
+- majordomus.checkpoint-freshness (advisory): Checkpoint freshness. A task whose last checkpoint is older than its profile's interval is reported, not stopped. https://korczis.github.io/prismatic-site/governance/rule-majordomus-checkpoint-freshness/
+- majordomus.command-coverage (blocking): Every public command is exercised and refuted. Every public command has a behavioural test and a negative test, computed from the registry and the coverage each case declares about itself rather than from a list someone maintains. https://korczis.github.io/prismatic-site/governance/rule-majordomus-command-coverage/
+- majordomus.command-surface (blocking): The command surface is declared and reconciled. Every command the binary dispatches is described by the shipped registry, every command the registry declares public is dispatched, and a command is public exactly when the usage text lists it. https://korczis.github.io/prismatic-site/governance/rule-majordomus-command-surface/
+- majordomus.completion-gates (blocking): Completion is gated. A task reaches the outcome completed only when no validation gate its own change set selects is known to be failing, and a gate's verdict discharges nothing once the files that select it have changed since the run. https://korczis.github.io/prismatic-site/governance/rule-majordomus-completion-gates/
+- majordomus.context-budget (blocking): Context budget. The always-loaded projection stays within its line budget, every reference in it resolves, it states no count that will go stale, and the assembled context fits the builder's own budget. https://korczis.github.io/prismatic-site/governance/rule-majordomus-context-budget/
+- majordomus.context-integrity (blocking): Context integrity. Every directory of the AI layer carries a context document, each one carries the contract, they compose into one deterministic chain for every path, and a tree that does not validate resolves nothing. https://korczis.github.io/prismatic-site/governance/rule-majordomus-context-integrity/
+- majordomus.dag-integrity (blocking): Dependency graph integrity. The issue dependency graph is acyclic, every edge names an issue that exists, and no issue is executing ahead of a dependency that is not done. https://korczis.github.io/prismatic-site/governance/rule-majordomus-dag-integrity/
+- majordomus.decision-records (advisory): Decision records. Every entry in decisions.md carries the task, the head and the reason, so a decision can be found by the worker who needs it. https://korczis.github.io/prismatic-site/governance/rule-majordomus-decision-records/
+- majordomus.decision-threshold (blocking): The decision threshold. A change that is hard to reverse records the decision behind it as a decision record, and names what it put in force; an ordinary change does not. https://korczis.github.io/prismatic-site/governance/rule-majordomus-decision-threshold/
+- majordomus.define-done-first (advisory): Define done before executing. The finish contract is evaluated line by line, and nothing else counts as done. https://korczis.github.io/prismatic-site/governance/rule-majordomus-define-done-first/
+- majordomus.deployment-contract (blocking): A deployment is described once, and every artifact built from it is generated from it. A deployment of the executable is a canonical object of the layer against a closed contract; the container definition and its ignore file are projections of it, never a second description. https://korczis.github.io/prismatic-site/governance/rule-majordomus-deployment-contract/
+- majordomus.depth-is-not-verbosity (advisory): Execution depth is not output verbosity. Think as hard as the task needs; report as briefly as the profile says. https://korczis.github.io/prismatic-site/governance/rule-majordomus-depth-is-not-verbosity/
+- majordomus.doctrine-wiring-integrity (blocking): Doctrine wiring integrity. Every doctrine in this registry resolves to a validator that exists, is reached from every command it names, propagates failure, is proved by a test, and is run by CI — and every validator in the source is declared here. https://korczis.github.io/prismatic-site/governance/rule-majordomus-doctrine-wiring-integrity/
+- majordomus.enforcement-wiring (blocking): Enforcement wiring. Every enforcement the policy declares is invoked by the hook it names, from a file the dispatcher will actually execute, without swallowing the exit code. https://korczis.github.io/prismatic-site/governance/rule-majordomus-enforcement-wiring/
+- majordomus.externalise-decisions (advisory): Externalise decisions and durable state. A decision you make goes into a record, dated, with what was rejected and why; a question for a person goes into the questions store. https://korczis.github.io/prismatic-site/governance/rule-majordomus-externalise-decisions/
+- majordomus.handover-integrity (blocking): Handover integrity. The resolver runs and reports either the record for this worktree and branch or its clean absence; a malformed record is never silently skipped, and a record describing a history this checkout no longer has is reported. https://korczis.github.io/prismatic-site/governance/rule-majordomus-handover-integrity/
+- majordomus.handovers-carry-state (advisory): Handovers transfer state, not transcripts. A handover says what is true now and the one next action; never conversation history. https://korczis.github.io/prismatic-site/governance/rule-majordomus-handovers-carry-state/
+- majordomus.isolated-parallelism (advisory): Parallel work requires isolation. Do not start a second task in a checkout that already has one; overlapping claims across worktrees are reported. https://korczis.github.io/prismatic-site/governance/rule-majordomus-isolated-parallelism/
+- majordomus.justified-escalation (advisory): Escalate capability and effort only when justified. The profile sets the default capability and effort; escalation is recorded, never assumed. https://korczis.github.io/prismatic-site/governance/rule-majordomus-justified-escalation/
+- majordomus.knowledge-graph (advisory): Knowledge graph integrity. The graph the knowledge compiler builds from what the repository states has one node per identity, no edge with a missing end or without provenance, and no declared path or tracked source that no longer exists; a broken owned reference is a failure, a broken link an author wrote in prose is not. https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-graph/
+- majordomus.knowledge-integrity (blocking): Knowledge integrity. Every knowledge record is one evidenced, well-formed assertion. It is valid against its schema with no unknown key, its identity is unique and equals its file name, a verified record carries provenance, every reference it names resolves, a superseded record says what replaced it or why it was rejected, a candidate… https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-integrity/
+- majordomus.knowledge-observed (blocking): Knowledge observation. While episodes keep closing, the knowledge they produced must keep being derived. A closed episode no derivation followed, once it is older than the freshness threshold, is a stopped writer; a lifecycle whose close path never calls the deriver while the policy switch is on is a writer that was never started. https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-observed/
+- majordomus.layout-integrity (advisory): Layout integrity. The directories the durable commands write into are installed rather than created on first use. https://korczis.github.io/prismatic-site/governance/rule-majordomus-layout-integrity/
+- majordomus.ledger-integrity (blocking): Ledger integrity. Every line of the append-only ledger is a well-formed event; the one durable record nothing else can reconstruct stays readable. https://korczis.github.io/prismatic-site/governance/rule-majordomus-ledger-integrity/
+- majordomus.lifecycle-observed (blocking): Lifecycle observation. A store that can be read is not a store that is being written. While episodes go on opening, the records a future worker resumes from must go on advancing, every lifecycle event received must leave evidence it arrived, and an episode that outlives the staleness threshold must be named rather than left open. https://korczis.github.io/prismatic-site/governance/rule-majordomus-lifecycle-observed/
+- majordomus.minimum-sufficient-context (advisory): Load minimum sufficient context. The profile says what to load; discover everything that may apply and load only what does. https://korczis.github.io/prismatic-site/governance/rule-majordomus-minimum-sufficient-context/
+- majordomus.note-integrity (blocking): Note integrity. Every outcome needs a note carrying the sections that outcome requires, and no transcript. https://korczis.github.io/prismatic-site/governance/rule-majordomus-note-integrity/
+- majordomus.obligation-closure (blocking): Obligation closure. A task that declares obligations reaches the outcome completed only when each one is established by the tool or has evidence, and that evidence still describes the tree or the commit it was taken over. https://korczis.github.io/prismatic-site/governance/rule-majordomus-obligation-closure/
+- majordomus.one-worker-one-scope (advisory): One worker, one clear scope. A task claims the paths it may touch, and touches only those. https://korczis.github.io/prismatic-site/governance/rule-majordomus-one-worker-one-scope/
+- majordomus.policy-completeness (blocking): Policy completeness. Every policy value the code reads is declared in the skeleton policy, and no reader carries its own default for one. https://korczis.github.io/prismatic-site/governance/rule-majordomus-policy-completeness/
+- majordomus.policy-integrity (blocking): Policy integrity. The policy and every profile parse, declare version 1, and carry no key the schema does not define. https://korczis.github.io/prismatic-site/governance/rule-majordomus-policy-integrity/
+- majordomus.profile-requirements (blocking): Profile requirements. A profile may demand more than the shared contract — a regression test, a decision record — and finish refuses without it. https://korczis.github.io/prismatic-site/governance/rule-majordomus-profile-requirements/
+- majordomus.project-integrity (blocking): Project model integrity. Every milestone and issue file parses, carries the id its filename claims, and contains no key nobody reads. https://korczis.github.io/prismatic-site/governance/rule-majordomus-project-integrity/
+- majordomus.projection-integrity (blocking): Projection integrity. Every generated instruction file exists, matches the stamp it carries, and is never silently overwritten after a hand edit. https://korczis.github.io/prismatic-site/governance/rule-majordomus-projection-integrity/
+- majordomus.prompt-capture (blocking): Prompt capture is proven, or reported unavailable. A repository that declares prompt capture has it wired below the model and proven by running it; the archive stays ignored and untracked, every prompt is present as both a record and a rendering, and neither carries anything the model said. https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-capture/
+- majordomus.prompt-continuity (blocking): A prompt record carries its own identity, is bounded, and is private. Every captured prompt names the episode it belongs to or says why it cannot; the archive is readable by its owner alone, bounded by a declared retention policy, and never holds credential material verbatim. https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-continuity/
+- majordomus.prompt-integrity (blocking): Prompt integrity. Every repository-local prompt asset renders, and every token in it is one the renderer knows. https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-integrity/
+- majordomus.publication-currency (blocking): A session does not finish behind its own published site. A repository that publishes has a second tree — the one the public is being served — and no commit-level gate can measure it, because no change to any file can make it right or wrong. https://korczis.github.io/prismatic-site/governance/rule-majordomus-publication-currency/
+- majordomus.questions-store-integrity (blocking): Questions store integrity. Every entry in open-questions.md parses, because a gate that cannot read an entry can be bypassed by mistyping one. https://korczis.github.io/prismatic-site/governance/rule-majordomus-questions-store-integrity/
+- majordomus.record-changed-files (advisory): A record's changed_files names the work, not the tool's exhaust. The changed_files block of a checkpoint, a handover or a closed session names what the episode produced. Paths a declaration already calls generated, projected or local are classified out, and the classification reads those declarations rather than a list of its own. https://korczis.github.io/prismatic-site/governance/rule-majordomus-record-changed-files/
+- majordomus.retention-caps (blocking): Retention caps. The ledger, the handovers, the checkpoints and the session records stay under the caps the policy sets, so durable state does not grow without bound. https://korczis.github.io/prismatic-site/governance/rule-majordomus-retention-caps/
+- majordomus.roadmap-integrity (blocking): The roadmap is a projection, never a document. No document is a second authority for the roadmap. While a hand-written roadmap table exists, it can neither list a version no milestone declares nor hide one the model does. https://korczis.github.io/prismatic-site/governance/rule-majordomus-roadmap-integrity/
+- majordomus.rule-package-integrity (blocking): Rule package integrity. The repository's effective rule set is real: the vendored baseline matches its manifest file for file, every rule resolves with its dependencies and no two claim one identity, and no project rule reuses the vendored namespace. https://korczis.github.io/prismatic-site/governance/rule-majordomus-rule-package-integrity/
+- majordomus.schema-integrity (blocking): Every object has a schema, and the rules resolve in one stated order. The order the rules apply in is written down rather than left in the code; every kind the tool reads declares a schema, every schema is named by a kind, and every path under the repository's AI layer is claimed by a source so that nothing is carried through unvalidated. https://korczis.github.io/prismatic-site/governance/rule-majordomus-schema-integrity/
+- majordomus.scope-integrity (blocking): Scope integrity. A task touches only the paths it claimed; work found elsewhere is not accepted as done. https://korczis.github.io/prismatic-site/governance/rule-majordomus-scope-integrity/
+- majordomus.session-lifecycle (blocking): The episode boundary is drawn below the model, and its working context is local. Where a provider fires session events, the episode is opened and closed by that provider's hook rather than by the model, the start event hands the worker the bounded briefing the policy declares, and the working context each open freezes stays under the ignored half of the layer, carries the declared keys, and never… https://korczis.github.io/prismatic-site/governance/rule-majordomus-session-lifecycle/
+- majordomus.session-records (blocking): Session records are shared objects with a closed field set. A closed execution episode is written once, into the layer's sessions section, against a schema that admits what the repository can prove and nothing else. https://korczis.github.io/prismatic-site/governance/rule-majordomus-session-records/
+- majordomus.sessions-are-workers (advisory): Sessions are workers, not memory. Durable state lives in records the repository keeps, never in a conversation. https://korczis.github.io/prismatic-site/governance/rule-majordomus-sessions-are-workers/
+- majordomus.skill-integrity (blocking): Skill integrity. Every skill the repository declares parses against the skill contract, names the directory it lives in, carries its sections, describes itself in terms no other skill uses, and every skill or example it refers to exists. https://korczis.github.io/prismatic-site/governance/rule-majordomus-skill-integrity/
+- majordomus.state-consistency (blocking): State consistency. The task record still describes this checkout — same branch, and HEAD at or ahead of the recorded commit. https://korczis.github.io/prismatic-site/governance/rule-majordomus-state-consistency/
+- majordomus.task-continuity (advisory): Task continuity. A task finished as partial or blocked should leave a handover record, not only a note section. https://korczis.github.io/prismatic-site/governance/rule-majordomus-task-continuity/
+- majordomus.task-on-the-mesh (blocking): A task on a repository whose mesh is enabled works on the mesh. When the repository declares its mesh enabled, an active task's scope is claimed on the mesh — start brings the checkout's shared server up and claims it, check and finish claim it again when a server answers — and a task completed without that claim is refused. https://korczis.github.io/prismatic-site/governance/rule-majordomus-task-on-the-mesh/
+- majordomus.use-case-coverage (blocking): Use-case coverage. Every public command, and every guaranteed claim and MCP tool the policy asks for, is named and run by at least one active use case whose scenario executes against the real tool; a gap is a failure or a report according to the policy, never silence. https://korczis.github.io/prismatic-site/governance/rule-majordomus-use-case-coverage/
+- majordomus.verification-integrity (blocking): Verification integrity. Completion requires a verification command that actually ran and exited 0 over a tree that did not change under it; its exit code, duration and tree are recorded. https://korczis.github.io/prismatic-site/governance/rule-majordomus-verification-integrity/
+- majordomus.verify-outcomes (advisory): Verify outcomes, not activity. A test that ran and passed is evidence; a sentence saying it did is not. https://korczis.github.io/prismatic-site/governance/rule-majordomus-verify-outcomes/
+- project.mesh-consulted-every-step (blocking): Every completed step is reported, reviewed and coordinated on the mesh before the next one. After each completed step of a task a session updates its mesh session, reads its peers and the open review requests, answers those that touch its paths or issues, addresses the answers to its own requests, and asks the mesh to review the step it completed. https://korczis.github.io/prismatic-site/governance/rule-project-mesh-consulted-every-step/
+- project.overlap-settled-by-peers (advisory): Two sessions that touch the same tracked paths settle it themselves, with an independent review. An overlap between sessions is read from the working trees, settled by the sessions involved with a recorded independent review, and brought to the owner only for what is the owner's to decide. https://korczis.github.io/prismatic-site/governance/rule-project-overlap-settled-by-peers/
+- project.research-evidence (blocking): Research deliverables carry typed, linked, cross-checked claims. A research report or due-diligence deliverable states for every claim how it is known, links it to its source, and says whether a second independent source agrees. https://korczis.github.io/prismatic-site/governance/rule-project-research-evidence/
+- project.task-in-own-checkout (advisory): Open a task only in a checkout whose changes are yours. A task is started in a checkout only when every uncommitted change in it belongs to that task's worker; otherwise the work moves to a worktree of its own or runs without a task. https://korczis.github.io/prismatic-site/governance/rule-project-task-in-own-checkout/
+- project.tests-leave-the-tree-clean (advisory): A test run leaves the working tree as it found it. No test writes to a tracked file; whatever a test produces goes to a temporary location the test owns. https://korczis.github.io/prismatic-site/governance/rule-project-tests-leave-the-tree-clean/

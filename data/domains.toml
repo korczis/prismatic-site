@@ -1,0 +1,82 @@
+# The domains the site groups the platform's umbrella applications into. Words only, written
+# by hand; which application belongs where is derived: the first domain with a pattern that
+# matches the application's name wins (scripts/mine.mjs), and an application no pattern matches
+# stops the miner, so a new application can never fall silently into the wrong place.
+# icon: a Flowbite icon name (templates/partials/icon.html).
+
+[[domain]]
+id = "osint"
+name = "OSINT and sources"
+icon = "globe"
+summary = "Adapters to public registries, courts, sanctions lists, networks and the open web, with the crawlers and browser automation that reach the sources without an API."
+match = ["^prismatic_osint_", "^prismatic_re_sources$", "^prismatic_czech_", "^prismatic_isds$", "^prismatic_crawler", "^prismatic_browser", "^prismatic_visitor_intelligence$", "^prismatic_property_intelligence$"]
+
+[[domain]]
+id = "due-diligence"
+name = "Due diligence and compliance"
+icon = "briefcase"
+summary = "Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report."
+match = ["^prismatic_dd$", "^prismatic_cer$", "^prismatic_compliance$", "^prismatic_presales$", "^prismatic_power_graph$", "^prismatic_hawkeye"]
+
+[[domain]]
+id = "perimeter"
+name = "Perimeter and security"
+icon = "shield"
+summary = "External attack surface management: asset discovery, security ratings and the posture checks behind NIS2-style obligations."
+match = ["^prismatic_perimeter", "^prismatic_quantum_security$", "^prismatic_auth$", "^prismatic_audit$"]
+
+[[domain]]
+id = "reasoning"
+name = "Intelligence and reasoning"
+icon = "brain"
+summary = "Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is."
+match = ["^prismatic_intelligence", "^prismatic_deduction$", "^prismatic_logic_prolog$", "^prismatic_lean$", "^prismatic_nabla$", "^prismatic_monte_carlo$", "^prismatic_simulation$", "^prismatic_bifurcation$", "^prismatic_algorithms$", "^prismatic_patterns$", "^prismatic_detection_engine$", "^prismatic_manipulation$", "^prismatic_issue_intel$", "^prismatic_quality_intelligence$", "^prismatic_mycelial_nx$", "^prismatic_nexus$", "^prismatic_prisc$"]
+
+[[domain]]
+id = "agents"
+name = "Agents and models"
+icon = "robot"
+summary = "The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them."
+match = ["^prismatic_agents$", "^prismatic_claude$", "^prismatic_ollama$", "^prismatic_mcp$", "^prismatic_blackboard$", "^prismatic_conversations$", "^prismatic_embodiment$", "^prismatic_transcendence$", "^prismatic_hydra$", "^prismatic_audio$"]
+
+[[domain]]
+id = "ai-safety"
+name = "AI safety and alignment"
+icon = "scale"
+summary = "Interpretability, transparency, value alignment and the safety layer that is meant to keep automated work inside its bounds."
+match = ["^app_ai_", "^prismatic_ai_alignment_core$", "^ai_compliance_audit$", "^prismatic_safety$", "^prismatic_resilience$"]
+
+[[domain]]
+id = "ir-pvm"
+name = "IR and process VM"
+icon = "cpu"
+summary = "An intermediate representation for investigation workflows, compiled to bytecode and run on a process virtual machine that can trace every instruction."
+match = ["^prismatic_ir_pvm"]
+
+[[domain]]
+id = "storage"
+name = "Storage"
+icon = "database"
+summary = "Polyglot persistence behind one interface: PostgreSQL, ETS, DuckDB, a graph database and full-text search."
+match = ["^prismatic_storage"]
+
+[[domain]]
+id = "platform"
+name = "Platform core"
+icon = "layers"
+summary = "The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health."
+match = ["^prismatic$", "^prismatic_core$", "^prismatic_kernel$", "^prismatic_system$", "^prismatic_supervisor$", "^prismatic_api$", "^prismatic_telemetry$", "^prismatic_health$", "^prismatic_tracking$", "^prismatic_meta_registry$"]
+
+[[domain]]
+id = "experience"
+name = "Web and learning"
+icon = "window"
+summary = "The Phoenix LiveView workspace people use, and the academy and labs that teach and demonstrate the methods."
+match = ["^prismatic_web$", "^prismatic_academy$", "^prismatic_labs$", "^prismatic_flatzone$"]
+
+[[domain]]
+id = "tooling"
+name = "Developer tooling"
+icon = "wrench"
+summary = "What keeps the code honest: custom Credo checks, the architecture doctrine as code, developer tasks and an IDE integration."
+match = ["^prismatic_dev$", "^prismatic_tooling$", "^prismatic_credo$", "^prismatic_3nl$", "^app_ide$"]

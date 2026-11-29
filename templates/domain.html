@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block viz %}{% set kinds = ["treemap"] %}{% include "partials/viz-scripts.html" %}<script src="{{ get_url(path='js/components/apps-table.js', cachebust=true) }}" defer></script>{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{%- set d = v.domains[page.extra.key] %}
+{%- set dt = v.domain_totals[d.id] %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+    {{ <stat value={(dt.apps) ~ ""} label="Applications" icon={d.icon} /> }}
+    {{ <stat value={dt.modules | num_format} label="Modules" icon="cube" /> }}
+    {{ <stat value={dt.lines | num_format} label="Lines in lib/" icon="code" /> }}
+    {{ <stat value={dt.tests | num_format} label="Test files" icon="check" /> }}
+  </div>
+  {{ <viz id="domain-size" kind="treemap" label={"Inside " ~ d.name} caption="This domain's applications sized by the measure you choose; click one to open it." height="420" src="data/graph.json" defaults={'{"domain":"' ~ d.id ~ '"}'} /> }}
+  {% <card> %}
+    {{ <card_head title="Applications" id="apps-title" lead={"Every application whose name the domain's patterns in data/domains.toml match."} /> }}
+    {%- set rows = v.apps_by_domain[d.id] %}{% set show_domain = false %}
+    {% include "partials/apps-table.html" %}
+  {% </card> %}
+  <nav aria-label="Other domains" class="flex flex-wrap gap-2">
+    {%- for o in p.domains %}{% if o.id != d.id %}<a href="{{ config.base_url }}/domains/{{ o.id }}/" class="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm font-medium text-gray-900 hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700">{{ <icon name={o.icon} class="h-4 w-4" /> }}{{ o.name }}</a>{% endif %}{% endfor %}
+  </nav>
+</div>
+{% endblock content %}

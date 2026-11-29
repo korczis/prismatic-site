@@ -1,0 +1,36 @@
+base_url = "https://korczis.github.io/prismatic-site"
+title = "Prismatic"
+description = "Prismatic: a decision-support and OSINT workspace for due diligence, investigation and M&A analysis, built as one Elixir umbrella and governed by a doctrine."
+default_language = "en"
+compile_sass = false
+minify_html = false
+build_search_index = false
+# The one feed: every architecture decision, newest first (only ADR pages carry a date).
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+author = "Tomas Korcak"
+taxonomies = []
+
+# Paths keep the platform's identifiers as they are (apps/prismatic_dd/, not prismatic-dd), so
+# an application's address is its name and every derived link resolves.
+[slugify]
+paths = "safe"
+
+[markdown]
+render_emoji = false
+external_links_target_blank = true
+external_links_no_follow = false
+external_links_no_referrer = true
+smart_punctuation = true
+
+[link_checker]
+internal_level = "error"
+external_level = "warn"
+
+[extra]
+author = "Tomas Korcak"
+author_url = "https://korczis.github.io/"
+github = "korczis"
+repo_url = "https://github.com/korczis/prismatic-site"
+majordomus_url = "https://majordomus.dev"
+locale = "en_GB"

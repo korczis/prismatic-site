@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block viz %}{% set kinds = ["treemap"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  {{ <viz id="domains-size" kind="treemap" label="Domains by size" caption="Each domain with its applications; choose the measure, click a domain to zoom in and an application to open it." height="480" src="data/graph.json" /> }}
+  <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+    {%- for d in p.domains %}{% set dt = v.domain_totals[d.id] %}
+    <a href="{{ config.base_url }}/domains/{{ d.id }}/" class="group flex flex-col rounded-lg bg-white p-5 shadow-sm hover:bg-gray-50 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-gray-800 dark:hover:bg-gray-700 dark:focus:ring-primary-800">
+      <span class="mb-3 flex items-center gap-3"><span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300">{{ <icon name={d.icon} class="h-5 w-5" /> }}</span><span class="text-lg font-bold text-gray-900 group-hover:text-primary-700 dark:text-white dark:group-hover:text-primary-400">{{ d.name }}</span></span>
+      <span class="mb-4 text-sm text-gray-600 dark:text-gray-400">{{ d.summary }}</span>
+      <span class="mt-auto grid grid-cols-3 gap-2 text-center text-xs text-gray-600 dark:text-gray-400">
+        <span><span class="block text-lg font-bold tabular-nums text-gray-900 dark:text-white">{{ dt.apps }}</span>apps</span>
+        <span><span class="block text-lg font-bold tabular-nums text-gray-900 dark:text-white">{{ dt.modules | num_format }}</span>modules</span>
+        <span><span class="block text-lg font-bold tabular-nums text-gray-900 dark:text-white">{{ dt.tests | num_format }}</span>test files</span>
+      </span>
+    </a>
+    {%- endfor %}
+  </div>
+</div>
+{% endblock content %}

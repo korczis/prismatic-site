@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block viz %}<script src="{{ get_url(path='js/components/apps-table.js', cachebust=true) }}" defer></script>{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{% include "partials/header.html" %}
+<div class="px-4 pt-4">
+  {% <card> %}
+    {%- set v = load_data(path="data/views.json") %}{% set rows = v.apps_list %}{% set show_domain = true %}
+    {% include "partials/apps-table.html" %}
+  {% </card> %}
+</div>
+{% endblock content %}

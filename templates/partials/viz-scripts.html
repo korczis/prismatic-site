@@ -1,0 +1,6 @@
+{#- ECharts (bundled with only what the site draws, scripts/vendor.mjs) and the renderers a page
+    names; site.js runs after them and draws every frame on the page. -#}
+<script src="{{ get_url(path='js/vendor/echarts.min.js', cachebust=true) }}" defer></script>
+{%- for k in kinds %}
+<script src="{{ get_url(path='js/viz/' ~ k ~ '.js', cachebust=true) }}" defer></script>
+{%- endfor %}

@@ -1,0 +1,42 @@
+{#- Flowbite Pro application shell: sidebar drawer (admin dashboard 1.1.1), from data/nav.toml.
+    The current page and its section are marked (aria-current); "Domains" expands to every domain
+    of data/platform.json. -#}
+{%- set nav = load_data(path="data/nav.toml") %}
+{%- set platform = load_data(path="data/platform.json") %}
+{%- set here = current_path | default(value="/") %}
+<aside id="sidebar" class="fixed left-0 top-0 z-20 flex h-full w-64 -translate-x-full flex-col pt-16 transition-transform lg:translate-x-0" aria-label="Sidebar">
+  <div class="relative flex min-h-0 flex-1 flex-col border-r border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
+    <div class="flex flex-1 flex-col overflow-y-auto pb-4 pt-5">
+      <nav class="flex-1 space-y-1 divide-y divide-gray-200 bg-white px-3 dark:divide-gray-700 dark:bg-gray-800" aria-label="Site">
+        {%- for g in nav.group %}
+        <div class="{% if not loop.first %}pt-3{% endif %} pb-3">
+          <p class="sidebar-label mb-2 px-2 text-xs font-semibold uppercase tracking-wider text-gray-600 dark:text-gray-400">{{ g.label }}</p>
+          <ul class="space-y-1">
+            {%- for it in g.items %}
+            {%- set ip = it.path %}{% set active = here == ip or (ip != "/" and here is starting_with(pat=ip)) %}
+            <li>
+              <a href="{{ config.base_url }}{{ it.path }}"{% if here == it.path %} aria-current="page"{% endif %}
+                class="group flex items-center rounded-lg p-2 text-base {% if active %}bg-gray-100 font-semibold text-gray-900 dark:bg-gray-700 dark:text-white{% else %}text-gray-900 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-700{% endif %}">
+                {{ <icon name={it.icon} class="h-6 w-6 shrink-0 text-gray-500 transition duration-75 group-hover:text-gray-900 dark:text-gray-400 dark:group-hover:text-white" /> }}
+                <span class="sidebar-label ml-3">{{ it.label }}</span>
+              </a>
+              {%- if it.expand is defined and it.expand == "domains" and active %}
+              <ul class="sidebar-label mt-1 space-y-0.5 pl-11">
+                {%- for d in platform.domains %}
+                {%- set dp = "/domains/" ~ d.id ~ "/" %}
+                <li><a href="{{ config.base_url }}{{ dp }}"{% if here == dp %} aria-current="page"{% endif %} class="block rounded-lg px-2 py-1 text-sm {% if here == dp %}font-semibold text-primary-700 dark:text-primary-400{% else %}text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-700{% endif %}">{{ d.name }}</a></li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
+            </li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </nav>
+    </div>
+    <div class="sidebar-label border-t border-gray-200 p-4 text-xs text-gray-600 dark:border-gray-700 dark:text-gray-400">
+      Mined from <span class="font-mono">{{ platform.source.short }}</span>, {{ platform.source.date | date(format="%-d %B %Y") }}
+    </div>
+  </div>
+</aside>

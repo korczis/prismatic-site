@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}{% set w = v.workflows[page.extra.key] %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  {% <card> %}
+    <p class="text-base text-gray-700 dark:text-gray-300">{{ w.summary | default(value="The workflow opens with no paragraph the site can quote.") }}</p>
+    <p class="mt-6 text-xs text-gray-600 dark:text-gray-400">The workflow's opening paragraph at commit <span class="font-mono">{{ p.source.short }}</span>.</p>
+  {% </card> %}
+  <nav aria-label="Other workflows" class="flex flex-wrap gap-2">
+    {%- for o in p.workflows %}{% if o.id != w.id %}<a href="{{ config.base_url }}/governance/workflow-{{ o.id }}/" class="inline-flex rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm font-medium text-gray-900 hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700">{{ o.title }}</a>{% endif %}{% endfor %}
+  </nav>
+</div>
+{% endblock content %}

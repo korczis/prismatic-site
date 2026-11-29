@@ -1,0 +1,73 @@
+# The one list of gates (scripts/gates.mjs runs them in this order; the about page lists them).
+# where: "all" runs locally and in CI; "local" needs something CI cannot have (the private
+# platform checkout, the owner's Flowbite Pro checker), and CI says it skipped it.
+
+[[gate]]
+id = "cli"
+what = "Every script answers --help with its own header and refuses an unknown flag (exit 2)."
+where = "all"
+
+[[gate]]
+id = "unit"
+what = "Unit tests of the miner, the guard, the text extraction, the layout and the gates, under V8 coverage."
+where = "all"
+
+[[gate]]
+id = "mirror"
+what = "The platform's public mirror carries every commit of the private origin/main, scrubbed (ops/publish-platform.sh); a site is never published ahead of its source."
+where = "local"
+
+[[gate]]
+id = "mine"
+what = "data/platform.json is exactly what the platform's origin/main gives today."
+where = "local"
+
+[[gate]]
+id = "derive"
+what = "Every derived page and file is exactly what data/ gives: nothing hand-edited, nothing orphaned."
+where = "all"
+
+[[gate]]
+id = "build"
+what = "Vendored bundles, the stylesheet and the Zola build, with internal links checked by Zola."
+where = "all"
+
+[[gate]]
+id = "og"
+what = "Every page has its own current 1200x630 Open Graph image."
+where = "all"
+
+[[gate]]
+id = "nda"
+what = "No client, subject or private name in any tracked file, built page, commit message or branch name; the list lives outside the repository."
+where = "all"
+
+[[gate]]
+id = "seo"
+what = "Every page: title and description within length and unique, one canonical, Open Graph and Twitter cards, JSON-LD that parses, listed in the sitemap."
+where = "all"
+
+[[gate]]
+id = "links"
+what = "Every internal link and asset resolves, every page is reached from another page, and every name the data knows leads to its page."
+where = "all"
+
+[[gate]]
+id = "viz"
+what = "One chart layer: echarts.init once, every renderer declares its parameters, Ctrl-wheel zoom, reduced motion honoured, no other chart library."
+where = "all"
+
+[[gate]]
+id = "flowbite"
+what = "The UI is Flowbite Pro on Tailwind 4: dependency, plugin, Flowbite JS where its data attributes are used, the Pro shell, no other kit."
+where = "local"
+
+[[gate]]
+id = "e2e"
+what = "Every page in a real browser: no console error, axe WCAG AA clean, no horizontal overflow on a phone, every visual drawn, maximized and its parameters round-tripped through the address."
+where = "all"
+
+[[gate]]
+id = "coverage"
+what = "Every line of the site's scripts and of scripts/ ran in some test; exemptions are listed with their reason in every run."
+where = "all"

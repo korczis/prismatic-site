@@ -1,0 +1,59 @@
+{%- set base = config.base_url ~ "/" -%}
+{%- set here = current_path | default(value="/") -%}
+<!doctype html>
+<html lang="en" class="no-js" data-base="{{ base }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {#- A visual whose script loads before site.js registers into this queue; site.js takes it over. -#}
+  <script>window.PrismaticSite = window.PrismaticSite || { queue: [], viz(name, spec) { this.queue.push([name, spec]); } };</script>
+  {%- include "partials/seo.html" %}
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="{{ get_url(path='favicon.svg') }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ get_url(path='apple-touch-icon.png') }}">
+  <link rel="manifest" href="{{ get_url(path='site.webmanifest') }}">
+  <link rel="alternate" type="application/atom+xml" title="Prismatic: architecture decisions" href="{{ get_url(path='atom.xml') }}">
+  <link rel="alternate" type="text/plain" title="llms.txt" href="{{ get_url(path='llms.txt') }}">
+  <link rel="alternate" type="application/json" title="The site as data" href="{{ get_url(path='site.json') }}">
+  <script>
+    // Before the first paint: JavaScript is on, the theme is the stored choice or the system's,
+    // and the desktop sidebar keeps its collapsed state, so nothing shifts.
+    (function () {
+      var root = document.documentElement;
+      root.classList.remove('no-js');
+      var stored = null;
+      try { stored = localStorage.getItem('color-theme'); } catch (e) {}
+      var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      root.classList.toggle('dark', dark);
+      try { if (localStorage.getItem('sidebar-collapsed') === '1') root.dataset.sidebar = 'collapsed'; } catch (e) {}
+    })();
+  </script>
+  <link rel="preload" href="{{ get_url(path='fonts/inter-latin-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ get_url(path='css/app.css', cachebust=true) }}">
+  {%- block head %}{% endblock head %}
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased dark:bg-gray-900 dark:text-white">
+  <a href="#main" class="sr-only z-50 rounded-lg bg-primary-700 px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
+  {#- Flowbite Pro application shell (admin dashboard 1.1.1): navbar z-30, sidebar z-20, drawer
+      backdrop z-10, content beside the sidebar from lg up. -#}
+  {%- include "partials/navbar.html" %}
+  <div class="flex overflow-hidden bg-gray-50 pt-16 dark:bg-gray-900">
+    {%- include "partials/sidebar.html" %}
+    <div id="main-content" class="relative h-full w-full min-w-0 overflow-y-auto bg-gray-50 dark:bg-gray-900 lg:ml-64">
+      <main id="main" tabindex="-1" class="focus:outline-none">
+        {%- block content %}{% endblock content %}
+      </main>
+      {%- include "partials/footer.html" %}
+    </div>
+  </div>
+  {%- include "partials/palette.html" %}
+  {#- Cache-busted by the bundle's own hash, written out so the address names the file it loads. #}
+  <script src="{{ config.base_url }}/js/vendor/flowbite.min.js?h={{ get_hash(path='js/vendor/flowbite.min.js', sha_type=256, base64=false) | truncate(length=20, end='') }}" defer></script>
+  {%- block viz %}{% endblock viz %}
+  <script src="{{ get_url(path='js/site.js', cachebust=true) }}" defer></script>
+  <script src="{{ get_url(path='js/components/palette.js', cachebust=true) }}" defer></script>
+  <script src="{{ get_url(path='js/vendor/alpine.min.js', cachebust=true) }}" defer></script>
+</body>
+</html>

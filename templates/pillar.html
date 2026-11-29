@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{%- set x = v.pillars[page.extra.key] %}
+{%- set nav = v.pillar_nav[x.id] %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  {% <card> %}
+    {%- if x.subtitle %}<p class="mb-4 text-lg font-medium text-gray-900 dark:text-white">{{ x.subtitle }}</p>{% endif %}
+    {%- if x.points | length > 0 %}
+    <ul class="space-y-3">
+      {%- for pt in x.points %}<li class="flex gap-3 text-base text-gray-700 dark:text-gray-300">{{ <icon name="check" class="mt-0.5 h-5 w-5 shrink-0 text-primary-700 dark:text-primary-400" /> }}<span>{{ pt }}</span></li>{% endfor %}
+    </ul>
+    <p class="mt-6 text-xs text-gray-600 dark:text-gray-400">Quoted from the {{ x.from }} at commit <span class="font-mono">{{ p.source.short }}</span>. Stated, not proven: the site does not claim a gate enforces it.</p>
+    {%- else %}
+    <p class="text-base text-gray-700 dark:text-gray-300">The repository's contract names {{ x.code }} as pillar {{ x.order }}, but at commit <span class="font-mono">{{ p.source.short }}</span> no document describes it: no section of the core enforcement protocols, no policy and no document headed by its name.</p>
+    {%- endif %}
+  {% </card> %}
+  <nav class="grid gap-4 sm:grid-cols-2" aria-label="Neighbouring pillars">
+    {%- if nav.prev %}{% set y = v.pillars[nav.prev] %}{{ <link_card href={config.base_url ~ "/doctrine/" ~ y.id ~ "/"} eyebrow="Previous pillar" title={y.label} /> }}{% else %}<span></span>{% endif %}
+    {%- if nav.next %}{% set y = v.pillars[nav.next] %}{{ <link_card href={config.base_url ~ "/doctrine/" ~ y.id ~ "/"} eyebrow="Next pillar" title={y.label} cls="sm:text-right" /> }}{% endif %}
+  </nav>
+</div>
+{% endblock content %}

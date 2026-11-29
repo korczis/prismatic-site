@@ -1,0 +1,38 @@
+# Prismatic
+
+> Prismatic is a decision-support and OSINT workspace for due diligence, investigation and M&A analysis: an Elixir/Phoenix umbrella of applications, governed by a written engineering doctrine and supervised by Majordomus. This site is generated from the platform's private repository; every number is measured at one commit.
+
+Source commit: b6df70205d (2026-10-22). 97 applications, 7,597 modules, 2,967,664 lines of library code, 7,455 test files, 104 architecture decisions, 23 doctrine pillars, 66 governance rules.
+
+## Pages
+
+- [Home](https://korczis.github.io/prismatic-site/): Overview of the platform
+- [Architecture](https://korczis.github.io/prismatic-site/architecture/): The dependency graph of every application
+- [Activity](https://korczis.github.io/prismatic-site/activity/): Commits and merges week by week
+- [Applications](https://korczis.github.io/prismatic-site/apps/): All 97 applications
+- [Domains](https://korczis.github.io/prismatic-site/domains/): 11 domains
+- [Architecture decisions](https://korczis.github.io/prismatic-site/adrs/): 104 decision records
+- [Doctrine](https://korczis.github.io/prismatic-site/doctrine/): 23 pillars
+- [Governance](https://korczis.github.io/prismatic-site/governance/): 66 rules, 7 workflows
+- [About this site](https://korczis.github.io/prismatic-site/about/): How every fact here is mined, guarded and gated
+
+## Domains
+
+- [OSINT and sources](https://korczis.github.io/prismatic-site/domains/osint/): Adapters to public registries, courts, sanctions lists, networks and the open web, with the crawlers and browser automation that reach the sources without an API.
+- [Due diligence and compliance](https://korczis.github.io/prismatic-site/domains/due-diligence/): Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report.
+- [Perimeter and security](https://korczis.github.io/prismatic-site/domains/perimeter/): External attack surface management: asset discovery, security ratings and the posture checks behind NIS2-style obligations.
+- [Intelligence and reasoning](https://korczis.github.io/prismatic-site/domains/reasoning/): Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is.
+- [Agents and models](https://korczis.github.io/prismatic-site/domains/agents/): The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them.
+- [AI safety and alignment](https://korczis.github.io/prismatic-site/domains/ai-safety/): Interpretability, transparency, value alignment and the safety layer that is meant to keep automated work inside its bounds.
+- [IR and process VM](https://korczis.github.io/prismatic-site/domains/ir-pvm/): An intermediate representation for investigation workflows, compiled to bytecode and run on a process virtual machine that can trace every instruction.
+- [Storage](https://korczis.github.io/prismatic-site/domains/storage/): Polyglot persistence behind one interface: PostgreSQL, ETS, DuckDB, a graph database and full-text search.
+- [Platform core](https://korczis.github.io/prismatic-site/domains/platform/): The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health.
+- [Web and learning](https://korczis.github.io/prismatic-site/domains/experience/): The Phoenix LiveView workspace people use, and the academy and labs that teach and demonstrate the methods.
+- [Developer tooling](https://korczis.github.io/prismatic-site/domains/tooling/): What keeps the code honest: custom Credo checks, the architecture doctrine as code, developer tasks and an IDE integration.
+
+## Machine-readable
+
+- [site.json](https://korczis.github.io/prismatic-site/site.json): every fact on the site and every page
+- [llms-full.txt](https://korczis.github.io/prismatic-site/llms-full.txt): every page as text
+- [Decisions feed](https://korczis.github.io/prismatic-site/atom.xml): architecture decisions, newest first
+- [Sitemap](https://korczis.github.io/prismatic-site/sitemap.xml)

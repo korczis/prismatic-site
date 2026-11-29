@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+    {{ <stat value={(p.totals.rules) ~ ""} label="Rules" icon="scale" /> }}
+    {%- for c, k in v.rule_classes %}{{ <stat value={(k) ~ ""} label={v.label[c]} icon="flag" /> }}{% endfor %}
+    {{ <stat value={(p.totals.workflows) ~ ""} label="Workflows" icon="document" /> }}
+  </div>
+  {% <card> %}
+    {{ <card_head title="Workflows" id="workflows-title" lead="How work moves through the layer, from a session's start to a landed change." /> }}
+    <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+      {%- for w in p.workflows %}{{ <link_card href={config.base_url ~ "/governance/workflow-" ~ w.id ~ "/"} title={w.title} note={w.summary | default(value="")} cls="border border-gray-200 shadow-none dark:border-gray-700" /> }}{% endfor %}
+    </div>
+  {% </card> %}
+  {%- for origin, count in v.rule_origins %}
+  {% <card> %}
+    {%- if origin == "project" %}{% set heading = "The project's own rules" %}{% set lead = "Written for Prismatic: what its repository adds to the vendored baseline." %}{% else %}{% set heading = "Vendored rules: " ~ (origin | replace(from="vendor:", to="")) %}{% set lead = "The baseline Majordomus ships, re-vendored with each release." %}{% endif %}
+    {{ <card_head title={heading ~ " (" ~ count ~ ")"} id={"rules-" ~ (origin | slugify)} lead={lead} /> }}
+    <div class="overflow-x-auto"><table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+      <thead class="bg-gray-50 text-xs uppercase text-gray-700 dark:bg-gray-700 dark:text-gray-300"><tr><th scope="col" class="px-4 py-3">Rule</th><th scope="col" class="px-4 py-3">Class</th><th scope="col" class="px-4 py-3">Identity</th></tr></thead>
+      <tbody>
+      {%- for r in v.rules_by_origin[origin] %}
+        <tr class="border-b border-gray-200 dark:border-gray-700"><th scope="row" class="px-4 py-2 font-medium text-gray-900 dark:text-white"><a class="hover:underline" href="{{ config.base_url }}/governance/rule-{{ v.rule_slug[r.id] }}/">{{ r.title }}</a></th><td class="px-4 py-2">{% if r.class == "blocking" %}{{ <badge label="Blocking" tone="red" /> }}{% else %}{{ <badge label={v.label[r.class | default(value="unclassified")]} /> }}{% endif %}</td><td class="px-4 py-2 font-mono text-xs">{{ r.id }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table></div>
+  {% </card> %}
+  {%- endfor %}
+</div>
+{% endblock content %}

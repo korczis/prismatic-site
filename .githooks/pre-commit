@@ -1,0 +1,9 @@
+#!/bin/sh
+# pre-commit: what a commit must never carry. A name under NDA (scripts/check-nda.mjs), a derived
+# file that is not what data/ gives (scripts/derive.mjs --check), and a Majordomus layer that does
+# not hold (majordomus doctor, which also proves this hook is wired).
+set -e
+cd "$(git rev-parse --show-toplevel)"
+node scripts/check-nda.mjs
+node scripts/derive.mjs --check
+MAJORDOMUS_DOCTOR_CONTEXT=commit majordomus doctor || exit $?

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block viz %}{% set kinds = ["timeline"] %}{% include "partials/viz-scripts.html" %}<script src="{{ get_url(path='js/components/adr-filter.js', cachebust=true) }}" defer></script>{% endblock viz %}
+{% block content %}
+{%- set p = load_data(path="data/platform.json") %}
+{%- set v = load_data(path="data/views.json") %}
+{% include "partials/header.html" %}
+<div class="space-y-4 px-4 pt-4">
+  <div class="grid grid-cols-2 gap-4 md:grid-cols-5">
+    {{ <stat value={(p.totals.adrs) ~ ""} label="Decision records" icon="document" /> }}
+    {%- for s, c in v.status_count %}{{ <stat value={(c) ~ ""} label={v.label[s]} icon="flag" /> }}{% endfor %}
+  </div>
+  {{ <viz id="decisions" kind="timeline" label="Decisions over time" caption="Each record on the date it states, coloured by status; lines join records that cite each other. Click one to read it." height="420" src="data/adrs.json" /> }}
+  {% <card> %}
+    <div x-data="adrFilter()" x-init="init()">
+      <div class="mb-4 flex flex-col gap-3 md:flex-row md:items-end">
+        <div class="flex-1"><label for="adr-q" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">Search</label><input id="adr-q" type="search" x-model="q" x-on:input="sync()" placeholder="Number or words in the title" class="block w-full rounded-lg border border-gray-300 bg-gray-50 p-2.5 text-sm text-gray-900 focus:border-primary-500 focus:ring-primary-500 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400"></div>
+        <div><label for="adr-status" class="mb-2 block text-sm font-medium text-gray-900 dark:text-white">Status</label><select id="adr-status" x-model="status" x-on:change="sync()" class="block w-full rounded-lg border border-gray-300 bg-gray-50 p-2.5 text-sm text-gray-900 dark:border-gray-600 dark:bg-gray-700 dark:text-white md:w-48"><option value="">Every status</option>{% for s, c in v.status_count %}<option value="{{ s }}">{{ v.label[s] }} ({{ c }})</option>{% endfor %}</select></div>
+      </div>
+      <ul class="divide-y divide-gray-200 dark:divide-gray-700" x-ref="list">
+        {%- for a in p.adrs | reverse %}
+        <li class="flex flex-col gap-1 py-3 sm:flex-row sm:items-center sm:justify-between" data-status="{{ a.status }}" data-text="{{ a.number }} {{ a.title | lower }}">
+          <a href="{{ config.base_url }}/adrs/{{ a.id }}/" class="font-medium text-gray-900 hover:text-primary-700 dark:text-white dark:hover:text-primary-400"><span class="font-mono text-gray-600 dark:text-gray-400">ADR {{ a.number }}</span> {{ a.title }}</a>
+          <span class="flex shrink-0 items-center gap-2 text-sm text-gray-600 dark:text-gray-400">{{ <status value={a.status} /> }}{% if a.date %}<time datetime="{{ a.date }}">{{ a.date }}</time>{% endif %}</span>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  {% </card> %}
+</div>
+{% endblock content %}

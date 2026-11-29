@@ -1,0 +1,39 @@
+# Every gate of data/gates.toml (scripts/gates.mjs run --ci) on every pull request and before
+# every deployment; the production build it checked is the artefact pages.yml deploys, so what
+# is published is exactly what passed. Local-only gates (mine: the private platform checkout;
+# flowbite: the owner's checker) are skipped with their reason in the log.
+name: CI
+
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # check-nda reads every commit message of the branch.
+          fetch-depth: 0
+      - uses: ./.github/actions/setup
+        with:
+          browser: 'true'
+      - name: Card renderers (the unit tests of scripts/build-og.mjs render)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin pngquant fonts-inter
+      - name: Gates
+        env:
+          NDA_DENYLIST: ${{ secrets.NDA_DENYLIST }}
+        run: node scripts/gates.mjs run --ci
+      # public/ is the production build the build gate made and nda, seo and links checked (the
+      # e2e gate builds its own copy for 127.0.0.1 under coverage/).
+      - name: Keep the site
+        uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: public
+          if-no-files-found: error
