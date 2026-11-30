@@ -1,0 +1,123 @@
+{
+ "$comment": "Application prismatic_storage_ecto of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage_ecto/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage_ecto.md",
+ "name": "prismatic_storage_ecto",
+ "domain": "storage",
+ "description": "Ecto storage abstraction layer providing SQL database integration, migrations, and relational data management.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 2,
+  "lib_lines": 571,
+  "modules": 3,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 5,
+  "mix_tasks": 0,
+  "bytes": 82943
+ },
+ "activity": {
+  "commits": 69,
+  "first": "2025-09-16",
+  "last": "2026-07-26"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_academy",
+  "prismatic_cer",
+  "prismatic_tracking",
+  "prismatic_web"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage_ecto",
+  "rank": {
+   "lines": {
+    "platform": 96,
+    "domain": 8
+   },
+   "modules": {
+    "platform": 94,
+    "domain": 6
+   },
+   "tests": {
+    "platform": 84,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 32,
+    "domain": 6
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 1.1,
+  "test_density": 1.67,
+  "domain_test_density": 0.96,
+  "lines_per_module": 190,
+  "layer": 2,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 6.9,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_tracking"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy",
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_cer"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 27
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_storage",
+   "prismatic_storage_core",
+   "prismatic_storage_kuzudb",
+   "prismatic_storage_duckdb",
+   "prismatic_storage_ets",
+   "prismatic_storage_redis",
+   "prismatic_storage_meilisearch"
+  ],
+  "prev": "prismatic_storage_duckdb",
+  "next": "prismatic_storage_ets"
+ },
+ "contract": {
+  "what": "prismatic_storage_ecto is one of 8 applications in Storage, with 3 modules in 571 lines and 5 test files. By lines it ranks 96 of 97 on the platform.",
+  "why": "A change here reaches 27 applications that depend on it, 5 of them directly; it relies on 1 other in turn."
+ }
+}

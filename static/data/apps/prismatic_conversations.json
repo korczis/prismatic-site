@@ -1,0 +1,85 @@
+{
+ "$comment": "Application prismatic_conversations of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_conversations/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_conversations.md",
+ "name": "prismatic_conversations",
+ "domain": "agents",
+ "description": "prismatic_conversations is a provider-agnostic, local-first archive of AI conversations (ChatGPT, Claude, Gemini, Codex, and generic JSON/JSONL exports) as an immutable, citable knowledge corpus.",
+ "description_from": "README",
+ "umbrella_deps": [],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 14,
+  "lib_lines": 1122,
+  "modules": 15,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 15,
+  "mix_tasks": 0,
+  "bytes": 88907
+ },
+ "activity": {
+  "commits": 1,
+  "first": "2026-08-22",
+  "last": "2026-08-22"
+ },
+ "dependents": [],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_conversations",
+  "rank": {
+   "lines": {
+    "platform": 84,
+    "domain": 9
+   },
+   "modules": {
+    "platform": 54,
+    "domain": 7
+   },
+   "tests": {
+    "platform": 49,
+    "domain": 6
+   },
+   "commits": {
+    "platform": 96,
+    "domain": 10
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 0.5,
+  "test_density": 1,
+  "domain_test_density": 1,
+  "lines_per_module": 75,
+  "layer": 1,
+  "layers": 11,
+  "months": 1,
+  "commits_per_month": 1,
+  "depends_on": [],
+  "used_by": [],
+  "reach": {
+   "down": 0,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_claude",
+  "next": "prismatic_embodiment"
+ },
+ "contract": {
+  "what": "prismatic_conversations is one of 10 applications in Agents and models, with 15 modules in 1,122 lines and 15 test files. By lines it ranks 84 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 0 other applications."
+ }
+}

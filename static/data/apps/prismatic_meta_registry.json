@@ -1,0 +1,160 @@
+{
+ "$comment": "Application prismatic_meta_registry of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_meta_registry/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_meta_registry.md",
+ "name": "prismatic_meta_registry",
+ "domain": "platform",
+ "description": "Unified meta-registry facade for the Prismatic Platform.",
+ "description_from": "@moduledoc",
+ "umbrella_deps": [
+  "prismatic_academy",
+  "prismatic_dd",
+  "prismatic_osint_core"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 8,
+  "lib_lines": 808,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 2,
+  "mix_tasks": 0,
+  "bytes": 68112
+ },
+ "activity": {
+  "commits": 18,
+  "first": "2026-02-27",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_meta_registry",
+  "rank": {
+   "lines": {
+    "platform": 89,
+    "domain": 10
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 9
+   },
+   "tests": {
+    "platform": 96,
+    "domain": 10
+   },
+   "commits": {
+    "platform": 85,
+    "domain": 10
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 0.1,
+  "test_density": 0.22,
+  "domain_test_density": 0.64,
+  "lines_per_module": 90,
+  "layer": 9,
+  "layers": 11,
+  "months": 3,
+  "commits_per_month": 6,
+  "depends_on": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 33,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_academy",
+     "prismatic_dd",
+     "prismatic_osint_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic_academy",
+     "prismatic_dd"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_academy",
+     "prismatic_dd",
+     "prismatic_osint_core"
+    ],
+    "score": 9
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_dd",
+     "prismatic_osint_core"
+    ],
+    "score": 9
+   }
+  ],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system"
+  ],
+  "prev": "prismatic_kernel",
+  "next": "prismatic_supervisor"
+ },
+ "contract": {
+  "what": "prismatic_meta_registry is one of 10 applications in Platform core, with 9 modules in 808 lines and 2 test files. By lines it ranks 89 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 33 others in turn."
+ }
+}

@@ -17,7 +17,10 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
-import { appDetail, domainDetail, linkify } from './lib/detail.mjs';
+import { parse as parseToml } from 'smol-toml';
+import { contract, markdown, visuals, vizHelp } from './lib/contract.mjs';
+import { appDetail, domainDetail, landingDetail, linkify } from './lib/detail.mjs';
+import { snippets } from './lib/snippets.mjs';
 import { layers } from './lib/layout.mjs';
 import { clip, slug } from './lib/text.mjs';
 
@@ -202,6 +205,9 @@ emit('static/data/graph.json', JSON.stringify({
     modules: a.metrics.modules,
     tests: a.metrics.test_files,
     commits: a.activity.commits,
+    live_views: a.metrics.live_views,
+    gen_servers: a.metrics.gen_servers,
+    mix_tasks: a.metrics.mix_tasks,
     first: a.activity.first,
     last: a.activity.last,
     deps: a.umbrella_deps.length,
@@ -214,10 +220,18 @@ emit('static/data/graph.json', JSON.stringify({
 }));
 emit('static/data/activity.json', JSON.stringify({ source: src.short, ...data.activity }));
 emit('static/data/adrs.json', JSON.stringify({ source: src.short, adrs: data.adrs.map((a) => ({ n: a.number, title: a.title, status: a.status, date: a.date, url: adrUrl(a), related: a.related })) }));
+emit('static/data/governance.json', JSON.stringify({
+  source: src.short,
+  rules: data.rules.map((r) => ({ id: r.id, title: r.title, class: r.class || 'unclassified', origin: r.origin, tags: r.tags || [], url: `/governance/rule-${ruleSlug(r)}/` })),
+  pillars: data.pillars.map((p) => ({ code: p.code, label: p.expansion ? `${p.code}: ${p.expansion}` : p.code, url: `/doctrine/${p.id}/` })),
+  workflows: data.workflows.map((w) => ({ title: w.title, url: `/governance/workflow-${w.id}/` })),
+}));
 emit('static/data/languages.json', JSON.stringify({ source: src.short, languages: data.languages }));
 
 // ---------------------------------------------------------------------------------------------
 // Precomputed lists the templates render (data/views.json): Tera stays a view, never a query.
+const DOMAIN_DETAIL = domainDetail(data, lay);
+const APP_DETAIL = appDetail(data, lay);
 const domainTotals = Object.fromEntries(data.domains.map((d) => {
   const apps = data.apps.filter((a) => a.domain === d.id);
   const sum = (k) => apps.reduce((s, a) => s + a.metrics[k], 0);
@@ -259,8 +273,11 @@ emit('data/views.json', JSON.stringify({
   workflows: Object.fromEntries(data.workflows.map((w) => [w.id, w])),
   blocking: data.rules.filter((r) => r.class === 'blocking').length,
   // The detail model of every domain and application page (scripts/lib/detail.mjs).
-  domain_detail: domainDetail(data, lay),
-  app_detail: appDetail(data, lay),
+  domain_detail: DOMAIN_DETAIL,
+  landing: landingDetail(data, DOMAIN_DETAIL, lay),
+  app_detail: APP_DETAIL,
+  // Usage examples of every application (scripts/lib/snippets.mjs), highlighted at build time.
+  snippets: Object.fromEntries(data.apps.map((a) => [a.name, snippets(a, { base: BASE, consumers: a.dependents })])),
   label: Object.fromEntries([...new Set([...data.adrs.map((a) => a.status), ...data.rules.map((r) => r.class || 'unclassified'), 'unclassified'])].map((k) => [k, k.charAt(0).toUpperCase() + k.slice(1)])),
 }, null, 1));
 
@@ -284,6 +301,38 @@ const entries = [
   ...data.workflows.map((w) => ({ title: `Workflow: ${w.title}`, url: `/governance/workflow-${w.id}/`, kind: 'Workflow', text: w.summary || '' })),
 ].map((e) => ({ ...e, text: clip(e.text || '', 140) }));
 emit('static/search.json', JSON.stringify(entries));
+
+// ---------------------------------------------------------------------------------------------
+// The page contract of every page (scripts/lib/contract.mjs): what it is, why it matters, what it
+// teaches, how to explore it, what it connects; with its Markdown for language models, its preview
+// card, and the JSON of every application and domain for agents.
+const TERMS = parseToml(readFileSync(join(ROOT, 'data/terms.toml'), 'utf8')).term;
+const TEMPLATES = join(ROOT, 'templates');
+const pageVisuals = Object.fromEntries(readdirSync(TEMPLATES).filter((f) => f.endsWith('.html')).map((f) => [f.replace(/\.html$/, ''), visuals(readFileSync(join(TEMPLATES, f), 'utf8'))]));
+const VIZ_DIR = join(ROOT, 'static/js/viz');
+const help = Object.fromEntries(readdirSync(VIZ_DIR).filter((f) => f.endsWith('.js')).map((f) => [f.replace(/\.js$/, ''), vizHelp(readFileSync(join(VIZ_DIR, f), 'utf8'))]));
+const vizId = (tpl, kind) => (pageVisuals[tpl] || []).find((v) => v.kind === kind)?.id || null;
+const CONTRACT = contract({
+  data, domainDetail: DOMAIN_DETAIL, appDetail: APP_DETAIL, entries, terms: TERMS, pageVisuals, help,
+  architectureViz: vizId('architecture', 'graph'),
+  landingViz: Object.fromEntries((pageVisuals.index || []).map((v) => [v.id, v.kind])),
+});
+const mdPath = (url) => `md${url === '/' ? '/index' : url.replace(/\/$/, '')}.md`;
+for (const [url, c] of Object.entries(CONTRACT)) {
+  c.md = `/${mdPath(url)}`;
+  c.json = c.kind === 'app' ? `/data/apps/${c.title}.json` : c.kind === 'domain' ? `/data/domains/${url.split('/')[2]}.json` : null;
+  c.source = src.short;
+  emit(`static/${mdPath(url)}`, markdown(url, c, BASE, src.short));
+}
+emit('data/contract.json', JSON.stringify(CONTRACT, null, 1));
+const ogKey = (url) => url.replace(/^\/|\/$/g, '').replace(/\//g, '--') || 'index';
+emit('static/data/previews.json', JSON.stringify(Object.fromEntries(Object.entries(CONTRACT).map(([url, c]) => [url, { title: c.title, kind: c.kind, text: clip(c.what, 220), og: `/og/${ogKey(url)}.png` }]))));
+for (const a of data.apps) {
+  emit(`static/data/apps/${a.name}.json`, JSON.stringify({ $comment: `Application ${a.name} of Prismatic, mined at commit ${src.short}.`, page: `${BASE}/apps/${a.name}/`, markdown: `${BASE}/${mdPath(`/apps/${a.name}/`)}`, ...a, domain_name: domainName[a.domain], detail: APP_DETAIL[a.name], contract: { what: CONTRACT[`/apps/${a.name}/`].what, why: CONTRACT[`/apps/${a.name}/`].why } }, null, 1));
+}
+for (const d of data.domains) {
+  emit(`static/data/domains/${d.id}.json`, JSON.stringify({ $comment: `Domain ${d.id} of Prismatic, mined at commit ${src.short}.`, page: `${BASE}/domains/${d.id}/`, markdown: `${BASE}/${mdPath(`/domains/${d.id}/`)}`, ...d, detail: DOMAIN_DETAIL[d.id] }, null, 1));
+}
 emit('static/site.json', JSON.stringify({
   $comment: 'The site as data: every fact the pages show, mined from the platform repository at one commit (scripts/mine.mjs), and every page with its address.',
   site: BASE,
@@ -304,10 +353,29 @@ const llms = [
   '',
   '## Domains',
   '',
-  ...data.domains.map((d) => `- [${d.name}](${BASE}/domains/${d.id}/): ${d.summary}`),
+  ...data.domains.map((d) => `- [${d.name}](${BASE}/domains/${d.id}/) ([Markdown](${BASE}/${mdPath(`/domains/${d.id}/`)}), [JSON](${BASE}/data/domains/${d.id}.json)): ${d.summary}`),
+  '',
+  '## Applications',
+  '',
+  ...data.apps.map((a) => `- [${a.name}](${BASE}/apps/${a.name}/) ([Markdown](${BASE}/${mdPath(`/apps/${a.name}/`)}), [JSON](${BASE}/data/apps/${a.name}.json)): ${clip(CONTRACT[`/apps/${a.name}/`].what, 160)}`),
+  '',
+  '## Architecture decisions',
+  '',
+  ...data.adrs.map((a) => `- [ADR ${a.number}: ${a.title}](${BASE}${adrUrl(a)}) ([Markdown](${BASE}/${mdPath(adrUrl(a))})): ${a.status}${a.date ? `, ${a.date}` : ''}`),
+  '',
+  '## Doctrine',
+  '',
+  ...data.pillars.map((p) => `- [${p.code}${p.expansion ? `: ${p.expansion}` : ''}](${BASE}/doctrine/${p.id}/) ([Markdown](${BASE}/${mdPath(`/doctrine/${p.id}/`)}))`),
+  '',
+  '## Governance',
+  '',
+  ...data.rules.map((r) => `- [${r.title}](${BASE}/governance/rule-${ruleSlug(r)}/) ([Markdown](${BASE}/${mdPath(`/governance/rule-${ruleSlug(r)}/`)})): ${r.id}, ${r.class || 'unclassified'}`),
+  ...data.workflows.map((w) => `- [Workflow: ${w.title}](${BASE}/governance/workflow-${w.id}/) ([Markdown](${BASE}/${mdPath(`/governance/workflow-${w.id}/`)}))`),
   '',
   '## Machine-readable',
   '',
+  `- Every page as Markdown: ${BASE}/md/<address>.md (the home page is ${BASE}/md/index.md); every page carries a "Copy as Markdown" button`,
+  `- Every application and domain as JSON: ${BASE}/data/apps/<name>.json and ${BASE}/data/domains/<id>.json`,
   `- [site.json](${BASE}/site.json): every fact on the site and every page`,
   `- [llms-full.txt](${BASE}/llms-full.txt): every page as text`,
   `- [Decisions feed](${BASE}/atom.xml): architecture decisions, newest first`,
@@ -317,7 +385,10 @@ emit('static/llms.txt', llms.join('\n'));
 const full = [
   ...llms,
   '',
-  '## Applications',
+  '## Domains',
+  '',
+  ...data.domains.flatMap((d) => [`### ${d.name}`, '', CONTRACT[`/domains/${d.id}/`].what, '', CONTRACT[`/domains/${d.id}/`].why, '', `${BASE}/domains/${d.id}/`, '']),
+  '## Application pages',
   '',
   ...data.apps.flatMap((a) => [`### ${a.name}`, '', `${a.description || 'No English description in the repository.'}`, '', `Domain: ${domainName[a.domain]}. ${n(a.metrics.modules)} modules, ${n(a.metrics.lib_lines)} lines, ${n(a.metrics.test_files)} test files. Depends on: ${a.umbrella_deps.join(', ') || 'no other application'}. Used by: ${a.dependents.join(', ') || 'no other application'}. ${BASE}/apps/${a.name}/`, '']),
   '## Architecture decisions',
@@ -335,7 +406,7 @@ emit('static/llms-full.txt', full.join('\n'));
 // ---------------------------------------------------------------------------------------------
 // Write, or compare (--check). Generated directories are owned whole: a file in them that this
 // run did not produce is stale and goes.
-const OWNED = ['content/apps', 'content/domains', 'content/adrs', 'content/doctrine', 'content/governance', 'static/data'];
+const OWNED = ['content/apps', 'content/domains', 'content/adrs', 'content/doctrine', 'content/governance', 'static/data', 'static/md'];
 const walk = (dir) => (existsSync(dir) ? readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)])) : []);
 const stale = OWNED.flatMap((d) => walk(join(ROOT, d))).map((f) => relative(ROOT, f)).filter((f) => !outputs.has(f));
 const changed = [...outputs].filter(([path, text]) => !existsSync(join(ROOT, path)) || readFileSync(join(ROOT, path), 'utf8') !== text).map(([p]) => p);

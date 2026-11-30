@@ -1,0 +1,183 @@
+{
+ "$comment": "Application prismatic_perimeter_core of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_perimeter_core/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_perimeter_core.md",
+ "name": "prismatic_perimeter_core",
+ "domain": "perimeter",
+ "description": "Foundational components for External Attack Surface Management (EASM) including workspace and evidence chain management.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_3nl",
+  "prismatic_core",
+  "prismatic_safety",
+  "prismatic_storage"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 8,
+  "lib_lines": 5313,
+  "modules": 8,
+  "live_views": 0,
+  "gen_servers": 5,
+  "test_files": 17,
+  "mix_tasks": 0,
+  "bytes": 346820
+ },
+ "activity": {
+  "commits": 50,
+  "first": "2025-12-26",
+  "last": "2026-07-14"
+ },
+ "dependents": [
+  "prismatic_perimeter",
+  "prismatic_perimeter_web"
+ ],
+ "domain_name": "Perimeter and security",
+ "detail": {
+  "name": "prismatic_perimeter_core",
+  "rank": {
+   "lines": {
+    "platform": 50,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 86,
+    "domain": 5
+   },
+   "tests": {
+    "platform": 42,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 55,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 6
+  },
+  "share_of_domain": 5.7,
+  "test_density": 2.13,
+  "domain_test_density": 0.85,
+  "lines_per_module": 664,
+  "layer": 4,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 7.1,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 7,
+   "up": 5
+  },
+  "similar": [
+   {
+    "name": "prismatic_quality_intelligence",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_3nl",
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 75
+   },
+   {
+    "name": "prismatic_property_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_crawler",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_ir_pvm",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_3nl",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 33
+   }
+  ],
+  "peers": [
+   "prismatic_perimeter_web",
+   "prismatic_perimeter",
+   "prismatic_quantum_security",
+   "prismatic_auth",
+   "prismatic_audit"
+  ],
+  "prev": "prismatic_perimeter",
+  "next": "prismatic_perimeter_web"
+ },
+ "contract": {
+  "what": "prismatic_perimeter_core is one of 6 applications in Perimeter and security, with 8 modules in 5,313 lines and 17 test files. By lines it ranks 50 of 97 on the platform.",
+  "why": "A change here reaches 5 applications that depend on it, 2 of them directly; it relies on 7 others in turn."
+ }
+}

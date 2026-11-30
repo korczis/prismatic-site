@@ -1,0 +1,167 @@
+{
+ "$comment": "Application prismatic_quality_intelligence of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_quality_intelligence/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_quality_intelligence.md",
+ "name": "prismatic_quality_intelligence",
+ "domain": "reasoning",
+ "description": "Quality assurance and intelligence platform for test coverage analysis, code quality metrics, and continuous improvement.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_3nl",
+  "prismatic_core",
+  "prismatic_safety"
+ ],
+ "external_deps": 8,
+ "metrics": {
+  "lib_files": 8,
+  "lib_lines": 7047,
+  "modules": 8,
+  "live_views": 0,
+  "gen_servers": 6,
+  "test_files": 11,
+  "mix_tasks": 0,
+  "bytes": 322738
+ },
+ "activity": {
+  "commits": 56,
+  "first": "2025-12-26",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "prismatic"
+ ],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_quality_intelligence",
+  "rank": {
+   "lines": {
+    "platform": 44,
+    "domain": 9
+   },
+   "modules": {
+    "platform": 86,
+    "domain": 17
+   },
+   "tests": {
+    "platform": 63,
+    "domain": 13
+   },
+   "commits": {
+    "platform": 49,
+    "domain": 8
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 2.8,
+  "test_density": 1.38,
+  "domain_test_density": 1.6,
+  "lines_per_module": 881,
+  "layer": 4,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 5.6,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 6,
+   "up": 26
+  },
+  "similar": [
+   {
+    "name": "prismatic_perimeter_core",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_3nl",
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 75
+   },
+   {
+    "name": "prismatic_3nl",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_osint_sources",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_prisc",
+  "next": "prismatic_simulation"
+ },
+ "contract": {
+  "what": "prismatic_quality_intelligence is one of 18 applications in Intelligence and reasoning, with 8 modules in 7,047 lines and 11 test files. By lines it ranks 44 of 97 on the platform.",
+  "why": "A change here reaches 26 applications that depend on it, 1 of them directly; it relies on 6 others in turn."
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "$comment": "Application prismatic_czech_courts of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_czech_courts/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_czech_courts.md",
+ "name": "prismatic_czech_courts",
+ "domain": "osint",
+ "description": "prismatic_czech_courts is a specialized module providing comprehensive legal intelligence gathering and analysis from Czech court systems.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_property_intelligence",
+  "prismatic_storage_core"
+ ],
+ "external_deps": 13,
+ "metrics": {
+  "lib_files": 10,
+  "lib_lines": 2979,
+  "modules": 10,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 14,
+  "mix_tasks": 0,
+  "bytes": 161950
+ },
+ "activity": {
+  "commits": 64,
+  "first": "2025-10-01",
+  "last": "2026-10-18"
+ },
+ "dependents": [
+  "prismatic_cer"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_czech_courts",
+  "rank": {
+   "lines": {
+    "platform": 66,
+    "domain": 11
+   },
+   "modules": {
+    "platform": 71,
+    "domain": 14
+   },
+   "tests": {
+    "platform": 54,
+    "domain": 11
+   },
+   "commits": {
+    "platform": 38,
+    "domain": 6
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 1.4,
+  "test_density": 1.4,
+  "domain_test_density": 1.28,
+  "lines_per_module": 298,
+  "layer": 7,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 4.9,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_property_intelligence"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_cer"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 32,
+   "up": 4
+  },
+  "similar": [
+   {
+    "name": "prismatic_academy",
+    "domain": "experience",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_czech_autocrawler",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_perimeter_web",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 29
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_czech_autocrawler",
+  "next": "prismatic_isds"
+ },
+ "contract": {
+  "what": "prismatic_czech_courts is one of 17 applications in OSINT and sources, with 10 modules in 2,979 lines and 14 test files. By lines it ranks 66 of 97 on the platform.",
+  "why": "A change here reaches 4 applications that depend on it, 1 of them directly; it relies on 32 others in turn."
+ }
+}

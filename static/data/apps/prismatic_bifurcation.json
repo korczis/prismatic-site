@@ -1,0 +1,188 @@
+{
+ "$comment": "Application prismatic_bifurcation of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_bifurcation/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_bifurcation.md",
+ "name": "prismatic_bifurcation",
+ "domain": "reasoning",
+ "description": "prismatic_bifurcation is a production-grade, pure functional engine for the real-time detection and rigorous analysis of bifurcation points in complex dynamic systems within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_blackboard",
+  "prismatic_core",
+  "prismatic_logic_prolog",
+  "prismatic_monte_carlo"
+ ],
+ "external_deps": 14,
+ "metrics": {
+  "lib_files": 67,
+  "lib_lines": 49533,
+  "modules": 71,
+  "live_views": 0,
+  "gen_servers": 10,
+  "test_files": 147,
+  "mix_tasks": 1,
+  "bytes": 4460944
+ },
+ "activity": {
+  "commits": 96,
+  "first": "2025-12-20",
+  "last": "2026-06-09"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_algorithms",
+  "prismatic_manipulation"
+ ],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_bifurcation",
+  "rank": {
+   "lines": {
+    "platform": 9,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 18,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 9,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 21,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 19.8,
+  "test_density": 2.07,
+  "domain_test_density": 1.6,
+  "lines_per_module": 698,
+  "layer": 3,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 16,
+  "depends_on": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_logic_prolog",
+     "prismatic_monte_carlo"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_blackboard"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_algorithms",
+     "prismatic_manipulation"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 5,
+   "up": 27
+  },
+  "similar": [
+   {
+    "name": "prismatic_3nl",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core",
+     "prismatic_logic_prolog"
+    ],
+    "score": 60
+   },
+   {
+    "name": "prismatic_prisc",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_agents",
+    "domain": "agents",
+    "shared": [
+     "prismatic_core",
+     "prismatic_logic_prolog"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_osint_sources",
+    "domain": "osint",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_monte_carlo"
+    ],
+    "score": 20
+   }
+  ],
+  "peers": [
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_algorithms",
+  "next": "prismatic_deduction"
+ },
+ "contract": {
+  "what": "prismatic_bifurcation is one of 18 applications in Intelligence and reasoning, with 71 modules in 49,533 lines and 147 test files. By lines it ranks 9 of 97 on the platform.",
+  "why": "A change here reaches 27 applications that depend on it, 3 of them directly; it relies on 5 others in turn."
+ }
+}

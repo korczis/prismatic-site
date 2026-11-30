@@ -1,0 +1,91 @@
+{
+ "$comment": "Application prismatic_auth of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_auth/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_auth.md",
+ "name": "prismatic_auth",
+ "domain": "perimeter",
+ "description": "prismatic_auth serves as the native, multi-model authorization system for the Prismatic Platform, implementing sophisticated Access Control Lists (ACL), Role-Based Access Control (RBAC), and Attribute-Based Access Control (ABAC) patterns.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 2,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 2029,
+  "modules": 10,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 10,
+  "mix_tasks": 0,
+  "bytes": 108484
+ },
+ "activity": {
+  "commits": 38,
+  "first": "2025-12-15",
+  "last": "2026-06-09"
+ },
+ "dependents": [],
+ "domain_name": "Perimeter and security",
+ "detail": {
+  "name": "prismatic_auth",
+  "rank": {
+   "lines": {
+    "platform": 76,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 71,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 67,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 64,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 6
+  },
+  "share_of_domain": 2.2,
+  "test_density": 1,
+  "domain_test_density": 0.85,
+  "lines_per_module": 203,
+  "layer": 2,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 6.3,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 1,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_perimeter_web",
+   "prismatic_perimeter",
+   "prismatic_quantum_security",
+   "prismatic_perimeter_core",
+   "prismatic_audit"
+  ],
+  "prev": "prismatic_audit",
+  "next": "prismatic_perimeter"
+ },
+ "contract": {
+  "what": "prismatic_auth is one of 6 applications in Perimeter and security, with 10 modules in 2,029 lines and 10 test files. By lines it ranks 76 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 1 other application."
+ }
+}

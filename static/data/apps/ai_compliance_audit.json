@@ -1,0 +1,200 @@
+{
+ "$comment": "Application ai_compliance_audit of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/ai_compliance_audit/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/ai_compliance_audit.md",
+ "name": "ai_compliance_audit",
+ "domain": "ai-safety",
+ "description": "AI Compliance Audit provides automated regulatory compliance assessment for AI systems within the Prismatic Platform. It orchestrates comprehensive audits covering AI safety, transparency, value alignment, and evolution monitoring.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "app_ai_evo_monitor",
+  "app_ai_safety",
+  "app_ai_transparency",
+  "app_ai_value_align",
+  "prismatic_algorithms",
+  "prismatic_audit",
+  "prismatic_compliance",
+  "prismatic_core",
+  "prismatic_storage_core",
+  "prismatic_storage_ets"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 8,
+  "lib_lines": 4221,
+  "modules": 8,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 7,
+  "mix_tasks": 0,
+  "bytes": 291472
+ },
+ "activity": {
+  "commits": 24,
+  "first": "2026-02-23",
+  "last": "2026-08-30"
+ },
+ "dependents": [],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "ai_compliance_audit",
+  "rank": {
+   "lines": {
+    "platform": 55,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 86,
+    "domain": 9
+   },
+   "tests": {
+    "platform": 79,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 78,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 5.2,
+  "test_density": 0.88,
+  "domain_test_density": 0.62,
+  "lines_per_module": 528,
+  "layer": 8,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 4,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "app_ai_evo_monitor",
+     "app_ai_safety",
+     "app_ai_transparency",
+     "app_ai_value_align"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core",
+     "prismatic_storage_ets"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_compliance"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_algorithms"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_audit"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 39,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_perimeter",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_compliance",
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 23
+   },
+   {
+    "name": "prismatic_storage",
+    "domain": "storage",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 20
+   },
+   {
+    "name": "prismatic_tracking",
+    "domain": "platform",
+    "shared": [
+     "prismatic_storage_core",
+     "prismatic_storage_ets"
+    ],
+    "score": 18
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 14
+   },
+   {
+    "name": "prismatic_perimeter_web",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_compliance",
+     "prismatic_storage_core"
+    ],
+    "score": 14
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core",
+     "prismatic_storage_ets"
+    ],
+    "score": 11
+   }
+  ],
+  "peers": [
+   "prismatic_safety",
+   "prismatic_ai_alignment_core",
+   "app_ai_evo_monitor",
+   "app_ai_metacognitive",
+   "app_ai_transparency",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "prismatic_resilience",
+   "app_ai_value_align"
+  ],
+  "prev": null,
+  "next": "app_ai_evo_monitor"
+ },
+ "contract": {
+  "what": "ai_compliance_audit is one of 10 applications in AI safety and alignment, with 8 modules in 4,221 lines and 7 test files. By lines it ranks 55 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 39 other applications."
+ }
+}

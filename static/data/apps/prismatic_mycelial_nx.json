@@ -1,0 +1,103 @@
+{
+ "$comment": "Application prismatic_mycelial_nx of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_mycelial_nx/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_mycelial_nx.md",
+ "name": "prismatic_mycelial_nx",
+ "domain": "reasoning",
+ "description": "Part of the Prismatic Platform - Enterprise-grade unified intelligence operations platform.",
+ "description_from": "README",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 14,
+ "metrics": {
+  "lib_files": 69,
+  "lib_lines": 30826,
+  "modules": 113,
+  "live_views": 1,
+  "gen_servers": 16,
+  "test_files": 34,
+  "mix_tasks": 2,
+  "bytes": 7411896
+ },
+ "activity": {
+  "commits": 55,
+  "first": "2026-01-26",
+  "last": "2026-06-09"
+ },
+ "dependents": [],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_mycelial_nx",
+  "rank": {
+   "lines": {
+    "platform": 17,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 11,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 26,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 50,
+    "domain": 9
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 12.3,
+  "test_density": 0.3,
+  "domain_test_density": 1.6,
+  "lines_per_module": 273,
+  "layer": 2,
+  "layers": 11,
+  "months": 4,
+  "commits_per_month": 13.8,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 1,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_monte_carlo",
+  "next": "prismatic_nabla"
+ },
+ "contract": {
+  "what": "prismatic_mycelial_nx is one of 18 applications in Intelligence and reasoning, with 113 modules in 30,826 lines and 34 test files. By lines it ranks 17 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 1 other application."
+ }
+}

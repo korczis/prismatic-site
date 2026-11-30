@@ -1,0 +1,123 @@
+{
+ "$comment": "Application app_ide of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/app_ide/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/app_ide.md",
+ "name": "app_ide",
+ "domain": "tooling",
+ "description": "Browser-based Claude Code IDE -- Secure job-based interface for AI-assisted development.",
+ "description_from": "README tagline",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_kernel",
+  "prismatic_telemetry"
+ ],
+ "external_deps": 19,
+ "metrics": {
+  "lib_files": 38,
+  "lib_lines": 10734,
+  "modules": 38,
+  "live_views": 4,
+  "gen_servers": 10,
+  "test_files": 25,
+  "mix_tasks": 0,
+  "bytes": 516980
+ },
+ "activity": {
+  "commits": 46,
+  "first": "2026-02-11",
+  "last": "2026-08-29"
+ },
+ "dependents": [],
+ "domain_name": "Developer tooling",
+ "detail": {
+  "name": "app_ide",
+  "rank": {
+   "lines": {
+    "platform": 33,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 30,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 33,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 60,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 5
+  },
+  "share_of_domain": 18.1,
+  "test_density": 0.66,
+  "domain_test_density": 0.62,
+  "lines_per_module": 282,
+  "layer": 3,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 6.6,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core",
+     "prismatic_kernel",
+     "prismatic_telemetry"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 3,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_mcp",
+    "domain": "agents",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel",
+     "prismatic_telemetry"
+    ],
+    "score": 9
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ],
+    "score": 9
+   }
+  ],
+  "peers": [
+   "prismatic_3nl",
+   "prismatic_dev",
+   "prismatic_credo",
+   "prismatic_tooling"
+  ],
+  "prev": null,
+  "next": "prismatic_3nl"
+ },
+ "contract": {
+  "what": "app_ide is one of 5 applications in Developer tooling, with 38 modules in 10,734 lines and 25 test files. By lines it ranks 33 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 3 other applications."
+ }
+}

@@ -177,13 +177,18 @@ export function appDetail(data, layout) {
   return out;
 }
 
+// Where an application's name stands alone: not inside a longer identifier, a path, a host or a
+// file name (prismatic in prismatic-platform or /prismatic-site/ is not the application).
+export const NAME_BEFORE = '(?<![A-Za-z0-9_./:-])';
+export const NAME_AFTER = '(?![A-Za-z0-9_/-]|\\.[A-Za-z0-9])';
+
 // A text cut into parts so that every application it names becomes a link: [{ text }, { app },
 // …]. A name counts only as a whole identifier (not inside a longer one); the longest name wins.
 export function linkify(text, names) {
   if (!text) return [];
   const sorted = [...names].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
   if (!sorted.length) return [{ text }];
-  const re = new RegExp(`(?<![A-Za-z0-9_])(${sorted.join('|')})(?![A-Za-z0-9_])`, 'g');
+  const re = new RegExp(`${NAME_BEFORE}(${sorted.join('|')})${NAME_AFTER}`, 'g');
   const parts = [];
   let at = 0;
   for (const m of text.matchAll(re)) {
@@ -193,4 +198,34 @@ export function linkify(text, names) {
   }
   if (at < text.length) parts.push({ text: text.slice(at) });
   return parts;
+}
+
+// The landing page's prose, measured: the largest and most active domains, the pair of domains
+// most tied together, the most used application, the foundations, the busiest week and how the
+// decision records stand.
+export function landingDetail(data, domains, layout) {
+  const name = Object.fromEntries(data.domains.map((d) => [d.id, d.name]));
+  const top = (f) => [...data.domains].sort((a, b) => f(b) - f(a) || a.id.localeCompare(b.id))[0];
+  const largest = top((d) => domains[d.id].share.lines);
+  const active = top((d) => domains[d.id].share.commits);
+  const pairs = coupling(data);
+  let tie = null;
+  for (const [from, to] of Object.entries(pairs)) for (const [target, list] of Object.entries(to)) if (!tie || list.length > tie.edges) tie = { from, to: target, edges: list.length };
+  const used = [...data.apps].sort((a, b) => b.dependents.length - a.dependents.length || a.name.localeCompare(b.name))[0];
+  const weeks = data.activity.weeks;
+  const peak = [...weeks].sort((a, b) => b[1] - a[1])[0];
+  const status = data.adrs.reduce((acc, a) => ({ ...acc, [a.status]: (acc[a.status] || 0) + 1 }), {});
+  return {
+    largest: { id: largest.id, name: name[largest.id], share: domains[largest.id].share.lines },
+    active: { id: active.id, name: name[active.id], share: domains[active.id].share.commits },
+    tie: tie && { from: tie.from, from_name: name[tie.from], to: tie.to, to_name: name[tie.to], edges: tie.edges },
+    used: { name: used.name, dependents: used.dependents.length },
+    foundations: data.apps.filter((a) => a.umbrella_deps.length === 0).length,
+    layers: layout.layers,
+    test_density: data.totals.modules ? Math.round((data.totals.test_files / data.totals.modules) * 100) / 100 : 0,
+    first_week: weeks[0] ? weeks[0][0] : null,
+    weeks: weeks.length,
+    peak: peak ? { week: peak[0], commits: peak[1] } : null,
+    status: Object.entries(status).sort((a, b) => b[1] - a[1]).map(([s, c]) => ({ status: s, count: c })),
+  };
 }

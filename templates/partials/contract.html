@@ -1,0 +1,57 @@
+{#- The page contract (rule project.every-page-teaches, gate detail): five derived blocks on every
+    page, from data/contract.json (scripts/lib/contract.mjs). What it is, why it matters, what it
+    teaches, how to explore it, and what it connects, each a data-block the gate looks for; the
+    "Linked from" list is checked against the built site, and data-contract-source against the
+    mined commit, so a stale build is refused. -#}
+{%- set cmap = load_data(path="data/contract.json") %}
+{%- set cpath = current_path | default(value="/") %}
+{%- if cmap[cpath] is defined %}{% set c = cmap[cpath] %}{% set base = config.base_url %}
+<section id="page-contract" class="px-4 pb-4 pt-4" aria-labelledby="contract-title" data-contract-kind="{{ c.kind }}" data-contract-source="{{ c.source }}">
+  <div class="rounded-lg bg-white p-4 shadow-sm dark:bg-gray-800 sm:p-6">
+    <div class="mb-4 flex flex-wrap items-start justify-between gap-3">
+      <div class="min-w-0">
+        <h2 id="contract-title" class="text-xl font-bold leading-tight text-gray-900 dark:text-white">About this page</h2>
+        <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">What it is, why it matters, what it teaches, how to explore it and what it connects; derived from the facts mined at commit <span class="font-mono">{{ c.source }}</span>.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" data-block="explore-actions">
+        <button type="button" data-copy-url="{{ base }}{{ c.md }}" class="inline-flex items-center rounded-lg bg-primary-700 px-3 py-2 text-sm font-medium text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800">{{ <icon name="clipboard" class="me-2 h-4 w-4" /> }}Copy as Markdown for LLMs</button>
+        <a href="{{ base }}{{ c.md }}" class="inline-flex items-center rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">Markdown</a>
+      </div>
+    </div>
+    <p class="sr-only" aria-live="polite" data-copy-status></p>
+    <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+      <div data-block="what" class="min-w-0 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <h3 class="mb-2 flex items-center gap-2 text-base font-semibold text-gray-900 dark:text-white">{{ <icon name="info" class="h-4 w-4 text-primary-700 dark:text-primary-400" /> }}What it is</h3>
+        <p class="text-sm text-gray-700 dark:text-gray-300">{{ c.what }}</p>
+      </div>
+      <div data-block="why" class="min-w-0 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <h3 class="mb-2 flex items-center gap-2 text-base font-semibold text-gray-900 dark:text-white">{{ <icon name="graph" class="h-4 w-4 text-primary-700 dark:text-primary-400" /> }}Why it matters</h3>
+        <p class="text-sm text-gray-700 dark:text-gray-300">{{ c.why }}</p>
+      </div>
+      <div data-block="explore" class="min-w-0 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <h3 class="mb-2 flex items-center gap-2 text-base font-semibold text-gray-900 dark:text-white">{{ <icon name="adjustments" class="h-4 w-4 text-primary-700 dark:text-primary-400" /> }}Explore</h3>
+        <ul class="space-y-2 text-sm">
+          {%- for x in c.explore %}<li><a href="{{ base }}{{ x.href }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ x.label }}</a></li>{% endfor %}
+          <li><button type="button" data-copy-url="{{ base }}{{ c.md }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">Copy this page for a language model</button></li>
+          {%- if c.json %}<li><a href="{{ base }}{{ c.json }}" class="font-medium text-primary-700 hover:underline dark:text-primary-400">Its data as JSON, for agents</a></li>{% endif %}
+          <li><button type="button" data-palette-open class="font-medium text-primary-700 hover:underline dark:text-primary-400">Search every page (⌘K)</button></li>
+        </ul>
+      </div>
+      <div data-block="learn" class="min-w-0 rounded-lg border border-gray-200 p-4 dark:border-gray-700 md:col-span-2 xl:col-span-2">
+        <h3 class="mb-2 flex items-center gap-2 text-base font-semibold text-gray-900 dark:text-white">{{ <icon name="book" class="h-4 w-4 text-primary-700 dark:text-primary-400" /> }}Learn</h3>
+        <dl class="grid gap-3 sm:grid-cols-2">
+          {%- for x in c.learn %}<div><dt><a href="{{ base }}{{ x.href }}" class="text-sm font-medium text-primary-700 hover:underline dark:text-primary-400">{{ x.title }}</a></dt><dd class="text-sm text-gray-600 dark:text-gray-400">{{ x.text }}</dd></div>{% endfor %}
+          {%- for x in c.charts %}<div><dt class="text-sm font-medium text-gray-900 dark:text-white">Reading the {{ x.kind }} visual</dt><dd class="text-sm text-gray-600 dark:text-gray-400">{{ x.help }}</dd></div>{% endfor %}
+        </dl>
+      </div>
+      <div data-block="connected" class="min-w-0 rounded-lg border border-gray-200 p-4 dark:border-gray-700">
+        <h3 class="mb-2 flex items-center gap-2 text-base font-semibold text-gray-900 dark:text-white">{{ <icon name="share" class="h-4 w-4 text-primary-700 dark:text-primary-400" /> }}Connected</h3>
+        <p class="text-xs font-medium uppercase text-gray-500 dark:text-gray-400">Links from here ({{ c.counts.out }})</p>
+        <ul class="mb-3 mt-1 flex flex-wrap gap-1.5" data-connected="out">{% for x in c.out %}<li>{{ <chip href={base ~ x.href} label={x.label} /> }}</li>{% endfor %}</ul>
+        <p class="text-xs font-medium uppercase text-gray-500 dark:text-gray-400">Linked from ({{ c.counts["in"] }})</p>
+        <ul class="mt-1 flex flex-wrap gap-1.5" data-connected="in">{% for x in c["in"] %}<li>{{ <chip href={base ~ x.href} label={x.label} /> }}</li>{% endfor %}</ul>
+      </div>
+    </div>
+  </div>
+</section>
+{%- endif %}

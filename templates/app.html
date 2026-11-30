@@ -3,7 +3,7 @@
     app_detail, made by scripts/lib/detail.mjs); each section carries data-detail="<id>" and the
     detail gate (scripts/check-detail.mjs, sections listed in data/gates.toml) refuses a page
     without one. -#}
-{% block viz %}{% set kinds = ["graph", "flows", "bars"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{% block viz %}{% set kinds = ["graph", "flows", "bars", "compare", "lifespan"] %}{% include "partials/viz-scripts.html" %}<script src="{{ get_url(path='js/components/tab-state.js', cachebust=true) }}" defer></script>{% endblock viz %}
 {% block content %}
 {%- set p = load_data(path="data/platform.json") %}
 {%- set v = load_data(path="data/views.json") %}
@@ -15,7 +15,7 @@
 {% include "partials/header.html" %}
 <div class="space-y-4 px-4 pt-4">
   <nav aria-label="On this page" class="flex flex-wrap gap-2 text-sm">
-    {%- for s in [["what", "What it is"], ["numbers", "Numbers"], ["dependencies", "Dependencies"], ["domain", "In its domain"], ["related", "Related"], ["decisions", "Decisions"], ["navigation", "Next"]] %}
+    {%- for s in [["what", "What it is"], ["numbers", "Numbers"], ["explore", "Explorer"], ["dependencies", "Dependencies"], ["domain", "In its domain"], ["usage", "Usage"], ["related", "Related"], ["decisions", "Decisions"], ["share", "Share"], ["navigation", "Next"]] %}
     <a href="#{{ s[0] }}" class="rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ s[1] }}</a>
     {%- endfor %}
   </nav>
@@ -62,6 +62,30 @@
     {% </card> %}
   </div>
 
+  <div id="explore" data-detail="explore" class="scroll-mt-4">
+    {% <card labelledby="explore-title"> %}
+      {{ <card_head title="Explorer" id="explore-title" lead="Drive its data: each tab is a view with its own parameters, and the tab you open is kept in the address, so a view is a link. Arrow keys move between tabs." /> }}
+      <div data-url-state="tab">
+        <ul id="explore-tabs" class="-mb-px flex flex-wrap border-b border-gray-200 text-center text-sm font-medium dark:border-gray-700" role="tablist" data-tabs-toggle="#explore-panels" data-tabs-active-classes="text-primary-700 border-primary-700 dark:text-primary-400 dark:border-primary-400" data-tabs-inactive-classes="text-gray-600 border-transparent hover:text-gray-900 hover:border-gray-300 dark:text-gray-400 dark:hover:text-white">
+          {%- for tb in [["neighbourhood", "Neighbourhood"], ["compare", "Compare"], ["timeline", "Timeline"]] %}
+          <li role="presentation"><button type="button" id="{{ tb[0] }}" role="tab" aria-controls="panel-{{ tb[0] }}" aria-selected="{% if loop.first %}true{% else %}false{% endif %}" data-tabs-target="#panel-{{ tb[0] }}" class="inline-block rounded-t-lg border-b-2 px-4 py-3">{{ tb[1] }}</button></li>
+          {%- endfor %}
+        </ul>
+        <div id="explore-panels" class="pt-4">
+          <div id="panel-neighbourhood" role="tabpanel" aria-labelledby="neighbourhood">
+            {{ <viz id="x-graph" kind="graph" label={"Neighbourhood of " ~ a.name} caption="Set how many steps out and which direction: what it depends on, what depends on it, or both. Click any application to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '","depth":1,"labels":"all"}'} /> }}
+          </div>
+          <div id="panel-compare" role="tabpanel" aria-labelledby="compare" class="hidden">
+            {{ <viz id="x-compare" kind="compare" label={"Compare " ~ a.name} caption="Choose any other application; each measure side by side, with the median of its domain. Click the other's bars to open it." height="420" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '"}'} /> }}
+          </div>
+          <div id="panel-timeline" role="tabpanel" aria-labelledby="timeline" class="hidden">
+            {{ <viz id="x-life" kind="lifespan" label="When it was worked on" caption="First to last change of each application, this one marked, among its domain or the whole platform. Click a bar to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '"}'} /> }}
+          </div>
+        </div>
+      </div>
+    {% </card> %}
+  </div>
+
   <div id="dependencies" data-detail="dependencies" class="scroll-mt-4 space-y-4">
     <div class="grid gap-4 xl:grid-cols-2">
       {{ <viz id="ego" kind="graph" label="Its neighbourhood" caption="What it depends on (below) and what depends on it (above), two steps out; click a neighbour to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '","depth":2}'} /> }}
@@ -91,6 +115,32 @@
     {% </card> %}
   </div>
 
+  <div id="usage" data-detail="usage" class="scroll-mt-4">
+    {% <card labelledby="usage-title"> %}
+      {{ <card_head title="Usage" id="usage-title" lead="Illustrative, derived from the umbrella's structure and this site's files: the site mines no source code, so no snippet quotes the platform's own. Copy any with one click." /> }}
+      {%- set sn = v.snippets[a.name] %}
+      <div data-url-state="usage">
+        <ul id="usage-tabs" class="-mb-px flex flex-wrap border-b border-gray-200 text-center text-sm font-medium dark:border-gray-700" role="tablist" data-tabs-toggle="#usage-panels" data-tabs-active-classes="text-primary-700 border-primary-700 dark:text-primary-400 dark:border-primary-400" data-tabs-inactive-classes="text-gray-600 border-transparent hover:text-gray-900 hover:border-gray-300 dark:text-gray-400 dark:hover:text-white">
+          {%- for x in sn %}
+          <li role="presentation"><button type="button" id="use-{{ x.id }}" role="tab" aria-controls="use-panel-{{ x.id }}" aria-selected="{% if loop.first %}true{% else %}false{% endif %}" data-tabs-target="#use-panel-{{ x.id }}" class="inline-block rounded-t-lg border-b-2 px-4 py-3">{{ x.label }}</button></li>
+          {%- endfor %}
+        </ul>
+        <div id="usage-panels" class="pt-4">
+          {%- for x in sn %}
+          <div id="use-panel-{{ x.id }}" role="tabpanel" aria-labelledby="use-{{ x.id }}"{% if not loop.first %} class="hidden"{% endif %}>
+            <p class="mb-2 text-sm text-gray-600 dark:text-gray-400">{{ x.note }}</p>
+            {%- if x.consumers is defined and x.consumers | length > 0 %}<div class="mb-3 flex flex-wrap gap-1.5">{% for c in x.consumers %}{{ <chip href={base ~ "/apps/" ~ c ~ "/"} label={c} /> }}{% endfor %}</div>{% endif %}
+            <div class="relative">
+              <pre class="code-block overflow-x-auto rounded-lg bg-gray-50 p-4 pe-24 text-sm leading-relaxed dark:bg-gray-900" tabindex="0" aria-label="{{ x.label }} example"><code id="code-{{ x.id }}" class="font-mono">{% for k in x.tokens %}{% if k.c %}<span class="tok-{{ k.c }}">{{ k.s }}</span>{% else %}{{ k.s }}{% endif %}{% endfor %}</code></pre>
+              <button type="button" data-copy="code-{{ x.id }}" class="absolute end-2 top-2 inline-flex items-center rounded-lg border border-gray-200 bg-white px-2.5 py-1.5 text-xs font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ <icon name="clipboard" class="me-1.5 h-3.5 w-3.5" /> }}<span data-copy-label>Copy</span></button>
+            </div>
+          </div>
+          {%- endfor %}
+        </div>
+      </div>
+    {% </card> %}
+  </div>
+
   <div id="related" data-detail="related" class="scroll-mt-4">
     {% <card labelledby="similar-title"> %}
       {{ <card_head title="Built on the same foundations" id="similar-title" lead="Applications that share at least two of its dependencies, by the share of dependencies they have in common (Jaccard)." /> }}
@@ -114,6 +164,24 @@
       {{ <card_head title={"Decisions that name it (" ~ (ids | length) ~ ")"} id="adrs-title" lead="Architecture decision records whose text mentions it." /> }}
       {%- if ids | length > 0 %}<ul class="space-y-2 text-sm">{% for id in ids %}{% set d = v.adr[id] %}<li class="flex flex-wrap items-center gap-2"><a href="{{ base }}/adrs/{{ id }}/" class="font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400">ADR {{ d.number }}: {{ d.title }}</a>{{ <status value={d.status} /> }}</li>{% endfor %}</ul>
       {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No decision record mentions it by name. The platform-wide <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/doctrine/">doctrine</a> and <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/governance/">governance rules</a> still state what applies to it.</p>{% endif %}
+    {% </card> %}
+  </div>
+
+  <div id="share" data-detail="share" class="grid scroll-mt-4 gap-4 lg:grid-cols-2">
+    {% <card labelledby="share-title"> %}
+      {{ <card_head title="Share preview" id="share-title" lead="How this page appears when it is linked: its own card, drawn from its measured facts, and the title and description every search engine and chat reads." /> }}
+      <figure class="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-700">
+        <img src="{{ base }}/og/{{ page.extra.og }}.png" alt="The share card of {{ a.name }}" width="1200" height="630" loading="lazy" class="aspect-[1200/630] w-full bg-gray-100 object-cover dark:bg-gray-700" data-share-card="{{ page.extra.og }}">
+        <figcaption class="p-3"><span class="block text-xs text-gray-500 dark:text-gray-400">korczis.github.io/prismatic-site</span><span class="block font-semibold text-gray-900 dark:text-white [overflow-wrap:anywhere]">{{ page.title }}</span><span class="line-clamp-2 block text-sm text-gray-600 dark:text-gray-400">{{ page.description }}</span></figcaption>
+      </figure>
+    {% </card> %}
+    {% <card labelledby="links-title"> %}
+      {{ <card_head title="Link it, read it as data" id="links-title" lead="Its address, its Markdown for language models and its JSON for agents." /> }}
+      <ul class="space-y-3 text-sm">
+        {%- for row in [["Page", page.permalink], ["Markdown", base ~ "/md/apps/" ~ a.name ~ ".md"], ["JSON", base ~ "/data/apps/" ~ a.name ~ ".json"]] %}
+        <li><span class="block text-xs font-medium uppercase text-gray-500 dark:text-gray-400">{{ row[0] }}</span><span class="flex items-center gap-2"><a href="{{ row[1] }}" id="addr-{{ loop.index }}" class="min-w-0 font-mono text-xs text-primary-700 hover:underline dark:text-primary-400 [overflow-wrap:anywhere]">{{ row[1] }}</a><button type="button" data-copy="addr-{{ loop.index }}" class="shrink-0 rounded-lg border border-gray-200 px-2 py-1 text-xs font-medium text-gray-900 hover:bg-gray-100 dark:border-gray-600 dark:text-white dark:hover:bg-gray-700"><span data-copy-label>Copy</span></button></span></li>
+        {%- endfor %}
+      </ul>
     {% </card> %}
   </div>
 

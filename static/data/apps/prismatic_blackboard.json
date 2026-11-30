@@ -1,0 +1,125 @@
+{
+ "$comment": "Application prismatic_blackboard of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_blackboard/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_blackboard.md",
+ "name": "prismatic_blackboard",
+ "domain": "agents",
+ "description": "prismatic_blackboard implements the classic Blackboard Architecture pattern, serving as a central, shared knowledge repository for multi-agent collaboration and loosely-coupled component coordination within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 8,
+ "metrics": {
+  "lib_files": 19,
+  "lib_lines": 7451,
+  "modules": 23,
+  "live_views": 0,
+  "gen_servers": 6,
+  "test_files": 27,
+  "mix_tasks": 0,
+  "bytes": 702964
+ },
+ "activity": {
+  "commits": 93,
+  "first": "2025-11-16",
+  "last": "2026-07-26"
+ },
+ "dependents": [
+  "prismatic_3nl",
+  "prismatic_algorithms",
+  "prismatic_bifurcation",
+  "prismatic_osint_sources",
+  "prismatic_prisc"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_blackboard",
+  "rank": {
+   "lines": {
+    "platform": 42,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 42,
+    "domain": 5
+   },
+   "tests": {
+    "platform": 31,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 23,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 3.6,
+  "test_density": 1.17,
+  "domain_test_density": 1,
+  "lines_per_module": 324,
+  "layer": 2,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 11.6,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_algorithms",
+     "prismatic_bifurcation",
+     "prismatic_prisc"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_sources"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 40
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_audio",
+  "next": "prismatic_claude"
+ },
+ "contract": {
+  "what": "prismatic_blackboard is one of 10 applications in Agents and models, with 23 modules in 7,451 lines and 27 test files. By lines it ranks 42 of 97 on the platform.",
+  "why": "A change here reaches 40 applications that depend on it, 5 of them directly; it relies on 1 other in turn."
+ }
+}

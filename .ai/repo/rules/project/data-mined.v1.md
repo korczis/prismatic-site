@@ -4,7 +4,7 @@ version: 1
 kind: rule
 title: Every fact on the site is mined from the platform repository at one named commit
 description: Numbers, names and quoted sentences come from scripts/mine.mjs reading the platform's origin/main through git plumbing; nothing is typed by hand except the domain groupings and their summaries in data/domains.toml, and every page says which commit its facts come from.
-statement: Change a fact on the site only by changing the platform and re-running npm run mine; never edit data/platform.json; keep hand-written words to data/domains.toml, data/nav.toml and data/gates.toml; show the source commit on every page; quote README and doctrine claims as quoted, never as verified; keep node scripts/mine.mjs --check passing locally.
+statement: Change a fact on the site only by changing the platform and re-running npm run mine; never edit data/platform.json; keep hand-written words to data/domains.toml, data/nav.toml, data/gates.toml and data/terms.toml; show the source commit on every page; quote README and doctrine claims as quoted, never as verified; keep node scripts/mine.mjs --check passing locally.
 status: active
 class: blocking
 depends_on: []

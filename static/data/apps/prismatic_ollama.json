@@ -1,0 +1,103 @@
+{
+ "$comment": "Application prismatic_ollama of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_ollama/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_ollama.md",
+ "name": "prismatic_ollama",
+ "domain": "agents",
+ "description": "prismatic_ollama is a standalone OTP application providing a clean, fully typed interface to local Ollama AI models. It wraps the Ollama HTTP API behind a facade pattern with 10 public functions, all introspectable by the Prismatic API auto-discovery system.",
+ "description_from": "README",
+ "umbrella_deps": [],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 13,
+  "lib_lines": 2349,
+  "modules": 13,
+  "live_views": 0,
+  "gen_servers": 3,
+  "test_files": 12,
+  "mix_tasks": 0,
+  "bytes": 178457
+ },
+ "activity": {
+  "commits": 30,
+  "first": "2026-02-01",
+  "last": "2026-10-09"
+ },
+ "dependents": [
+  "prismatic_dd",
+  "prismatic_labs"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_ollama",
+  "rank": {
+   "lines": {
+    "platform": 71,
+    "domain": 7
+   },
+   "modules": {
+    "platform": 62,
+    "domain": 8
+   },
+   "tests": {
+    "platform": 58,
+    "domain": 8
+   },
+   "commits": {
+    "platform": 72,
+    "domain": 7
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1.1,
+  "test_density": 0.92,
+  "domain_test_density": 1,
+  "lines_per_module": 181,
+  "layer": 1,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 3.8,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_labs"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 27
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_audio",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_mcp",
+  "next": "prismatic_transcendence"
+ },
+ "contract": {
+  "what": "prismatic_ollama is one of 10 applications in Agents and models, with 13 modules in 2,349 lines and 12 test files. By lines it ranks 71 of 97 on the platform.",
+  "why": "A change here reaches 27 applications that depend on it, 2 of them directly; it relies on no other application: it is a foundation."
+ }
+}

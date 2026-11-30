@@ -1,0 +1,113 @@
+{
+ "$comment": "Application app_ai_evo_monitor of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/app_ai_evo_monitor/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/app_ai_evo_monitor.md",
+ "name": "app_ai_evo_monitor",
+ "domain": "ai-safety",
+ "description": "app_ai_evo_monitor is a sophisticated, real-time monitoring and control system for Artificial Intelligence system evolution within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_ai_alignment_core"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 10,
+  "lib_lines": 2421,
+  "modules": 10,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 9,
+  "mix_tasks": 0,
+  "bytes": 149310
+ },
+ "activity": {
+  "commits": 18,
+  "first": "2026-02-07",
+  "last": "2026-08-30"
+ },
+ "dependents": [
+  "ai_compliance_audit",
+  "prismatic_embodiment"
+ ],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "app_ai_evo_monitor",
+  "rank": {
+   "lines": {
+    "platform": 69,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 71,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 73,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 85,
+    "domain": 8
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 3,
+  "test_density": 0.9,
+  "domain_test_density": 0.62,
+  "lines_per_module": 242,
+  "layer": 2,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 2.6,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_ai_alignment_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_embodiment"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 2
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_safety",
+   "prismatic_ai_alignment_core",
+   "ai_compliance_audit",
+   "app_ai_metacognitive",
+   "app_ai_transparency",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "prismatic_resilience",
+   "app_ai_value_align"
+  ],
+  "prev": "ai_compliance_audit",
+  "next": "app_ai_interpretability"
+ },
+ "contract": {
+  "what": "app_ai_evo_monitor is one of 10 applications in AI safety and alignment, with 10 modules in 2,421 lines and 9 test files. By lines it ranks 69 of 97 on the platform.",
+  "why": "A change here reaches 2 applications that depend on it, 2 of them directly; it relies on 1 other in turn."
+ }
+}

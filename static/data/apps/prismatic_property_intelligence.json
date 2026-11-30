@@ -1,0 +1,166 @@
+{
+ "$comment": "Application prismatic_property_intelligence of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_property_intelligence/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_property_intelligence.md",
+ "name": "prismatic_property_intelligence",
+ "domain": "osint",
+ "description": "Real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_storage"
+ ],
+ "external_deps": 17,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 3158,
+  "modules": 11,
+  "live_views": 0,
+  "gen_servers": 2,
+  "test_files": 12,
+  "mix_tasks": 0,
+  "bytes": 147164
+ },
+ "activity": {
+  "commits": 63,
+  "first": "2025-09-30",
+  "last": "2026-10-08"
+ },
+ "dependents": [
+  "prismatic_czech_courts"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_property_intelligence",
+  "rank": {
+   "lines": {
+    "platform": 63,
+    "domain": 10
+   },
+   "modules": {
+    "platform": 67,
+    "domain": 11
+   },
+   "tests": {
+    "platform": 58,
+    "domain": 12
+   },
+   "commits": {
+    "platform": 40,
+    "domain": 8
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 1.5,
+  "test_density": 1.09,
+  "domain_test_density": 1.28,
+  "lines_per_module": 287,
+  "layer": 3,
+  "layers": 11,
+  "months": 12,
+  "commits_per_month": 5.3,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_czech_courts"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 3,
+   "up": 5
+  },
+  "similar": [
+   {
+    "name": "prismatic_crawler",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_ir_pvm",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_perimeter_core",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 10
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_osint_sources",
+  "next": "prismatic_re_sources"
+ },
+ "contract": {
+  "what": "prismatic_property_intelligence is one of 17 applications in OSINT and sources, with 11 modules in 3,158 lines and 12 test files. By lines it ranks 63 of 97 on the platform.",
+  "why": "A change here reaches 5 applications that depend on it, 1 of them directly; it relies on 3 others in turn."
+ }
+}

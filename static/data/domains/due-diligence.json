@@ -1,0 +1,387 @@
+{
+ "$comment": "Domain due-diligence of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/due-diligence/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/due-diligence.md",
+ "id": "due-diligence",
+ "name": "Due diligence and compliance",
+ "summary": "Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report.",
+ "icon": "briefcase",
+ "apps": [
+  "prismatic_cer",
+  "prismatic_compliance",
+  "prismatic_dd",
+  "prismatic_hawkeye",
+  "prismatic_hawkeye_web",
+  "prismatic_power_graph",
+  "prismatic_presales"
+ ],
+ "detail": {
+  "id": "due-diligence",
+  "share": {
+   "lines": 3.7,
+   "modules": 4.6,
+   "tests": 4.7,
+   "commits": 9.8,
+   "apps": 7.2
+  },
+  "rank": {
+   "lines": 6,
+   "modules": 6,
+   "tests": 6,
+   "commits": 7
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 587
+   },
+   {
+    "label": "LiveViews",
+    "value": 1
+   },
+   {
+    "label": "GenServers",
+    "value": 31
+   },
+   {
+    "label": "Mix tasks",
+    "value": 24
+   },
+   {
+    "label": "Library files",
+    "value": 311
+   },
+   {
+    "label": "Other dependencies",
+    "value": 46
+   }
+  ],
+  "test_density": 1,
+  "platform_test_density": 0.98,
+  "lines_per_module": 312,
+  "first": "2025-12-01",
+  "last": "2026-10-22",
+  "months": 11,
+  "layers": {
+   "low": 4,
+   "high": 8,
+   "of": 11
+  },
+  "edges": {
+   "inside": 2,
+   "out": 23,
+   "in": 12
+  },
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 9,
+    "apps": [
+     "prismatic_czech_courts",
+     "prismatic_isds",
+     "prismatic_osint_core",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_sources",
+     "prismatic_re_sources"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 6,
+    "apps": [
+     "prismatic_storage",
+     "prismatic_storage_core",
+     "prismatic_storage_ecto",
+     "prismatic_storage_ets",
+     "prismatic_storage_kuzudb"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 3,
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 2,
+    "apps": [
+     "prismatic_agents",
+     "prismatic_ollama"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 2,
+    "apps": [
+     "prismatic_intelligence",
+     "prismatic_nabla"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "edges": 1,
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 4,
+    "apps": [
+     "prismatic",
+     "prismatic_api",
+     "prismatic_meta_registry"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 4,
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 2,
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1,
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 1,
+    "apps": [
+     "prismatic_intelligence_fusion"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 9
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 7
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 6
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 4
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 3
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 2
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 2
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "edges": 1
+   }
+  ],
+  "foundations": [],
+  "unused": [
+   "prismatic_hawkeye_web",
+   "prismatic_presales"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_dd",
+    "value": 5
+   },
+   {
+    "name": "prismatic_compliance",
+    "value": 3
+   },
+   {
+    "name": "prismatic_power_graph",
+    "value": 3
+   },
+   {
+    "name": "prismatic_hawkeye",
+    "value": 2
+   },
+   {
+    "name": "prismatic_cer",
+    "value": 1
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_dd",
+    "value": 48126
+   },
+   {
+    "name": "prismatic_cer",
+    "value": 32366
+   },
+   {
+    "name": "prismatic_compliance",
+    "value": 14420
+   },
+   {
+    "name": "prismatic_power_graph",
+    "value": 6011
+   },
+   {
+    "name": "prismatic_hawkeye",
+    "value": 3966
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_cer",
+    "value": 194
+   },
+   {
+    "name": "prismatic_dd",
+    "value": 159
+   },
+   {
+    "name": "prismatic_hawkeye",
+    "value": 66
+   },
+   {
+    "name": "prismatic_compliance",
+    "value": 61
+   },
+   {
+    "name": "prismatic_hawkeye_web",
+    "value": 39
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_power_graph",
+    "value": "2026-02-17"
+   },
+   {
+    "name": "prismatic_dd",
+    "value": "2026-02-06"
+   },
+   {
+    "name": "prismatic_hawkeye",
+    "value": "2025-12-28"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0108-migration-roadmap-deletion-strategy",
+    "number": 108,
+    "title": "Migration Roadmap & Deletion Strategy (Phase 07)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_dd",
+     "prismatic_hawkeye",
+     "prismatic_hawkeye_web",
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "adr-0106-case-consolidation",
+    "number": 106,
+    "title": "Case Consolidation — jeden kanonický Case (Phase 07, slice P1.3)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_dd",
+     "prismatic_power_graph",
+     "prismatic_presales"
+    ]
+   },
+   {
+    "id": "adr-0105-artifact-provenance-graph-architecture",
+    "number": 105,
+    "title": "Artifact, Provenance & Graph Architecture",
+    "status": "proposed",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "adr-0104-transformation-architecture",
+    "number": 104,
+    "title": "Transformation Architecture — One Engine, Two Kinds, Explicit Escapes (Phase 07, P1)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "adr-0103-canonical-cognitive-domain-model",
+    "number": 103,
+    "title": "Canonical Cognitive Domain Model (Phase 07A)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "adr-0102-provenance-spine-chain-of-custody",
+    "number": 102,
+    "title": "Provenance Spine — Chain of Custody (Phase 07, slice P0)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "adr-0098-browser-e2e-mcp-integration",
+    "number": 98,
+    "title": "Browser E2E + MCP browser tooling",
+    "status": "accepted",
+    "apps": [
+     "prismatic_dd"
+    ]
+   }
+  ],
+  "prev": "osint",
+  "next": "perimeter"
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "$comment": "Application prismatic_mcp of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_mcp/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_mcp.md",
+ "name": "prismatic_mcp",
+ "domain": "agents",
+ "description": "MCP (Model Context Protocol) Gateway for the Prismatic Platform.",
+ "description_from": "@moduledoc",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_kernel"
+ ],
+ "external_deps": 15,
+ "metrics": {
+  "lib_files": 114,
+  "lib_lines": 58569,
+  "modules": 120,
+  "live_views": 0,
+  "gen_servers": 38,
+  "test_files": 106,
+  "mix_tasks": 8,
+  "bytes": 3154477
+ },
+ "activity": {
+  "commits": 251,
+  "first": "2025-10-08",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_agents",
+  "prismatic_api",
+  "prismatic_ir_pvm",
+  "prismatic_web"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_mcp",
+  "rank": {
+   "lines": {
+    "platform": 8,
+    "domain": 2
+   },
+   "modules": {
+    "platform": 10,
+    "domain": 2
+   },
+   "tests": {
+    "platform": 11,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 5,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 28.4,
+  "test_density": 0.88,
+  "domain_test_density": 1,
+  "lines_per_module": 488,
+  "layer": 3,
+  "layers": 11,
+  "months": 12,
+  "commits_per_month": 20.9,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_api"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 2,
+   "up": 27
+  },
+  "similar": [
+   {
+    "name": "app_ide",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ],
+    "score": 10
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_hydra",
+  "next": "prismatic_ollama"
+ },
+ "contract": {
+  "what": "prismatic_mcp is one of 10 applications in Agents and models, with 120 modules in 58,569 lines and 106 test files. By lines it ranks 8 of 97 on the platform.",
+  "why": "A change here reaches 27 applications that depend on it, 5 of them directly; it relies on 2 others in turn."
+ }
+}

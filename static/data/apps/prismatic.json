@@ -1,0 +1,330 @@
+{
+ "$comment": "Application prismatic of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic.md",
+ "name": "prismatic",
+ "domain": "platform",
+ "description": "Supervision Strategy: :one_for_one - Independent failure isolation. Each child can crash and restart without affecting siblings.",
+ "description_from": "README",
+ "umbrella_deps": [
+  "prismatic_agents",
+  "prismatic_bifurcation",
+  "prismatic_core",
+  "prismatic_dd",
+  "prismatic_intelligence",
+  "prismatic_ir_pvm",
+  "prismatic_kernel",
+  "prismatic_mcp",
+  "prismatic_nabla",
+  "prismatic_osint_core",
+  "prismatic_osint_sources",
+  "prismatic_power_graph",
+  "prismatic_quality_intelligence",
+  "prismatic_storage",
+  "prismatic_storage_core",
+  "prismatic_storage_duckdb",
+  "prismatic_storage_ecto",
+  "prismatic_storage_ets",
+  "prismatic_storage_kuzudb",
+  "prismatic_storage_meilisearch",
+  "prismatic_storage_redis"
+ ],
+ "external_deps": 39,
+ "metrics": {
+  "lib_files": 2064,
+  "lib_lines": 981893,
+  "modules": 2390,
+  "live_views": 7,
+  "gen_servers": 491,
+  "test_files": 1388,
+  "mix_tasks": 348,
+  "bytes": 129533511
+ },
+ "activity": {
+  "commits": 1605,
+  "first": "2025-09-16",
+  "last": "2026-10-22"
+ },
+ "dependents": [
+  "prismatic_academy",
+  "prismatic_agents",
+  "prismatic_api",
+  "prismatic_claude",
+  "prismatic_compliance",
+  "prismatic_crawler_core",
+  "prismatic_czech_autocrawler",
+  "prismatic_czech_courts",
+  "prismatic_hawkeye",
+  "prismatic_intelligence_fusion",
+  "prismatic_ir_pvm_web",
+  "prismatic_labs",
+  "prismatic_perimeter_web",
+  "prismatic_presales",
+  "prismatic_system",
+  "prismatic_visitor_intelligence",
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic",
+  "rank": {
+   "lines": {
+    "platform": 1,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 1,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 1,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 2,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 85.5,
+  "test_density": 0.58,
+  "domain_test_density": 0.64,
+  "lines_per_module": 411,
+  "layer": 6,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 123.5,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core",
+     "prismatic_kernel"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage",
+     "prismatic_storage_core",
+     "prismatic_storage_duckdb",
+     "prismatic_storage_ecto",
+     "prismatic_storage_ets",
+     "prismatic_storage_kuzudb",
+     "prismatic_storage_meilisearch",
+     "prismatic_storage_redis"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_bifurcation",
+     "prismatic_intelligence",
+     "prismatic_nabla",
+     "prismatic_quality_intelligence"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents",
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_dd",
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_api",
+     "prismatic_system"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_crawler_core",
+     "prismatic_czech_autocrawler",
+     "prismatic_czech_courts",
+     "prismatic_visitor_intelligence"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_compliance",
+     "prismatic_hawkeye",
+     "prismatic_presales"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy",
+     "prismatic_labs",
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents",
+     "prismatic_claude"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_intelligence_fusion"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm_web"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 30,
+   "up": 25
+  },
+  "similar": [
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_agents",
+     "prismatic_core",
+     "prismatic_dd",
+     "prismatic_kernel",
+     "prismatic_mcp",
+     "prismatic_nabla",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_power_graph",
+     "prismatic_storage_duckdb",
+     "prismatic_storage_ecto"
+    ],
+    "score": 26
+   },
+   {
+    "name": "prismatic_cer",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_storage",
+     "prismatic_storage_ecto",
+     "prismatic_storage_ets"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic_dd",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_intelligence",
+     "prismatic_nabla",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_power_graph"
+    ],
+    "score": 21
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_core",
+     "prismatic_dd",
+     "prismatic_osint_core",
+     "prismatic_storage_core"
+    ],
+    "score": 17
+   },
+   {
+    "name": "prismatic_osint_sources",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_osint_core",
+     "prismatic_storage_kuzudb",
+     "prismatic_storage_meilisearch"
+    ],
+    "score": 17
+   },
+   {
+    "name": "prismatic_ir_pvm",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic_core",
+     "prismatic_mcp",
+     "prismatic_storage"
+    ],
+    "score": 14
+   }
+  ],
+  "peers": [
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": null,
+  "next": "prismatic_api"
+ },
+ "contract": {
+  "what": "prismatic is one of 10 applications in Platform core, with 2,390 modules in 981,893 lines and 1,388 test files. By lines it ranks 1 of 97 on the platform.",
+  "why": "A change here reaches 25 applications that depend on it, 17 of them directly; it relies on 30 others in turn."
+ }
+}

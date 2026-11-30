@@ -1,0 +1,129 @@
+{
+ "$comment": "Application prismatic_crawler_core of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_crawler_core/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_crawler_core.md",
+ "name": "prismatic_crawler_core",
+ "domain": "osint",
+ "description": "prismatic_crawler_core serves as the foundational module for the Prismatic Platform's distributed web crawling ecosystem.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_osint_core"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 2198,
+  "modules": 11,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 15,
+  "mix_tasks": 0,
+  "bytes": 182939
+ },
+ "activity": {
+  "commits": 48,
+  "first": "2025-11-16",
+  "last": "2026-06-09"
+ },
+ "dependents": [],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_crawler_core",
+  "rank": {
+   "lines": {
+    "platform": 74,
+    "domain": 13
+   },
+   "modules": {
+    "platform": 67,
+    "domain": 11
+   },
+   "tests": {
+    "platform": 49,
+    "domain": 10
+   },
+   "commits": {
+    "platform": 57,
+    "domain": 10
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 1,
+  "test_density": 1.36,
+  "domain_test_density": 1.28,
+  "lines_per_module": 200,
+  "layer": 7,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 6.9,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 31,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_osint_core"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic",
+     "prismatic_osint_core"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_crawler",
+  "next": "prismatic_czech_autocrawler"
+ },
+ "contract": {
+  "what": "prismatic_crawler_core is one of 17 applications in OSINT and sources, with 11 modules in 2,198 lines and 15 test files. By lines it ranks 74 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 31 other applications."
+ }
+}

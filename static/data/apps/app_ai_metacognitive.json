@@ -1,0 +1,95 @@
+{
+ "$comment": "Application app_ai_metacognitive of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/app_ai_metacognitive/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/app_ai_metacognitive.md",
+ "name": "app_ai_metacognitive",
+ "domain": "ai-safety",
+ "description": "app_ai_metacognitive is a critical component for introspective AI governance within the Prismatic Platform. It functions as a second-order reasoning analysis engine, enabling AI systems to reason about their own reasoning processes.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_ai_alignment_core"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 1941,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 8,
+  "mix_tasks": 0,
+  "bytes": 137762
+ },
+ "activity": {
+  "commits": 21,
+  "first": "2026-02-07",
+  "last": "2026-08-30"
+ },
+ "dependents": [],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "app_ai_metacognitive",
+  "rank": {
+   "lines": {
+    "platform": 78,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 6
+   },
+   "tests": {
+    "platform": 75,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 81,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 2.4,
+  "test_density": 0.89,
+  "domain_test_density": 0.62,
+  "lines_per_module": 216,
+  "layer": 2,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 3,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_ai_alignment_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 1,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_safety",
+   "prismatic_ai_alignment_core",
+   "ai_compliance_audit",
+   "app_ai_evo_monitor",
+   "app_ai_transparency",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "prismatic_resilience",
+   "app_ai_value_align"
+  ],
+  "prev": "app_ai_interpretability",
+  "next": "app_ai_safety"
+ },
+ "contract": {
+  "what": "app_ai_metacognitive is one of 10 applications in AI safety and alignment, with 9 modules in 1,941 lines and 8 test files. By lines it ranks 78 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 1 other application."
+ }
+}

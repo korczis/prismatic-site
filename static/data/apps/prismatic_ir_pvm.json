@@ -1,0 +1,192 @@
+{
+ "$comment": "Application prismatic_ir_pvm of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_ir_pvm/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_ir_pvm.md",
+ "name": "prismatic_ir_pvm",
+ "domain": "ir-pvm",
+ "description": "prismatic_ir_pvm is a revolutionary workflow engine within the Prismatic Platform, designed to bridge the gap between human intent and machine execution for complex, dynamic processes.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_mcp",
+  "prismatic_storage"
+ ],
+ "external_deps": 11,
+ "metrics": {
+  "lib_files": 175,
+  "lib_lines": 83443,
+  "modules": 201,
+  "live_views": 0,
+  "gen_servers": 48,
+  "test_files": 277,
+  "mix_tasks": 9,
+  "bytes": 5427066
+ },
+ "activity": {
+  "commits": 246,
+  "first": "2025-11-14",
+  "last": "2026-10-20"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_claude",
+  "prismatic_compliance",
+  "prismatic_ir_pvm_web"
+ ],
+ "domain_name": "IR and process VM",
+ "detail": {
+  "name": "prismatic_ir_pvm",
+  "rank": {
+   "lines": {
+    "platform": 4,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 4,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 5,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 7,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 2
+  },
+  "share_of_domain": 97,
+  "test_density": 1.38,
+  "domain_test_density": 1.34,
+  "lines_per_module": 415,
+  "layer": 4,
+  "layers": 11,
+  "months": 11,
+  "commits_per_month": 22.4,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm_web"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_claude"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_compliance"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 5,
+   "up": 26
+  },
+  "similar": [
+   {
+    "name": "prismatic_property_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_crawler",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_agents",
+    "domain": "agents",
+    "shared": [
+     "prismatic_core",
+     "prismatic_mcp"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_perimeter_core",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_mcp"
+    ],
+    "score": 22
+   }
+  ],
+  "peers": [
+   "prismatic_ir_pvm_web"
+  ],
+  "prev": null,
+  "next": "prismatic_ir_pvm_web"
+ },
+ "contract": {
+  "what": "prismatic_ir_pvm is one of 2 applications in IR and process VM, with 201 modules in 83,443 lines and 277 test files. By lines it ranks 4 of 97 on the platform.",
+  "why": "A change here reaches 26 applications that depend on it, 4 of them directly; it relies on 5 others in turn."
+ }
+}

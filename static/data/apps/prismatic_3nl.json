@@ -1,0 +1,189 @@
+{
+ "$comment": "Application prismatic_3nl of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_3nl/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_3nl.md",
+ "name": "prismatic_3nl",
+ "domain": "tooling",
+ "description": "prismatic_3nl implements the L3 Language Layer within the innovative Three Nested Layers (3NL) cognitive architecture of the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_blackboard",
+  "prismatic_core",
+  "prismatic_logic_prolog",
+  "prismatic_safety"
+ ],
+ "external_deps": 21,
+ "metrics": {
+  "lib_files": 39,
+  "lib_lines": 21075,
+  "modules": 41,
+  "live_views": 0,
+  "gen_servers": 22,
+  "test_files": 24,
+  "mix_tasks": 0,
+  "bytes": 966332
+ },
+ "activity": {
+  "commits": 69,
+  "first": "2025-12-20",
+  "last": "2026-08-28"
+ },
+ "dependents": [
+  "prismatic_perimeter_core",
+  "prismatic_quality_intelligence"
+ ],
+ "domain_name": "Developer tooling",
+ "detail": {
+  "name": "prismatic_3nl",
+  "rank": {
+   "lines": {
+    "platform": 24,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 27,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 35,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 32,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 5
+  },
+  "share_of_domain": 35.5,
+  "test_density": 0.59,
+  "domain_test_density": 0.62,
+  "lines_per_module": 514,
+  "layer": 3,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 8.6,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_blackboard"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_logic_prolog"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_quality_intelligence"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter_core"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 5,
+   "up": 28
+  },
+  "similar": [
+   {
+    "name": "prismatic_bifurcation",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core",
+     "prismatic_logic_prolog"
+    ],
+    "score": 60
+   },
+   {
+    "name": "prismatic_prisc",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_quality_intelligence",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_osint_sources",
+    "domain": "osint",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 38
+   },
+   {
+    "name": "prismatic_agents",
+    "domain": "agents",
+    "shared": [
+     "prismatic_core",
+     "prismatic_logic_prolog"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_perimeter_core",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 33
+   }
+  ],
+  "peers": [
+   "prismatic_dev",
+   "app_ide",
+   "prismatic_credo",
+   "prismatic_tooling"
+  ],
+  "prev": "app_ide",
+  "next": "prismatic_credo"
+ },
+ "contract": {
+  "what": "prismatic_3nl is one of 5 applications in Developer tooling, with 41 modules in 21,075 lines and 24 test files. By lines it ranks 24 of 97 on the platform.",
+  "why": "A change here reaches 28 applications that depend on it, 2 of them directly; it relies on 5 others in turn."
+ }
+}

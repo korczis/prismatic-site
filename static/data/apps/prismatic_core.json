@@ -1,0 +1,219 @@
+{
+ "$comment": "Application prismatic_core of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_core/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_core.md",
+ "name": "prismatic_core",
+ "domain": "platform",
+ "description": "prismatic_core serves as the architectural backbone of the Prismatic Platform, a sophisticated intelligence and analytics ecosystem.",
+ "description_from": "README abstract",
+ "umbrella_deps": [],
+ "external_deps": 15,
+ "metrics": {
+  "lib_files": 172,
+  "lib_lines": 72520,
+  "modules": 204,
+  "live_views": 0,
+  "gen_servers": 27,
+  "test_files": 220,
+  "mix_tasks": 6,
+  "bytes": 4372168
+ },
+ "activity": {
+  "commits": 248,
+  "first": "2025-10-03",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "ai_compliance_audit",
+  "app_ide",
+  "prismatic",
+  "prismatic_3nl",
+  "prismatic_agents",
+  "prismatic_api",
+  "prismatic_audio",
+  "prismatic_audit",
+  "prismatic_auth",
+  "prismatic_bifurcation",
+  "prismatic_browser_orchestrator",
+  "prismatic_claude",
+  "prismatic_crawler",
+  "prismatic_health",
+  "prismatic_intelligence_fusion",
+  "prismatic_ir_pvm",
+  "prismatic_issue_intel",
+  "prismatic_kernel",
+  "prismatic_mcp",
+  "prismatic_mycelial_nx",
+  "prismatic_osint_core",
+  "prismatic_osint_sources",
+  "prismatic_patterns",
+  "prismatic_perimeter",
+  "prismatic_perimeter_core",
+  "prismatic_prisc",
+  "prismatic_property_intelligence",
+  "prismatic_quality_intelligence",
+  "prismatic_quantum_security",
+  "prismatic_resilience",
+  "prismatic_safety",
+  "prismatic_storage",
+  "prismatic_supervisor",
+  "prismatic_tooling",
+  "prismatic_visitor_intelligence",
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_core",
+  "rank": {
+   "lines": {
+    "platform": 6,
+    "domain": 2
+   },
+   "modules": {
+    "platform": 3,
+    "domain": 2
+   },
+   "tests": {
+    "platform": 7,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 6,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 6.3,
+  "test_density": 1.08,
+  "domain_test_density": 0.64,
+  "lines_per_module": 355,
+  "layer": 1,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 19.1,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_api",
+     "prismatic_health",
+     "prismatic_kernel",
+     "prismatic_supervisor"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_bifurcation",
+     "prismatic_intelligence_fusion",
+     "prismatic_issue_intel",
+     "prismatic_mycelial_nx",
+     "prismatic_patterns",
+     "prismatic_prisc",
+     "prismatic_quality_intelligence"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_browser_orchestrator",
+     "prismatic_crawler",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_property_intelligence",
+     "prismatic_visitor_intelligence"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_audit",
+     "prismatic_auth",
+     "prismatic_perimeter",
+     "prismatic_perimeter_core",
+     "prismatic_quantum_security"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents",
+     "prismatic_audio",
+     "prismatic_claude",
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit",
+     "prismatic_resilience",
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "app_ide",
+     "prismatic_3nl",
+     "prismatic_tooling"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 62
+  },
+  "similar": [],
+  "peers": [
+   "prismatic",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic_api",
+  "next": "prismatic_health"
+ },
+ "contract": {
+  "what": "prismatic_core is one of 10 applications in Platform core, with 204 modules in 72,520 lines and 220 test files. By lines it ranks 6 of 97 on the platform.",
+  "why": "A change here reaches 62 applications that depend on it, 36 of them directly; it relies on no other application: it is a foundation."
+ }
+}

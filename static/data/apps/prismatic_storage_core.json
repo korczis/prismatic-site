@@ -1,0 +1,185 @@
+{
+ "$comment": "Application prismatic_storage_core of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage_core/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage_core.md",
+ "name": "prismatic_storage_core",
+ "domain": "storage",
+ "description": "Prismatic Storage Core is the foundational component of the Prismatic Storage ecosystem. It defines a formal system of traits, protocols, and behaviors that implement a Rust-inspired abstraction layer for persistence in Elixir.",
+ "description_from": "README abstract",
+ "umbrella_deps": [],
+ "external_deps": 8,
+ "metrics": {
+  "lib_files": 25,
+  "lib_lines": 10164,
+  "modules": 41,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 29,
+  "mix_tasks": 0,
+  "bytes": 925719
+ },
+ "activity": {
+  "commits": 117,
+  "first": "2025-09-16",
+  "last": "2026-10-08"
+ },
+ "dependents": [
+  "ai_compliance_audit",
+  "prismatic",
+  "prismatic_academy",
+  "prismatic_blackboard",
+  "prismatic_czech_autocrawler",
+  "prismatic_czech_courts",
+  "prismatic_detection_engine",
+  "prismatic_intelligence_fusion",
+  "prismatic_logic_prolog",
+  "prismatic_manipulation",
+  "prismatic_nabla",
+  "prismatic_perimeter",
+  "prismatic_perimeter_web",
+  "prismatic_power_graph",
+  "prismatic_storage",
+  "prismatic_storage_duckdb",
+  "prismatic_storage_ecto",
+  "prismatic_storage_ets",
+  "prismatic_storage_kuzudb",
+  "prismatic_storage_meilisearch",
+  "prismatic_storage_redis",
+  "prismatic_tracking",
+  "prismatic_transcendence"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage_core",
+  "rank": {
+   "lines": {
+    "platform": 34,
+    "domain": 2
+   },
+   "modules": {
+    "platform": 27,
+    "domain": 2
+   },
+   "tests": {
+    "platform": 29,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 18,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 19.5,
+  "test_density": 0.71,
+  "domain_test_density": 0.96,
+  "lines_per_module": 248,
+  "layer": 1,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 9,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage",
+     "prismatic_storage_duckdb",
+     "prismatic_storage_ecto",
+     "prismatic_storage_ets",
+     "prismatic_storage_kuzudb",
+     "prismatic_storage_meilisearch",
+     "prismatic_storage_redis"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_detection_engine",
+     "prismatic_intelligence_fusion",
+     "prismatic_logic_prolog",
+     "prismatic_manipulation",
+     "prismatic_nabla"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_blackboard",
+     "prismatic_transcendence"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_czech_autocrawler",
+     "prismatic_czech_courts"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_tracking"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 57
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_storage",
+   "prismatic_storage_kuzudb",
+   "prismatic_storage_duckdb",
+   "prismatic_storage_ets",
+   "prismatic_storage_redis",
+   "prismatic_storage_meilisearch",
+   "prismatic_storage_ecto"
+  ],
+  "prev": "prismatic_storage",
+  "next": "prismatic_storage_duckdb"
+ },
+ "contract": {
+  "what": "prismatic_storage_core is one of 8 applications in Storage, with 41 modules in 10,164 lines and 29 test files. By lines it ranks 34 of 97 on the platform.",
+  "why": "A change here reaches 57 applications that depend on it, 23 of them directly; it relies on no other application: it is a foundation."
+ }
+}

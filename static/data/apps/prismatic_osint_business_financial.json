@@ -1,0 +1,169 @@
+{
+ "$comment": "Application prismatic_osint_business_financial of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_osint_business_financial/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_osint_business_financial.md",
+ "name": "prismatic_osint_business_financial",
+ "domain": "osint",
+ "description": "Domain aggregation layer for business and financial intelligence, unifying data from 8 international OSINT sources.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_osint_core",
+  "prismatic_osint_sources"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 10,
+  "lib_lines": 2243,
+  "modules": 10,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 10,
+  "mix_tasks": 0,
+  "bytes": 168307
+ },
+ "activity": {
+  "commits": 41,
+  "first": "2025-11-16",
+  "last": "2026-10-08"
+ },
+ "dependents": [
+  "prismatic_detection_engine"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_osint_business_financial",
+  "rank": {
+   "lines": {
+    "platform": 73,
+    "domain": 12
+   },
+   "modules": {
+    "platform": 71,
+    "domain": 14
+   },
+   "tests": {
+    "platform": 67,
+    "domain": 13
+   },
+   "commits": {
+    "platform": 62,
+    "domain": 13
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 1,
+  "test_density": 1,
+  "domain_test_density": 1.28,
+  "lines_per_module": 224,
+  "layer": 5,
+  "layers": 11,
+  "months": 11,
+  "commits_per_month": 3.7,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_detection_engine"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 10,
+   "up": 1
+  },
+  "similar": [
+   {
+    "name": "prismatic_osint_czech_legal",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_osint_eu_institutions",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_osint_network",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_osint_social_media",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_cer",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_detection_engine",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_isds",
+  "next": "prismatic_osint_core"
+ },
+ "contract": {
+  "what": "prismatic_osint_business_financial is one of 17 applications in OSINT and sources, with 10 modules in 2,243 lines and 10 test files. By lines it ranks 73 of 97 on the platform.",
+  "why": "A change here reaches 1 application that depend on it, 1 of them directly; it relies on 10 others in turn."
+ }
+}

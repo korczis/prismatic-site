@@ -1,0 +1,117 @@
+{
+ "$comment": "Application prismatic_labs of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_labs/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_labs.md",
+ "name": "prismatic_labs",
+ "domain": "experience",
+ "description": "Prismatic Labs provides a high-fidelity, sandboxed environment for the experimentation, stress-testing, and validation of autonomous agents, complex algorithms, and distributed systems developed on the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_ollama"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 15,
+  "lib_lines": 4180,
+  "modules": 15,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 17,
+  "mix_tasks": 0,
+  "bytes": 351910
+ },
+ "activity": {
+  "commits": 60,
+  "first": "2026-01-27",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_academy",
+  "prismatic_api",
+  "prismatic_web"
+ ],
+ "domain_name": "Web and learning",
+ "detail": {
+  "name": "prismatic_labs",
+  "rank": {
+   "lines": {
+    "platform": 56,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 54,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 42,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 43,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 4
+  },
+  "share_of_domain": 0.6,
+  "test_density": 1.13,
+  "domain_test_density": 0.85,
+  "lines_per_module": 279,
+  "layer": 7,
+  "layers": 11,
+  "months": 4,
+  "commits_per_month": 15,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_ollama"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy",
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_api"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 31,
+   "up": 6
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_web",
+   "prismatic_academy",
+   "prismatic_flatzone"
+  ],
+  "prev": "prismatic_flatzone",
+  "next": "prismatic_web"
+ },
+ "contract": {
+  "what": "prismatic_labs is one of 4 applications in Web and learning, with 15 modules in 4,180 lines and 17 test files. By lines it ranks 56 of 97 on the platform.",
+  "why": "A change here reaches 6 applications that depend on it, 3 of them directly; it relies on 31 others in turn."
+ }
+}

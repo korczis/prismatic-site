@@ -1,0 +1,111 @@
+{
+ "$comment": "Application prismatic_storage_redis of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage_redis/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage_redis.md",
+ "name": "prismatic_storage_redis",
+ "domain": "storage",
+ "description": "Redis cache backend integration for distributed caching, sessions, and high-performance data structures.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 4,
+  "lib_lines": 1112,
+  "modules": 4,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 5,
+  "mix_tasks": 0,
+  "bytes": 112938
+ },
+ "activity": {
+  "commits": 67,
+  "first": "2025-09-16",
+  "last": "2026-07-11"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_osint_core"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage_redis",
+  "rank": {
+   "lines": {
+    "platform": 85,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 91,
+    "domain": 5
+   },
+   "tests": {
+    "platform": 84,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 34,
+    "domain": 7
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 2.1,
+  "test_density": 1.25,
+  "domain_test_density": 0.96,
+  "lines_per_module": 278,
+  "layer": 2,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 6.7,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 37
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_storage",
+   "prismatic_storage_core",
+   "prismatic_storage_kuzudb",
+   "prismatic_storage_duckdb",
+   "prismatic_storage_ets",
+   "prismatic_storage_meilisearch",
+   "prismatic_storage_ecto"
+  ],
+  "prev": "prismatic_storage_meilisearch",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_storage_redis is one of 8 applications in Storage, with 4 modules in 1,112 lines and 5 test files. By lines it ranks 85 of 97 on the platform.",
+  "why": "A change here reaches 37 applications that depend on it, 2 of them directly; it relies on 1 other in turn."
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "$comment": "Application prismatic_intelligence_fusion of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_intelligence_fusion/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_intelligence_fusion.md",
+ "name": "prismatic_intelligence_fusion",
+ "domain": "reasoning",
+ "description": "Prismatic Intelligence Fusion is the cross-system intelligence correlation and integration hub of the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_academy",
+  "prismatic_core",
+  "prismatic_dd",
+  "prismatic_osint_core",
+  "prismatic_storage_core"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 13,
+  "lib_lines": 5899,
+  "modules": 13,
+  "live_views": 0,
+  "gen_servers": 9,
+  "test_files": 11,
+  "mix_tasks": 0,
+  "bytes": 326577
+ },
+ "activity": {
+  "commits": 36,
+  "first": "2026-02-27",
+  "last": "2026-10-20"
+ },
+ "dependents": [],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_intelligence_fusion",
+  "rank": {
+   "lines": {
+    "platform": 48,
+    "domain": 11
+   },
+   "modules": {
+    "platform": 62,
+    "domain": 14
+   },
+   "tests": {
+    "platform": 63,
+    "domain": 13
+   },
+   "commits": {
+    "platform": 66,
+    "domain": 12
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 2.4,
+  "test_density": 0.85,
+  "domain_test_density": 1.6,
+  "lines_per_module": 454,
+  "layer": 9,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 4.5,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 33,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_meta_registry",
+    "domain": "platform",
+    "shared": [
+     "prismatic_academy",
+     "prismatic_dd",
+     "prismatic_osint_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic",
+     "prismatic_academy",
+     "prismatic_core",
+     "prismatic_dd"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_crawler_core",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_osint_core"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_storage",
+    "domain": "storage",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_claude",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_czech_courts",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 29
+   }
+  ],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_intelligence",
+  "next": "prismatic_issue_intel"
+ },
+ "contract": {
+  "what": "prismatic_intelligence_fusion is one of 18 applications in Intelligence and reasoning, with 13 modules in 5,899 lines and 11 test files. By lines it ranks 48 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 33 other applications."
+ }
+}

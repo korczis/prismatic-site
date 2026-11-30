@@ -1,0 +1,194 @@
+{
+ "$comment": "Application prismatic_perimeter_web of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_perimeter_web/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_perimeter_web.md",
+ "name": "prismatic_perimeter_web",
+ "domain": "perimeter",
+ "description": "Web interface for External Attack Surface Management (EASM), enabling continuous discovery and risk assessment of external assets.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_compliance",
+  "prismatic_osint_network",
+  "prismatic_osint_sources",
+  "prismatic_perimeter_core",
+  "prismatic_storage_core"
+ ],
+ "external_deps": 16,
+ "metrics": {
+  "lib_files": 93,
+  "lib_lines": 39629,
+  "modules": 123,
+  "live_views": 0,
+  "gen_servers": 30,
+  "test_files": 89,
+  "mix_tasks": 0,
+  "bytes": 2900851
+ },
+ "activity": {
+  "commits": 76,
+  "first": "2026-01-31",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Perimeter and security",
+ "detail": {
+  "name": "prismatic_perimeter_web",
+  "rank": {
+   "lines": {
+    "platform": 13,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 9,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 12,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 27,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 6
+  },
+  "share_of_domain": 42.7,
+  "test_density": 0.72,
+  "domain_test_density": 0.85,
+  "lines_per_module": 322,
+  "layer": 8,
+  "layers": 11,
+  "months": 9,
+  "commits_per_month": 8.4,
+  "depends_on": [
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter_core"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_network",
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_compliance"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 34,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic_perimeter",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_compliance",
+     "prismatic_osint_network",
+     "prismatic_osint_sources",
+     "prismatic_perimeter_core",
+     "prismatic_storage_core"
+    ],
+    "score": 71
+   },
+   {
+    "name": "prismatic_czech_autocrawler",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_osint_sources",
+     "prismatic_storage_core"
+    ],
+    "score": 43
+   },
+   {
+    "name": "prismatic_czech_courts",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_academy",
+    "domain": "experience",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 20
+   },
+   {
+    "name": "prismatic_detection_engine",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_osint_sources",
+     "prismatic_storage_core"
+    ],
+    "score": 18
+   }
+  ],
+  "peers": [
+   "prismatic_perimeter",
+   "prismatic_quantum_security",
+   "prismatic_perimeter_core",
+   "prismatic_auth",
+   "prismatic_audit"
+  ],
+  "prev": "prismatic_perimeter_core",
+  "next": "prismatic_quantum_security"
+ },
+ "contract": {
+  "what": "prismatic_perimeter_web is one of 6 applications in Perimeter and security, with 123 modules in 39,629 lines and 89 test files. By lines it ranks 13 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 34 others in turn."
+ }
+}

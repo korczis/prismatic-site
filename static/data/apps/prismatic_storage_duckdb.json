@@ -1,0 +1,111 @@
+{
+ "$comment": "Application prismatic_storage_duckdb of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage_duckdb/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage_duckdb.md",
+ "name": "prismatic_storage_duckdb",
+ "domain": "storage",
+ "description": "DuckDB storage backend integration for analytical queries, columnar storage, and in-process data warehousing.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 4595,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 15,
+  "mix_tasks": 4,
+  "bytes": 259408
+ },
+ "activity": {
+  "commits": 72,
+  "first": "2025-11-23",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_web"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage_duckdb",
+  "rank": {
+   "lines": {
+    "platform": 52,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 49,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 30,
+    "domain": 5
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 8.8,
+  "test_density": 1.67,
+  "domain_test_density": 0.96,
+  "lines_per_module": 511,
+  "layer": 2,
+  "layers": 11,
+  "months": 11,
+  "commits_per_month": 6.5,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 26
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_storage",
+   "prismatic_storage_core",
+   "prismatic_storage_kuzudb",
+   "prismatic_storage_ets",
+   "prismatic_storage_redis",
+   "prismatic_storage_meilisearch",
+   "prismatic_storage_ecto"
+  ],
+  "prev": "prismatic_storage_core",
+  "next": "prismatic_storage_ecto"
+ },
+ "contract": {
+  "what": "prismatic_storage_duckdb is one of 8 applications in Storage, with 9 modules in 4,595 lines and 15 test files. By lines it ranks 52 of 97 on the platform.",
+  "why": "A change here reaches 26 applications that depend on it, 2 of them directly; it relies on 1 other in turn."
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "$comment": "Domain ir-pvm of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/ir-pvm/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/ir-pvm.md",
+ "id": "ir-pvm",
+ "name": "IR and process VM",
+ "summary": "An intermediate representation for investigation workflows, compiled to bytecode and run on a process virtual machine that can trace every instruction.",
+ "icon": "cpu",
+ "apps": [
+  "prismatic_ir_pvm",
+  "prismatic_ir_pvm_web"
+ ],
+ "detail": {
+  "id": "ir-pvm",
+  "share": {
+   "lines": 2.9,
+   "modules": 2.9,
+   "tests": 3.9,
+   "commits": 5.1,
+   "apps": 2.1
+  },
+  "rank": {
+   "lines": 8,
+   "modules": 9,
+   "tests": 7,
+   "commits": 10
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 303
+   },
+   {
+    "label": "LiveViews",
+    "value": 7
+   },
+   {
+    "label": "GenServers",
+    "value": 48
+   },
+   {
+    "label": "Mix tasks",
+    "value": 9
+   },
+   {
+    "label": "Library files",
+    "value": 192
+   },
+   {
+    "label": "Other dependencies",
+    "value": 26
+   }
+  ],
+  "test_density": 1.34,
+  "platform_test_density": 0.98,
+  "lines_per_module": 394,
+  "first": "2025-11-14",
+  "last": "2026-10-20",
+  "months": 11,
+  "layers": {
+   "low": 4,
+   "high": 7,
+   "of": 11
+  },
+  "edges": {
+   "inside": 1,
+   "out": 4,
+   "in": 3
+  },
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 2,
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 1,
+    "apps": [
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 1,
+    "apps": [
+     "prismatic_storage"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 1,
+    "apps": [
+     "prismatic_claude"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 1,
+    "apps": [
+     "prismatic_compliance"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 1,
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 3
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 2
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 1
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 1
+   }
+  ],
+  "foundations": [],
+  "unused": [
+   "prismatic_ir_pvm_web"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_ir_pvm",
+    "value": 4
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_ir_pvm",
+    "value": 83443
+   },
+   {
+    "name": "prismatic_ir_pvm_web",
+    "value": 2552
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_ir_pvm",
+    "value": 246
+   },
+   {
+    "name": "prismatic_ir_pvm_web",
+    "value": 57
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_ir_pvm",
+    "value": "2025-11-14"
+   },
+   {
+    "name": "prismatic_ir_pvm_web",
+    "value": "2025-11-14"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0106-case-consolidation",
+    "number": 106,
+    "title": "Case Consolidation — jeden kanonický Case (Phase 07, slice P1.3)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "adr-0103-canonical-cognitive-domain-model",
+    "number": 103,
+    "title": "Canonical Cognitive Domain Model (Phase 07A)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   }
+  ],
+  "prev": "ai-safety",
+  "next": "storage"
+ }
+}

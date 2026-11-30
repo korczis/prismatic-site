@@ -1,0 +1,368 @@
+{
+ "$comment": "Domain agents of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/agents/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/agents.md",
+ "id": "agents",
+ "name": "Agents and models",
+ "summary": "The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them.",
+ "icon": "robot",
+ "apps": [
+  "prismatic_agents",
+  "prismatic_audio",
+  "prismatic_blackboard",
+  "prismatic_claude",
+  "prismatic_conversations",
+  "prismatic_embodiment",
+  "prismatic_hydra",
+  "prismatic_mcp",
+  "prismatic_ollama",
+  "prismatic_transcendence"
+ ],
+ "detail": {
+  "id": "agents",
+  "share": {
+   "lines": 6.9,
+   "modules": 6.4,
+   "tests": 6.5,
+   "commits": 17,
+   "apps": 10.3
+  },
+  "rank": {
+   "lines": 5,
+   "modules": 5,
+   "tests": 5,
+   "commits": 4
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 1021
+   },
+   {
+    "label": "LiveViews",
+    "value": 0
+   },
+   {
+    "label": "GenServers",
+    "value": 147
+   },
+   {
+    "label": "Mix tasks",
+    "value": 32
+   },
+   {
+    "label": "Library files",
+    "value": 449
+   },
+   {
+    "label": "Other dependencies",
+    "value": 85
+   }
+  ],
+  "test_density": 1,
+  "platform_test_density": 0.98,
+  "lines_per_module": 424,
+  "first": "2025-10-01",
+  "last": "2026-10-21",
+  "months": 13,
+  "layers": {
+   "low": 1,
+   "high": 7,
+   "of": 11
+  },
+  "edges": {
+   "inside": 2,
+   "out": 15,
+   "in": 18
+  },
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 8,
+    "apps": [
+     "prismatic",
+     "prismatic_core",
+     "prismatic_kernel",
+     "prismatic_telemetry"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 2,
+    "apps": [
+     "app_ai_evo_monitor",
+     "prismatic_ai_alignment_core"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 2,
+    "apps": [
+     "prismatic_logic_prolog",
+     "prismatic_nexus"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 2,
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "edges": 1,
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 6,
+    "apps": [
+     "prismatic_labs",
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 4,
+    "apps": [
+     "prismatic_algorithms",
+     "prismatic_bifurcation",
+     "prismatic_manipulation",
+     "prismatic_prisc"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 3,
+    "apps": [
+     "prismatic",
+     "prismatic_api"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 2,
+    "apps": [
+     "prismatic_dd",
+     "prismatic_presales"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1,
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "edges": 1,
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 1,
+    "apps": [
+     "prismatic_osint_sources"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 11
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 6
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 6
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 2
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 2
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "edges": 2
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 2
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 1
+   }
+  ],
+  "foundations": [
+   "prismatic_conversations",
+   "prismatic_ollama"
+  ],
+  "unused": [
+   "prismatic_conversations",
+   "prismatic_embodiment",
+   "prismatic_hydra"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_blackboard",
+    "value": 5
+   },
+   {
+    "name": "prismatic_mcp",
+    "value": 5
+   },
+   {
+    "name": "prismatic_agents",
+    "value": 4
+   },
+   {
+    "name": "prismatic_audio",
+    "value": 2
+   },
+   {
+    "name": "prismatic_ollama",
+    "value": 2
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_claude",
+    "value": 76992
+   },
+   {
+    "name": "prismatic_mcp",
+    "value": 58569
+   },
+   {
+    "name": "prismatic_agents",
+    "value": 35583
+   },
+   {
+    "name": "prismatic_transcendence",
+    "value": 18051
+   },
+   {
+    "name": "prismatic_blackboard",
+    "value": 7451
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_claude",
+    "value": 286
+   },
+   {
+    "name": "prismatic_mcp",
+    "value": 251
+   },
+   {
+    "name": "prismatic_agents",
+    "value": 191
+   },
+   {
+    "name": "prismatic_blackboard",
+    "value": 93
+   },
+   {
+    "name": "prismatic_audio",
+    "value": 60
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_conversations",
+    "value": "2026-08-22"
+   },
+   {
+    "name": "prismatic_hydra",
+    "value": "2026-02-18"
+   },
+   {
+    "name": "prismatic_ollama",
+    "value": "2026-02-01"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0108-migration-roadmap-deletion-strategy",
+    "number": 108,
+    "title": "Migration Roadmap & Deletion Strategy (Phase 07)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_transcendence"
+    ]
+   },
+   {
+    "id": "adr-0098-browser-e2e-mcp-integration",
+    "number": 98,
+    "title": "Browser E2E + MCP browser tooling",
+    "status": "accepted",
+    "apps": [
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "adr-0083-telemetry-event-standardization",
+    "number": 83,
+    "title": "Telemetry Event Standardization",
+    "status": "unknown",
+    "apps": [
+     "prismatic_agents"
+    ]
+   },
+   {
+    "id": "adr-0058-mcp-completion-and-self-healing",
+    "number": 58,
+    "title": "MCP Completion & Self-Healing Architecture",
+    "status": "proposed",
+    "apps": [
+     "prismatic_agents",
+     "prismatic_mcp"
+    ]
+   }
+  ],
+  "prev": "reasoning",
+  "next": "ai-safety"
+ }
+}

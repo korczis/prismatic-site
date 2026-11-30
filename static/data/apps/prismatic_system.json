@@ -1,0 +1,113 @@
+{
+ "$comment": "Application prismatic_system of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_system/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_system.md",
+ "name": "prismatic_system",
+ "domain": "platform",
+ "description": "Prismatic System is the platform-wide system intelligence and self-healing engine for the Prismatic Platform. It provides crash intelligence analysis, structured event routing, automatic healing of degraded services, persistent event storage, real-time stream…",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic"
+ ],
+ "external_deps": 6,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 3460,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 5,
+  "test_files": 10,
+  "mix_tasks": 0,
+  "bytes": 283957
+ },
+ "activity": {
+  "commits": 45,
+  "first": "2026-02-23",
+  "last": "2026-10-20"
+ },
+ "dependents": [
+  "prismatic_health",
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_system",
+  "rank": {
+   "lines": {
+    "platform": 61,
+    "domain": 9
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 9
+   },
+   "tests": {
+    "platform": 67,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 61,
+    "domain": 8
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 0.3,
+  "test_density": 1.11,
+  "domain_test_density": 0.64,
+  "lines_per_module": 384,
+  "layer": 7,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 5.6,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_health"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 31,
+   "up": 4
+  },
+  "similar": [],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic_supervisor",
+  "next": "prismatic_telemetry"
+ },
+ "contract": {
+  "what": "prismatic_system is one of 10 applications in Platform core, with 9 modules in 3,460 lines and 10 test files. By lines it ranks 61 of 97 on the platform.",
+  "why": "A change here reaches 4 applications that depend on it, 2 of them directly; it relies on 31 others in turn."
+ }
+}

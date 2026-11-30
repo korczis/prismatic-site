@@ -51,11 +51,14 @@ pre-commit hook and the `toolchain` gate refuse others, and CI installs exactly 
 | --- | --- |
 | `data/platform.json` | The mined facts (generated; never edit) |
 | `data/domains.toml` | The only hand-written grouping: which application belongs to which domain, by name pattern |
+| `data/terms.toml` | The glossary: the words of every concept the pages teach |
 | `data/nav.toml`, `data/gates.toml` | The sidebar, and the one list of gates |
 | `templates/` | Tera 2 templates on the Flowbite Pro admin shell; `components.html` holds icons, cards, stat cards and the visual frame |
 | `static/js/site.js` | Theme, the Pro sidebar, and the one visual layer (`echarts.init` exactly once) |
 | `static/js/viz/` | One renderer per chart kind, each declaring its parameters |
-| `scripts/lib/detail.mjs` | The detail model of every domain and application page |
+| `scripts/lib/detail.mjs` | The detail model of every domain and application page, and the landing's |
+| `scripts/lib/contract.mjs` | The five-block contract of every page and its Markdown |
+| `scripts/lib/snippets.mjs` | Every application's usage examples, highlighted at build time |
 | `static/js/components/` | Alpine components: command palette (⌘K), applications table, decisions filter |
 | `.ai/` | The Majordomus layer: policy, project rules, ADRs |
 
@@ -85,10 +88,37 @@ nothing on one is typed by hand:
   the sections listed under it in `data/gates.toml`; the about page renders the same list. It is the
   rule `project.detail-pages-are-complete`.
 
+## The page contract, the landing and the library
+
+- **Every page teaches.** `scripts/lib/contract.mjs` derives, for every page of the site, five
+  blocks: what it is, why it matters, learn (the concepts of `data/terms.toml` the page's kind uses,
+  and how to read each visual it draws, from the renderer's own header comment), explore (views of
+  the site's visuals already set to it, its Markdown, its JSON) and connected (the pages it links to
+  and the pages that link to it). `templates/partials/contract.html`, included by `base.html`,
+  renders them on every page. The `detail` gate refuses a page without a block, a block derived from
+  an older commit than `data/platform.json`, and a "Linked from" page that does not link back
+  (rule `project.every-page-teaches`).
+- **The landing** is prose and visuals derived from the mined facts (`landing` in
+  `data/views.json`): the domains, a treemap and a graph of how they depend on each other, the
+  activity, a sunburst of the governance rules, and a live block that reads the public mirror's
+  GitHub API in the browser (newest commit, commits ahead of the site, latest CI run; no free text;
+  cached for ten minutes; the mined snapshot when GitHub cannot be reached). Its sections are gated
+  like a detail page's (ADR 0003).
+- **Application pages** add an explorer (tabs kept in the address: neighbourhood with steps and
+  direction, a comparison with any other application, a lifespan timeline), usage examples
+  (illustrative, derived from the umbrella's structure, highlighted at build time by
+  `scripts/lib/snippets.mjs`, one click to copy) and a share preview of the page's own card.
+- **For language models and agents.** Every page has `/md/<address>.md` and a "Copy as Markdown"
+  button; `static/llms.txt` lists every page and `static/llms-full.txt` holds the content; every
+  application and domain has `/data/apps/<name>.json` and `/data/domains/<id>.json`. Links to
+  applications, domains, decisions, pillars, rules and workflows show a preview card
+  (`static/data/previews.json`) on hover, focus or a long press.
+
 ## Rules
 
 The blocking rules live in `.ai/repo/rules/project/`: `nda-never-named`, `data-mined`,
 `derived-not-edited`, `seo-derived`, `everything-interlinked`, `detail-pages-are-complete`,
+`every-page-teaches`,
 `viz-layer`, `ui-uses-flowbite-pro`, `ui-quality-gate`, `new-code-tested`, `stated-not-proven`.
 
 ## Licence

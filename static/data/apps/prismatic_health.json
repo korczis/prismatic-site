@@ -1,0 +1,119 @@
+{
+ "$comment": "Application prismatic_health of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_health/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_health.md",
+ "name": "prismatic_health",
+ "domain": "platform",
+ "description": "Back to Apps Overview",
+ "description_from": "README tagline",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_supervisor",
+  "prismatic_system"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 19,
+  "lib_lines": 11045,
+  "modules": 20,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 10,
+  "mix_tasks": 0,
+  "bytes": 437344
+ },
+ "activity": {
+  "commits": 49,
+  "first": "2026-02-26",
+  "last": "2026-08-29"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_health",
+  "rank": {
+   "lines": {
+    "platform": 32,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 47,
+    "domain": 6
+   },
+   "tests": {
+    "platform": 67,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 56,
+    "domain": 7
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1,
+  "test_density": 0.5,
+  "domain_test_density": 0.64,
+  "lines_per_module": 552,
+  "layer": 8,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 8.2,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core",
+     "prismatic_supervisor",
+     "prismatic_system"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 33,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_core",
+     "prismatic_system"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic_core",
+  "next": "prismatic_kernel"
+ },
+ "contract": {
+  "what": "prismatic_health is one of 10 applications in Platform core, with 20 modules in 11,045 lines and 10 test files. By lines it ranks 32 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 33 others in turn."
+ }
+}

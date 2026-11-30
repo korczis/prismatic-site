@@ -305,6 +305,8 @@
     buildControls(frame);
     // Draw once laid out, then settle: never inside a hidden or zero-width box.
     setTimeout(() => { draw(frame); setTimeout(() => frame.chart && frame.chart.resize(), 300); }, 30);
+    // A visual in a closed tab or drawer has no size yet; it is drawn when it gets one.
+    new ResizeObserver(() => { if (!frame.chart && frame.box.offsetWidth) draw(frame); }).observe(frame.box);
     if (query().get('max') === frame.id) maximize(frame, true, { focus: false });
   }
 

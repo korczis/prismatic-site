@@ -1,0 +1,171 @@
+{
+ "$comment": "Application prismatic_osint_network of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_osint_network/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_osint_network.md",
+ "name": "prismatic_osint_network",
+ "domain": "osint",
+ "description": "Provides network intelligence for OSINT investigations, including infrastructure mapping, domain analysis, and topology discovery.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_osint_core",
+  "prismatic_osint_sources"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 36,
+  "lib_lines": 18816,
+  "modules": 37,
+  "live_views": 0,
+  "gen_servers": 3,
+  "test_files": 55,
+  "mix_tasks": 0,
+  "bytes": 1165099
+ },
+ "activity": {
+  "commits": 64,
+  "first": "2025-12-13",
+  "last": "2026-10-22"
+ },
+ "dependents": [
+  "prismatic_perimeter",
+  "prismatic_perimeter_web"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_osint_network",
+  "rank": {
+   "lines": {
+    "platform": 25,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 32,
+    "domain": 5
+   },
+   "tests": {
+    "platform": 18,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 38,
+    "domain": 6
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 8.8,
+  "test_density": 1.49,
+  "domain_test_density": 1.28,
+  "lines_per_module": 509,
+  "layer": 5,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 6.4,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 10,
+   "up": 5
+  },
+  "similar": [
+   {
+    "name": "prismatic_osint_business_financial",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_osint_czech_legal",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_osint_eu_institutions",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_osint_social_media",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_cer",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_detection_engine",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_osint_eu_institutions",
+  "next": "prismatic_osint_social_media"
+ },
+ "contract": {
+  "what": "prismatic_osint_network is one of 17 applications in OSINT and sources, with 37 modules in 18,816 lines and 55 test files. By lines it ranks 25 of 97 on the platform.",
+  "why": "A change here reaches 5 applications that depend on it, 2 of them directly; it relies on 10 others in turn."
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "$comment": "Application prismatic_cer of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_cer/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_cer.md",
+ "name": "prismatic_cer",
+ "domain": "due-diligence",
+ "description": "prismatic_cer is a specialized, production-grade compliance platform enabling Critical Infrastructure Operators (CIOs) in the Czech Republic to achieve and maintain adherence to national legislation, specifically Law 266/2025 Sb.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_czech_courts",
+  "prismatic_osint_core",
+  "prismatic_osint_czech_legal",
+  "prismatic_osint_sources",
+  "prismatic_storage",
+  "prismatic_storage_ecto",
+  "prismatic_storage_ets"
+ ],
+ "external_deps": 17,
+ "metrics": {
+  "lib_files": 60,
+  "lib_lines": 32366,
+  "modules": 61,
+  "live_views": 0,
+  "gen_servers": 6,
+  "test_files": 68,
+  "mix_tasks": 12,
+  "bytes": 2654628
+ },
+ "activity": {
+  "commits": 194,
+  "first": "2025-12-01",
+  "last": "2026-10-22"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Due diligence and compliance",
+ "detail": {
+  "name": "prismatic_cer",
+  "rank": {
+   "lines": {
+    "platform": 16,
+    "domain": 2
+   },
+   "modules": {
+    "platform": 22,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 14,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 8,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 7
+  },
+  "share_of_domain": 29.9,
+  "test_density": 1.11,
+  "domain_test_density": 1,
+  "lines_per_module": 531,
+  "layer": 8,
+  "layers": 11,
+  "months": 11,
+  "commits_per_month": 17.6,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_czech_courts",
+     "prismatic_osint_core",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage",
+     "prismatic_storage_ecto",
+     "prismatic_storage_ets"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 34,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic_osint_business_financial",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_czech_legal",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_eu_institutions",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_network",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_social_media",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_detection_engine",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_sources"
+    ],
+    "score": 27
+   }
+  ],
+  "peers": [
+   "prismatic_dd",
+   "prismatic_compliance",
+   "prismatic_power_graph",
+   "prismatic_hawkeye",
+   "prismatic_presales",
+   "prismatic_hawkeye_web"
+  ],
+  "prev": null,
+  "next": "prismatic_compliance"
+ },
+ "contract": {
+  "what": "prismatic_cer is one of 7 applications in Due diligence and compliance, with 61 modules in 32,366 lines and 68 test files. By lines it ranks 16 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 34 others in turn."
+ }
+}

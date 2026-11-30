@@ -1,0 +1,95 @@
+{
+ "$comment": "Application prismatic_resilience of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_resilience/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_resilience.md",
+ "name": "prismatic_resilience",
+ "domain": "ai-safety",
+ "description": "Prismatic Resilience is the unified fault tolerance library for the Prismatic Platform, consolidating circuit breaker, rate limiter, and retry patterns into a single reusable library.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 2,
+ "metrics": {
+  "lib_files": 5,
+  "lib_lines": 805,
+  "modules": 5,
+  "live_views": 0,
+  "gen_servers": 2,
+  "test_files": 4,
+  "mix_tasks": 0,
+  "bytes": 54127
+ },
+ "activity": {
+  "commits": 14,
+  "first": "2026-03-01",
+  "last": "2026-06-07"
+ },
+ "dependents": [],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "prismatic_resilience",
+  "rank": {
+   "lines": {
+    "platform": 90,
+    "domain": 9
+   },
+   "modules": {
+    "platform": 90,
+    "domain": 10
+   },
+   "tests": {
+    "platform": 91,
+    "domain": 9
+   },
+   "commits": {
+    "platform": 90,
+    "domain": 10
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1,
+  "test_density": 0.8,
+  "domain_test_density": 0.62,
+  "lines_per_module": 161,
+  "layer": 2,
+  "layers": 11,
+  "months": 3,
+  "commits_per_month": 4.7,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 1,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_safety",
+   "prismatic_ai_alignment_core",
+   "ai_compliance_audit",
+   "app_ai_evo_monitor",
+   "app_ai_metacognitive",
+   "app_ai_transparency",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "app_ai_value_align"
+  ],
+  "prev": "prismatic_ai_alignment_core",
+  "next": "prismatic_safety"
+ },
+ "contract": {
+  "what": "prismatic_resilience is one of 10 applications in AI safety and alignment, with 5 modules in 805 lines and 4 test files. By lines it ranks 90 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 1 other application."
+ }
+}

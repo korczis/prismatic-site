@@ -1,0 +1,212 @@
+{
+ "$comment": "Application prismatic_dd of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_dd/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_dd.md",
+ "name": "prismatic_dd",
+ "domain": "due-diligence",
+ "description": "Comprehensive Due Diligence platform -- multi-source OSINT investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine.",
+ "description_from": "README tagline",
+ "umbrella_deps": [
+  "prismatic_intelligence",
+  "prismatic_isds",
+  "prismatic_nabla",
+  "prismatic_ollama",
+  "prismatic_osint_core",
+  "prismatic_osint_sources",
+  "prismatic_power_graph",
+  "prismatic_re_sources"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 163,
+  "lib_lines": 48126,
+  "modules": 169,
+  "live_views": 0,
+  "gen_servers": 8,
+  "test_files": 182,
+  "mix_tasks": 7,
+  "bytes": 3110686
+ },
+ "activity": {
+  "commits": 159,
+  "first": "2026-02-06",
+  "last": "2026-10-20"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_api",
+  "prismatic_intelligence_fusion",
+  "prismatic_meta_registry",
+  "prismatic_web"
+ ],
+ "domain_name": "Due diligence and compliance",
+ "detail": {
+  "name": "prismatic_dd",
+  "rank": {
+   "lines": {
+    "platform": 10,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 6,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 8,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 12,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 7
+  },
+  "share_of_domain": 44.4,
+  "test_density": 1.08,
+  "domain_test_density": 1,
+  "lines_per_module": 285,
+  "layer": 5,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 19.9,
+  "depends_on": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_isds",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_re_sources"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_intelligence",
+     "prismatic_nabla"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_ollama"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_api",
+     "prismatic_meta_registry"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_intelligence_fusion"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 16,
+   "up": 26
+  },
+  "similar": [
+   {
+    "name": "prismatic_osint_business_financial",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_osint_czech_legal",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_osint_eu_institutions",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_osint_network",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_osint_social_media",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_intelligence",
+     "prismatic_nabla",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_power_graph"
+    ],
+    "score": 21
+   }
+  ],
+  "peers": [
+   "prismatic_cer",
+   "prismatic_compliance",
+   "prismatic_power_graph",
+   "prismatic_hawkeye",
+   "prismatic_presales",
+   "prismatic_hawkeye_web"
+  ],
+  "prev": "prismatic_compliance",
+  "next": "prismatic_hawkeye"
+ },
+ "contract": {
+  "what": "prismatic_dd is one of 7 applications in Due diligence and compliance, with 169 modules in 48,126 lines and 182 test files. By lines it ranks 10 of 97 on the platform.",
+  "why": "A change here reaches 26 applications that depend on it, 5 of them directly; it relies on 16 others in turn."
+ }
+}

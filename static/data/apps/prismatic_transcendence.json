@@ -1,0 +1,105 @@
+{
+ "$comment": "Application prismatic_transcendence of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_transcendence/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_transcendence.md",
+ "name": "prismatic_transcendence",
+ "domain": "agents",
+ "description": "Advanced reasoning and cognition platform providing multi-agent orchestration and complex problem-solving capabilities.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 9,
+ "metrics": {
+  "lib_files": 28,
+  "lib_lines": 18051,
+  "modules": 36,
+  "live_views": 0,
+  "gen_servers": 18,
+  "test_files": 13,
+  "mix_tasks": 3,
+  "bytes": 709126
+ },
+ "activity": {
+  "commits": 60,
+  "first": "2025-12-23",
+  "last": "2026-07-12"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_transcendence",
+  "rank": {
+   "lines": {
+    "platform": 26,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 33,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 56,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 43,
+    "domain": 5
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 8.8,
+  "test_density": 0.36,
+  "domain_test_density": 1,
+  "lines_per_module": 501,
+  "layer": 2,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 8.6,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 3
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_ollama",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_transcendence is one of 10 applications in Agents and models, with 36 modules in 18,051 lines and 13 test files. By lines it ranks 26 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 1 other in turn."
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "$comment": "Application prismatic_detection_engine of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_detection_engine/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_detection_engine.md",
+ "name": "prismatic_detection_engine",
+ "domain": "reasoning",
+ "description": "prismatic_detection_engine is a universal, multi-vector detection and comparison platform engineered for advanced white-hat intelligence operations within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_osint_business_financial",
+  "prismatic_osint_core",
+  "prismatic_osint_czech_legal",
+  "prismatic_osint_eu_institutions",
+  "prismatic_osint_social_media",
+  "prismatic_osint_sources",
+  "prismatic_storage_core"
+ ],
+ "external_deps": 10,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 13164,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 15,
+  "mix_tasks": 0,
+  "bytes": 627138
+ },
+ "activity": {
+  "commits": 76,
+  "first": "2025-11-16",
+  "last": "2026-10-08"
+ },
+ "dependents": [],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_detection_engine",
+  "rank": {
+   "lines": {
+    "platform": 30,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 15
+   },
+   "tests": {
+    "platform": 49,
+    "domain": 10
+   },
+   "commits": {
+    "platform": 27,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 5.3,
+  "test_density": 1.67,
+  "domain_test_density": 1.6,
+  "lines_per_module": 1463,
+  "layer": 6,
+  "layers": 11,
+  "months": 11,
+  "commits_per_month": 6.9,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_business_financial",
+     "prismatic_osint_core",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_eu_institutions",
+     "prismatic_osint_social_media",
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 14,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_osint_business_financial",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_czech_legal",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_eu_institutions",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_network",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_osint_social_media",
+    "domain": "osint",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_sources"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_cer",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_sources"
+    ],
+    "score": 27
+   }
+  ],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_deduction",
+  "next": "prismatic_intelligence"
+ },
+ "contract": {
+  "what": "prismatic_detection_engine is one of 18 applications in Intelligence and reasoning, with 9 modules in 13,164 lines and 15 test files. By lines it ranks 30 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 14 other applications."
+ }
+}

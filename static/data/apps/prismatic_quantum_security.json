@@ -1,0 +1,91 @@
+{
+ "$comment": "Application prismatic_quantum_security of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_quantum_security/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_quantum_security.md",
+ "name": "prismatic_quantum_security",
+ "domain": "perimeter",
+ "description": "prismatic_quantum_security provides Generation 21+ post-quantum cryptographic primitives for the Prismatic Platform, implementing NIST-approved algorithms resistant to quantum computer attacks.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 12,
+  "lib_lines": 5352,
+  "modules": 14,
+  "live_views": 0,
+  "gen_servers": 5,
+  "test_files": 3,
+  "mix_tasks": 0,
+  "bytes": 269083
+ },
+ "activity": {
+  "commits": 27,
+  "first": "2026-03-12",
+  "last": "2026-06-07"
+ },
+ "dependents": [],
+ "domain_name": "Perimeter and security",
+ "detail": {
+  "name": "prismatic_quantum_security",
+  "rank": {
+   "lines": {
+    "platform": 49,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 57,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 94,
+    "domain": 6
+   },
+   "commits": {
+    "platform": 74,
+    "domain": 6
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 6
+  },
+  "share_of_domain": 5.8,
+  "test_density": 0.21,
+  "domain_test_density": 0.85,
+  "lines_per_module": 382,
+  "layer": 2,
+  "layers": 11,
+  "months": 3,
+  "commits_per_month": 9,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 1,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_perimeter_web",
+   "prismatic_perimeter",
+   "prismatic_perimeter_core",
+   "prismatic_auth",
+   "prismatic_audit"
+  ],
+  "prev": "prismatic_perimeter_web",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_quantum_security is one of 6 applications in Perimeter and security, with 14 modules in 5,352 lines and 3 test files. By lines it ranks 49 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 1 other application."
+ }
+}

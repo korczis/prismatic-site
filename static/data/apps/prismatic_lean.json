@@ -1,0 +1,93 @@
+{
+ "$comment": "Application prismatic_lean of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_lean/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_lean.md",
+ "name": "prismatic_lean",
+ "domain": "reasoning",
+ "description": null,
+ "description_from": null,
+ "umbrella_deps": [],
+ "external_deps": 3,
+ "metrics": {
+  "lib_files": 4,
+  "lib_lines": 196,
+  "modules": 4,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 6,
+  "mix_tasks": 0,
+  "bytes": 89258
+ },
+ "activity": {
+  "commits": 58,
+  "first": "2025-12-20",
+  "last": "2026-06-07"
+ },
+ "dependents": [],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_lean",
+  "rank": {
+   "lines": {
+    "platform": 97,
+    "domain": 18
+   },
+   "modules": {
+    "platform": 91,
+    "domain": 18
+   },
+   "tests": {
+    "platform": 81,
+    "domain": 16
+   },
+   "commits": {
+    "platform": 46,
+    "domain": 7
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 0.1,
+  "test_density": 1.5,
+  "domain_test_density": 1.6,
+  "lines_per_module": 49,
+  "layer": 1,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 9.7,
+  "depends_on": [],
+  "used_by": [],
+  "reach": {
+   "down": 0,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns"
+  ],
+  "prev": "prismatic_issue_intel",
+  "next": "prismatic_logic_prolog"
+ },
+ "contract": {
+  "what": "prismatic_lean is one of 18 applications in Intelligence and reasoning, with 4 modules in 196 lines and 6 test files. By lines it ranks 97 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 0 other applications."
+ }
+}

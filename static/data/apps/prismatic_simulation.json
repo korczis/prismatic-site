@@ -1,0 +1,93 @@
+{
+ "$comment": "Application prismatic_simulation of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_simulation/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_simulation.md",
+ "name": "prismatic_simulation",
+ "domain": "reasoning",
+ "description": "The pure core is testable without Phoenix, LiveView, Ecto, an LLM, or any external service.",
+ "description_from": "README",
+ "umbrella_deps": [],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 22,
+  "lib_lines": 2418,
+  "modules": 23,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 24,
+  "mix_tasks": 0,
+  "bytes": 178971
+ },
+ "activity": {
+  "commits": 2,
+  "first": "2026-08-13",
+  "last": "2026-08-13"
+ },
+ "dependents": [],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_simulation",
+  "rank": {
+   "lines": {
+    "platform": 70,
+    "domain": 16
+   },
+   "modules": {
+    "platform": 42,
+    "domain": 9
+   },
+   "tests": {
+    "platform": 35,
+    "domain": 8
+   },
+   "commits": {
+    "platform": 95,
+    "domain": 18
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 1,
+  "test_density": 1.04,
+  "domain_test_density": 1.6,
+  "lines_per_module": 105,
+  "layer": 1,
+  "layers": 11,
+  "months": 1,
+  "commits_per_month": 2,
+  "depends_on": [],
+  "used_by": [],
+  "reach": {
+   "down": 0,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_quality_intelligence",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_simulation is one of 18 applications in Intelligence and reasoning, with 23 modules in 2,418 lines and 24 test files. By lines it ranks 70 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 0 other applications."
+ }
+}

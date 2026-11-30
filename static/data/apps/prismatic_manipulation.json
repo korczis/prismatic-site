@@ -1,0 +1,157 @@
+{
+ "$comment": "Application prismatic_manipulation of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_manipulation/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_manipulation.md",
+ "name": "prismatic_manipulation",
+ "domain": "reasoning",
+ "description": "Prismatic Manipulation Detection and Prevention Framework.",
+ "description_from": "@moduledoc",
+ "umbrella_deps": [
+  "prismatic_agents",
+  "prismatic_bifurcation",
+  "prismatic_safety",
+  "prismatic_storage_core"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 21,
+  "lib_lines": 7955,
+  "modules": 28,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 4,
+  "mix_tasks": 1,
+  "bytes": 302833
+ },
+ "activity": {
+  "commits": 33,
+  "first": "2026-01-26",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_manipulation",
+  "rank": {
+   "lines": {
+    "platform": 41,
+    "domain": 8
+   },
+   "modules": {
+    "platform": 36,
+    "domain": 7
+   },
+   "tests": {
+    "platform": 91,
+    "domain": 17
+   },
+   "commits": {
+    "platform": 70,
+    "domain": 13
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 3.2,
+  "test_density": 0.14,
+  "domain_test_density": 1.6,
+  "lines_per_module": 284,
+  "layer": 5,
+  "layers": 11,
+  "months": 4,
+  "commits_per_month": 8.3,
+  "depends_on": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_bifurcation"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 31,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_agents",
+     "prismatic_bifurcation",
+     "prismatic_storage_core"
+    ],
+    "score": 14
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_agents",
+     "prismatic_safety"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_logic_prolog",
+  "next": "prismatic_monte_carlo"
+ },
+ "contract": {
+  "what": "prismatic_manipulation is one of 18 applications in Intelligence and reasoning, with 28 modules in 7,955 lines and 4 test files. By lines it ranks 41 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 31 others in turn."
+ }
+}

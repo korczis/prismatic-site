@@ -1,0 +1,113 @@
+{
+ "$comment": "Application prismatic_patterns of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_patterns/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_patterns.md",
+ "name": "prismatic_patterns",
+ "domain": "reasoning",
+ "description": "Prismatic Patterns is the platform's shared OTP pattern library, providing reusable, battle-tested patterns for common distributed systems challenges.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 11,
+  "lib_lines": 2136,
+  "modules": 14,
+  "live_views": 0,
+  "gen_servers": 2,
+  "test_files": 4,
+  "mix_tasks": 0,
+  "bytes": 104952
+ },
+ "activity": {
+  "commits": 23,
+  "first": "2026-02-26",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_patterns",
+  "rank": {
+   "lines": {
+    "platform": 75,
+    "domain": 17
+   },
+   "modules": {
+    "platform": 57,
+    "domain": 12
+   },
+   "tests": {
+    "platform": 91,
+    "domain": 17
+   },
+   "commits": {
+    "platform": 79,
+    "domain": 15
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 0.9,
+  "test_density": 0.29,
+  "domain_test_density": 1.6,
+  "lines_per_module": 153,
+  "layer": 2,
+  "layers": 11,
+  "months": 3,
+  "commits_per_month": 7.7,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 3
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_nexus",
+  "next": "prismatic_prisc"
+ },
+ "contract": {
+  "what": "prismatic_patterns is one of 18 applications in Intelligence and reasoning, with 14 modules in 2,136 lines and 4 test files. By lines it ranks 75 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 1 other in turn."
+ }
+}

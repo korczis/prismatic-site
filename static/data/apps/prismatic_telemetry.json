@@ -1,0 +1,111 @@
+{
+ "$comment": "Application prismatic_telemetry of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_telemetry/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_telemetry.md",
+ "name": "prismatic_telemetry",
+ "domain": "platform",
+ "description": "Telemetry and observability platform collecting metrics, logs, and traces for system monitoring and performance analysis.",
+ "description_from": "README abstract",
+ "umbrella_deps": [],
+ "external_deps": 11,
+ "metrics": {
+  "lib_files": 27,
+  "lib_lines": 14232,
+  "modules": 27,
+  "live_views": 0,
+  "gen_servers": 14,
+  "test_files": 14,
+  "mix_tasks": 1,
+  "bytes": 573297
+ },
+ "activity": {
+  "commits": 82,
+  "first": "2025-12-17",
+  "last": "2026-10-20"
+ },
+ "dependents": [
+  "app_ide",
+  "prismatic_embodiment",
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_telemetry",
+  "rank": {
+   "lines": {
+    "platform": 29,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 37,
+    "domain": 5
+   },
+   "tests": {
+    "platform": 54,
+    "domain": 6
+   },
+   "commits": {
+    "platform": 25,
+    "domain": 5
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1.2,
+  "test_density": 0.52,
+  "domain_test_density": 0.64,
+  "lines_per_module": 527,
+  "layer": 1,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 8.2,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_embodiment"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "app_ide"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 5
+  },
+  "similar": [],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic_system",
+  "next": "prismatic_tracking"
+ },
+ "contract": {
+  "what": "prismatic_telemetry is one of 10 applications in Platform core, with 27 modules in 14,232 lines and 14 test files. By lines it ranks 29 of 97 on the platform.",
+  "why": "A change here reaches 5 applications that depend on it, 3 of them directly; it relies on no other application: it is a foundation."
+ }
+}

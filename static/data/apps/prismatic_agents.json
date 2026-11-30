@@ -1,0 +1,203 @@
+{
+ "$comment": "Application prismatic_agents of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_agents/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_agents.md",
+ "name": "prismatic_agents",
+ "domain": "agents",
+ "description": "prismatic_agents provides an enterprise-grade, OTP-based runtime and coordination system for managing, executing, and orchestrating a diverse ecosystem of specialized AI agents within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_core",
+  "prismatic_logic_prolog",
+  "prismatic_mcp"
+ ],
+ "external_deps": 17,
+ "metrics": {
+  "lib_files": 70,
+  "lib_lines": 35583,
+  "modules": 78,
+  "live_views": 0,
+  "gen_servers": 33,
+  "test_files": 41,
+  "mix_tasks": 5,
+  "bytes": 1852412
+ },
+ "activity": {
+  "commits": 191,
+  "first": "2025-10-01",
+  "last": "2026-10-20"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_manipulation",
+  "prismatic_presales",
+  "prismatic_web"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_agents",
+  "rank": {
+   "lines": {
+    "platform": 15,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 17,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 22,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 9,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 17.3,
+  "test_density": 0.53,
+  "domain_test_density": 1,
+  "lines_per_module": 456,
+  "layer": 4,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 14.7,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_logic_prolog"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_presales"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_manipulation"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 30,
+   "up": 25
+  },
+  "similar": [
+   {
+    "name": "prismatic_claude",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_ir_pvm",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic_core",
+     "prismatic_mcp"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic",
+     "prismatic_core",
+     "prismatic_mcp"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_3nl",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_core",
+     "prismatic_logic_prolog"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_bifurcation",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_core",
+     "prismatic_logic_prolog"
+    ],
+    "score": 33
+   }
+  ],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": null,
+  "next": "prismatic_audio"
+ },
+ "contract": {
+  "what": "prismatic_agents is one of 10 applications in Agents and models, with 78 modules in 35,583 lines and 41 test files. By lines it ranks 15 of 97 on the platform.",
+  "why": "A change here reaches 25 applications that depend on it, 4 of them directly; it relies on 30 others in turn."
+ }
+}

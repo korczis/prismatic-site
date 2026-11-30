@@ -1,0 +1,113 @@
+{
+ "$comment": "Application prismatic_audio of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_audio/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_audio.md",
+ "name": "prismatic_audio",
+ "domain": "agents",
+ "description": "prismatic_audio is a high-performance, real-time Speech-to-Text (STT) processing system designed as a foundational component for voice-enabled AI applications within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 11,
+  "lib_lines": 2265,
+  "modules": 11,
+  "live_views": 0,
+  "gen_servers": 3,
+  "test_files": 17,
+  "mix_tasks": 0,
+  "bytes": 196557
+ },
+ "activity": {
+  "commits": 60,
+  "first": "2025-10-12",
+  "last": "2026-06-09"
+ },
+ "dependents": [
+  "prismatic_embodiment",
+  "prismatic_web"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_audio",
+  "rank": {
+   "lines": {
+    "platform": 72,
+    "domain": 8
+   },
+   "modules": {
+    "platform": 67,
+    "domain": 10
+   },
+   "tests": {
+    "platform": 42,
+    "domain": 5
+   },
+   "commits": {
+    "platform": 43,
+    "domain": 5
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1.1,
+  "test_density": 1.55,
+  "domain_test_density": 1,
+  "lines_per_module": 206,
+  "layer": 2,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 7.5,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_embodiment"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 4
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_agents",
+  "next": "prismatic_blackboard"
+ },
+ "contract": {
+  "what": "prismatic_audio is one of 10 applications in Agents and models, with 11 modules in 2,265 lines and 17 test files. By lines it ranks 72 of 97 on the platform.",
+  "why": "A change here reaches 4 applications that depend on it, 2 of them directly; it relies on 1 other in turn."
+ }
+}

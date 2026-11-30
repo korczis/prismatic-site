@@ -1,0 +1,79 @@
+{
+ "$comment": "Application prismatic_flatzone of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_flatzone/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_flatzone.md",
+ "name": "prismatic_flatzone",
+ "domain": "experience",
+ "description": null,
+ "description_from": null,
+ "umbrella_deps": [],
+ "external_deps": 6,
+ "metrics": {
+  "lib_files": 16,
+  "lib_lines": 2016,
+  "modules": 17,
+  "live_views": 0,
+  "gen_servers": 2,
+  "test_files": 17,
+  "mix_tasks": 2,
+  "bytes": 127599
+ },
+ "activity": {
+  "commits": 9,
+  "first": "2026-04-29",
+  "last": "2026-06-07"
+ },
+ "dependents": [],
+ "domain_name": "Web and learning",
+ "detail": {
+  "name": "prismatic_flatzone",
+  "rank": {
+   "lines": {
+    "platform": 77,
+    "domain": 4
+   },
+   "modules": {
+    "platform": 50,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 42,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 92,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 4
+  },
+  "share_of_domain": 0.3,
+  "test_density": 1,
+  "domain_test_density": 0.85,
+  "lines_per_module": 119,
+  "layer": 1,
+  "layers": 11,
+  "months": 1,
+  "commits_per_month": 9,
+  "depends_on": [],
+  "used_by": [],
+  "reach": {
+   "down": 0,
+   "up": 0
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_web",
+   "prismatic_academy",
+   "prismatic_labs"
+  ],
+  "prev": "prismatic_academy",
+  "next": "prismatic_labs"
+ },
+ "contract": {
+  "what": "prismatic_flatzone is one of 4 applications in Web and learning, with 17 modules in 2,016 lines and 17 test files. By lines it ranks 77 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 0 other applications."
+ }
+}

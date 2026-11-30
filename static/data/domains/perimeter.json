@@ -1,0 +1,288 @@
+{
+ "$comment": "Domain perimeter of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/perimeter/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/perimeter.md",
+ "id": "perimeter",
+ "name": "Perimeter and security",
+ "summary": "External attack surface management: asset discovery, security ratings and the posture checks behind NIS2-style obligations.",
+ "icon": "shield",
+ "apps": [
+  "prismatic_audit",
+  "prismatic_auth",
+  "prismatic_perimeter",
+  "prismatic_perimeter_core",
+  "prismatic_perimeter_web",
+  "prismatic_quantum_security"
+ ],
+ "detail": {
+  "id": "perimeter",
+  "share": {
+   "lines": 3.1,
+   "modules": 3.2,
+   "tests": 2.8,
+   "commits": 6.1,
+   "apps": 6.2
+  },
+  "rank": {
+   "lines": 7,
+   "modules": 8,
+   "tests": 8,
+   "commits": 8
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 368
+   },
+   {
+    "label": "LiveViews",
+    "value": 0
+   },
+   {
+    "label": "GenServers",
+    "value": 73
+   },
+   {
+    "label": "Mix tasks",
+    "value": 0
+   },
+   {
+    "label": "Library files",
+    "value": 206
+   },
+   {
+    "label": "Other dependencies",
+    "value": 51
+   }
+  ],
+  "test_density": 0.85,
+  "platform_test_density": 0.98,
+  "lines_per_module": 385,
+  "first": "2025-12-15",
+  "last": "2026-10-22",
+  "months": 10,
+  "layers": {
+   "low": 2,
+   "high": 8,
+   "of": 11
+  },
+  "edges": {
+   "inside": 2,
+   "out": 17,
+   "in": 3
+  },
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 6,
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 4,
+    "apps": [
+     "prismatic_osint_network",
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 3,
+    "apps": [
+     "prismatic_storage",
+     "prismatic_storage_core"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 2,
+    "apps": [
+     "prismatic_compliance"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1,
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1,
+    "apps": [
+     "prismatic_3nl"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 2,
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1,
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 6
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 4
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 3
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 2
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 2
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 2
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1
+   }
+  ],
+  "foundations": [],
+  "unused": [
+   "prismatic_auth",
+   "prismatic_quantum_security"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_perimeter_core",
+    "value": 2
+   },
+   {
+    "name": "prismatic_audit",
+    "value": 1
+   },
+   {
+    "name": "prismatic_perimeter",
+    "value": 1
+   },
+   {
+    "name": "prismatic_perimeter_web",
+    "value": 1
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_perimeter_web",
+    "value": 39629
+   },
+   {
+    "name": "prismatic_perimeter",
+    "value": 39522
+   },
+   {
+    "name": "prismatic_quantum_security",
+    "value": 5352
+   },
+   {
+    "name": "prismatic_perimeter_core",
+    "value": 5313
+   },
+   {
+    "name": "prismatic_auth",
+    "value": 2029
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_perimeter",
+    "value": 143
+   },
+   {
+    "name": "prismatic_perimeter_web",
+    "value": 76
+   },
+   {
+    "name": "prismatic_perimeter_core",
+    "value": 50
+   },
+   {
+    "name": "prismatic_auth",
+    "value": 38
+   },
+   {
+    "name": "prismatic_audit",
+    "value": 34
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_quantum_security",
+    "value": "2026-03-12"
+   },
+   {
+    "name": "prismatic_perimeter_web",
+    "value": "2026-01-31"
+   },
+   {
+    "name": "prismatic_perimeter",
+    "value": "2025-12-28"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0111-authority-boundary-for-self-modifying-subsystems",
+    "number": 111,
+    "title": "Authority Boundary for Self-Modifying Subsystems",
+    "status": "proposed",
+    "apps": [
+     "prismatic_perimeter"
+    ]
+   },
+   {
+    "id": "adr-0105-artifact-provenance-graph-architecture",
+    "number": 105,
+    "title": "Artifact, Provenance & Graph Architecture",
+    "status": "proposed",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   }
+  ],
+  "prev": "due-diligence",
+  "next": "reasoning"
+ }
+}

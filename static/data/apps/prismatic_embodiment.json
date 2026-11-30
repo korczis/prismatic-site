@@ -1,0 +1,123 @@
+{
+ "$comment": "Application prismatic_embodiment of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_embodiment/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_embodiment.md",
+ "name": "prismatic_embodiment",
+ "domain": "agents",
+ "description": null,
+ "description_from": null,
+ "umbrella_deps": [
+  "app_ai_evo_monitor",
+  "prismatic_ai_alignment_core",
+  "prismatic_audio",
+  "prismatic_telemetry"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 10,
+  "lib_lines": 612,
+  "modules": 13,
+  "live_views": 0,
+  "gen_servers": 3,
+  "test_files": 10,
+  "mix_tasks": 0,
+  "bytes": 46614
+ },
+ "activity": {
+  "commits": 26,
+  "first": "2026-01-30",
+  "last": "2026-08-29"
+ },
+ "dependents": [],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_embodiment",
+  "rank": {
+   "lines": {
+    "platform": 95,
+    "domain": 10
+   },
+   "modules": {
+    "platform": 62,
+    "domain": 8
+   },
+   "tests": {
+    "platform": 67,
+    "domain": 10
+   },
+   "commits": {
+    "platform": 75,
+    "domain": 8
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 0.3,
+  "test_density": 0.77,
+  "domain_test_density": 1,
+  "lines_per_module": 47,
+  "layer": 3,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 3.7,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_audio"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "app_ai_evo_monitor",
+     "prismatic_ai_alignment_core"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_telemetry"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 5,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic_audio",
+     "prismatic_telemetry"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic_claude",
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_conversations"
+  ],
+  "prev": "prismatic_conversations",
+  "next": "prismatic_hydra"
+ },
+ "contract": {
+  "what": "prismatic_embodiment is one of 10 applications in Agents and models, with 13 modules in 612 lines and 10 test files. By lines it ranks 95 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 5 other applications."
+ }
+}

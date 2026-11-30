@@ -1,0 +1,339 @@
+{
+ "$comment": "Domain ai-safety of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/ai-safety/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/ai-safety.md",
+ "id": "ai-safety",
+ "name": "AI safety and alignment",
+ "summary": "Interpretability, transparency, value alignment and the safety layer that is meant to keep automated work inside its bounds.",
+ "icon": "scale",
+ "apps": [
+  "ai_compliance_audit",
+  "app_ai_evo_monitor",
+  "app_ai_interpretability",
+  "app_ai_metacognitive",
+  "app_ai_safety",
+  "app_ai_transparency",
+  "app_ai_value_align",
+  "prismatic_ai_alignment_core",
+  "prismatic_resilience",
+  "prismatic_safety"
+ ],
+ "detail": {
+  "id": "ai-safety",
+  "share": {
+   "lines": 2.7,
+   "modules": 2.7,
+   "tests": 1.7,
+   "commits": 5.5,
+   "apps": 10.3
+  },
+  "rank": {
+   "lines": 9,
+   "modules": 10,
+   "tests": 10,
+   "commits": 9
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 330
+   },
+   {
+    "label": "LiveViews",
+    "value": 0
+   },
+   {
+    "label": "GenServers",
+    "value": 49
+   },
+   {
+    "label": "Mix tasks",
+    "value": 3
+   },
+   {
+    "label": "Library files",
+    "value": 161
+   },
+   {
+    "label": "Other dependencies",
+    "value": 38
+   }
+  ],
+  "test_density": 0.62,
+  "platform_test_density": 0.98,
+  "lines_per_module": 398,
+  "first": "2025-12-23",
+  "last": "2026-10-21",
+  "months": 10,
+  "layers": {
+   "low": 1,
+   "high": 8,
+   "of": 11
+  },
+  "edges": {
+   "inside": 10,
+   "out": 8,
+   "in": 8
+  },
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 3,
+    "apps": [
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 2,
+    "apps": [
+     "prismatic_storage_core",
+     "prismatic_storage_ets"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 1,
+    "apps": [
+     "prismatic_compliance"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 1,
+    "apps": [
+     "prismatic_algorithms"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 1,
+    "apps": [
+     "prismatic_audit"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 2,
+    "apps": [
+     "prismatic_embodiment"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 2,
+    "apps": [
+     "prismatic_manipulation",
+     "prismatic_quality_intelligence"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1,
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 1,
+    "apps": [
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 1,
+    "apps": [
+     "prismatic_perimeter_core"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 1,
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 3
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 3
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 2
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 2
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 2
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 1
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 1
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 1
+   }
+  ],
+  "foundations": [
+   "prismatic_ai_alignment_core"
+  ],
+  "unused": [
+   "ai_compliance_audit",
+   "app_ai_interpretability",
+   "app_ai_metacognitive",
+   "prismatic_resilience"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_ai_alignment_core",
+    "value": 7
+   },
+   {
+    "name": "prismatic_safety",
+    "value": 6
+   },
+   {
+    "name": "app_ai_evo_monitor",
+    "value": 2
+   },
+   {
+    "name": "app_ai_safety",
+    "value": 1
+   },
+   {
+    "name": "app_ai_transparency",
+    "value": 1
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_safety",
+    "value": 60766
+   },
+   {
+    "name": "prismatic_ai_alignment_core",
+    "value": 7122
+   },
+   {
+    "name": "ai_compliance_audit",
+    "value": 4221
+   },
+   {
+    "name": "app_ai_evo_monitor",
+    "value": 2421
+   },
+   {
+    "name": "app_ai_metacognitive",
+    "value": 1941
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_safety",
+    "value": 150
+   },
+   {
+    "name": "prismatic_ai_alignment_core",
+    "value": 26
+   },
+   {
+    "name": "ai_compliance_audit",
+    "value": 24
+   },
+   {
+    "name": "app_ai_metacognitive",
+    "value": 21
+   },
+   {
+    "name": "app_ai_transparency",
+    "value": 21
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_resilience",
+    "value": "2026-03-01"
+   },
+   {
+    "name": "ai_compliance_audit",
+    "value": "2026-02-23"
+   },
+   {
+    "name": "app_ai_evo_monitor",
+    "value": "2026-02-07"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0111-authority-boundary-for-self-modifying-subsystems",
+    "number": 111,
+    "title": "Authority Boundary for Self-Modifying Subsystems",
+    "status": "proposed",
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "adr-0108-migration-roadmap-deletion-strategy",
+    "number": 108,
+    "title": "Migration Roadmap & Deletion Strategy (Phase 07)",
+    "status": "proposed",
+    "apps": [
+     "ai_compliance_audit",
+     "app_ai_evo_monitor",
+     "app_ai_interpretability",
+     "app_ai_metacognitive",
+     "app_ai_safety",
+     "app_ai_transparency",
+     "app_ai_value_align",
+     "prismatic_ai_alignment_core"
+    ]
+   }
+  ],
+  "prev": "agents",
+  "next": "ir-pvm"
+ }
+}

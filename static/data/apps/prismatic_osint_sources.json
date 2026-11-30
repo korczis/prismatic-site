@@ -1,0 +1,258 @@
+{
+ "$comment": "Application prismatic_osint_sources of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_osint_sources/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_osint_sources.md",
+ "name": "prismatic_osint_sources",
+ "domain": "osint",
+ "description": "Source adapter implementations and registry for Prismatic OSINT ecosystem with 27,000+ intelligence source definitions.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_blackboard",
+  "prismatic_browser",
+  "prismatic_core",
+  "prismatic_osint_core",
+  "prismatic_safety",
+  "prismatic_storage_kuzudb",
+  "prismatic_storage_meilisearch"
+ ],
+ "external_deps": 19,
+ "metrics": {
+  "lib_files": 176,
+  "lib_lines": 88849,
+  "modules": 181,
+  "live_views": 0,
+  "gen_servers": 6,
+  "test_files": 382,
+  "mix_tasks": 8,
+  "bytes": 5965682
+ },
+ "activity": {
+  "commits": 254,
+  "first": "2025-11-16",
+  "last": "2026-10-22"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_cer",
+  "prismatic_czech_autocrawler",
+  "prismatic_dd",
+  "prismatic_detection_engine",
+  "prismatic_osint_business_financial",
+  "prismatic_osint_czech_legal",
+  "prismatic_osint_eu_institutions",
+  "prismatic_osint_network",
+  "prismatic_osint_social_media",
+  "prismatic_perimeter",
+  "prismatic_perimeter_web",
+  "prismatic_web"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_osint_sources",
+  "rank": {
+   "lines": {
+    "platform": 3,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 5,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 4,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 4,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 41.5,
+  "test_density": 2.11,
+  "domain_test_density": 1.28,
+  "lines_per_module": 491,
+  "layer": 4,
+  "layers": 11,
+  "months": 11,
+  "commits_per_month": 23.1,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_browser",
+     "prismatic_osint_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_kuzudb",
+     "prismatic_storage_meilisearch"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_blackboard"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_czech_autocrawler",
+     "prismatic_osint_business_financial",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_eu_institutions",
+     "prismatic_osint_network",
+     "prismatic_osint_social_media"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_cer",
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_detection_engine"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 9,
+   "up": 33
+  },
+  "similar": [
+   {
+    "name": "prismatic_3nl",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 38
+   },
+   {
+    "name": "prismatic_browser_orchestrator",
+    "domain": "osint",
+    "shared": [
+     "prismatic_browser",
+     "prismatic_core"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_prisc",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_power_graph",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_osint_core",
+     "prismatic_storage_kuzudb"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_quality_intelligence",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_core",
+     "prismatic_safety"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_bifurcation",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 22
+   }
+  ],
+  "peers": [
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_osint_social_media",
+  "next": "prismatic_property_intelligence"
+ },
+ "contract": {
+  "what": "prismatic_osint_sources is one of 17 applications in OSINT and sources, with 181 modules in 88,849 lines and 382 test files. By lines it ranks 3 of 97 on the platform.",
+  "why": "A change here reaches 33 applications that depend on it, 13 of them directly; it relies on 9 others in turn."
+ }
+}

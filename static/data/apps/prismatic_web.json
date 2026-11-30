@@ -1,0 +1,292 @@
+{
+ "$comment": "Application prismatic_web of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_web/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_web.md",
+ "name": "prismatic_web",
+ "domain": "experience",
+ "description": "prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_academy",
+  "prismatic_agents",
+  "prismatic_audio",
+  "prismatic_browser_orchestrator",
+  "prismatic_cer",
+  "prismatic_claude",
+  "prismatic_core",
+  "prismatic_crawler",
+  "prismatic_dd",
+  "prismatic_hawkeye",
+  "prismatic_health",
+  "prismatic_kernel",
+  "prismatic_labs",
+  "prismatic_manipulation",
+  "prismatic_mcp",
+  "prismatic_meta_registry",
+  "prismatic_nabla",
+  "prismatic_osint_core",
+  "prismatic_osint_sources",
+  "prismatic_patterns",
+  "prismatic_perimeter",
+  "prismatic_perimeter_web",
+  "prismatic_power_graph",
+  "prismatic_safety",
+  "prismatic_storage_duckdb",
+  "prismatic_storage_ecto",
+  "prismatic_system",
+  "prismatic_telemetry",
+  "prismatic_tracking",
+  "prismatic_transcendence",
+  "prismatic_visitor_intelligence"
+ ],
+ "external_deps": 49,
+ "metrics": {
+  "lib_files": 1368,
+  "lib_lines": 631440,
+  "modules": 1595,
+  "live_views": 472,
+  "gen_servers": 93,
+  "test_files": 1365,
+  "mix_tasks": 44,
+  "bytes": 112942147
+ },
+ "activity": {
+  "commits": 1900,
+  "first": "2025-09-16",
+  "last": "2026-10-22"
+ },
+ "dependents": [
+  "prismatic_api",
+  "prismatic_crawler"
+ ],
+ "domain_name": "Web and learning",
+ "detail": {
+  "name": "prismatic_web",
+  "rank": {
+   "lines": {
+    "platform": 2,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 2,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 2,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 1,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 4
+  },
+  "share_of_domain": 94.5,
+  "test_density": 0.86,
+  "domain_test_density": 0.85,
+  "lines_per_module": 396,
+  "layer": 10,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 146.2,
+  "depends_on": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy",
+     "prismatic_labs"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_core",
+     "prismatic_health",
+     "prismatic_kernel",
+     "prismatic_meta_registry",
+     "prismatic_system",
+     "prismatic_telemetry",
+     "prismatic_tracking"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents",
+     "prismatic_audio",
+     "prismatic_claude",
+     "prismatic_mcp",
+     "prismatic_transcendence"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_browser_orchestrator",
+     "prismatic_crawler",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_visitor_intelligence"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_cer",
+     "prismatic_dd",
+     "prismatic_hawkeye",
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_manipulation",
+     "prismatic_nabla",
+     "prismatic_patterns"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_duckdb",
+     "prismatic_storage_ecto"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_safety"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_crawler"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_api"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 57,
+   "up": 2
+  },
+  "similar": [
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_agents",
+     "prismatic_core",
+     "prismatic_dd",
+     "prismatic_kernel",
+     "prismatic_mcp",
+     "prismatic_nabla",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_power_graph",
+     "prismatic_storage_duckdb",
+     "prismatic_storage_ecto"
+    ],
+    "score": 26
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic",
+     "prismatic_academy",
+     "prismatic_core",
+     "prismatic_dd",
+     "prismatic_labs",
+     "prismatic_mcp"
+    ],
+    "score": 18
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_academy",
+     "prismatic_core",
+     "prismatic_dd",
+     "prismatic_osint_core"
+    ],
+    "score": 15
+   },
+   {
+    "name": "prismatic_dd",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic_nabla",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_power_graph"
+    ],
+    "score": 11
+   },
+   {
+    "name": "app_ide",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_core",
+     "prismatic_kernel",
+     "prismatic_telemetry"
+    ],
+    "score": 9
+   },
+   {
+    "name": "prismatic_meta_registry",
+    "domain": "platform",
+    "shared": [
+     "prismatic_academy",
+     "prismatic_dd",
+     "prismatic_osint_core"
+    ],
+    "score": 9
+   }
+  ],
+  "peers": [
+   "prismatic_academy",
+   "prismatic_labs",
+   "prismatic_flatzone"
+  ],
+  "prev": "prismatic_labs",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_web is one of 4 applications in Web and learning, with 1,595 modules in 631,440 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.",
+  "why": "A change here reaches 2 applications that depend on it, 2 of them directly; it relies on 57 others in turn."
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "$comment": "Application prismatic_browser_orchestrator of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_browser_orchestrator/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_browser_orchestrator.md",
+ "name": "prismatic_browser_orchestrator",
+ "domain": "osint",
+ "description": "prismatic_browser_orchestrator coordinates the plan-validate-execute-persist loop for browser automation tasks within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_browser",
+  "prismatic_core"
+ ],
+ "external_deps": 6,
+ "metrics": {
+  "lib_files": 8,
+  "lib_lines": 1374,
+  "modules": 11,
+  "live_views": 0,
+  "gen_servers": 2,
+  "test_files": 5,
+  "mix_tasks": 0,
+  "bytes": 77622
+ },
+ "activity": {
+  "commits": 16,
+  "first": "2026-03-22",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_browser_orchestrator",
+  "rank": {
+   "lines": {
+    "platform": 81,
+    "domain": 16
+   },
+   "modules": {
+    "platform": 67,
+    "domain": 11
+   },
+   "tests": {
+    "platform": 84,
+    "domain": 15
+   },
+   "commits": {
+    "platform": 88,
+    "domain": 15
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 0.6,
+  "test_density": 0.45,
+  "domain_test_density": 1.28,
+  "lines_per_module": 125,
+  "layer": 2,
+  "layers": 11,
+  "months": 3,
+  "commits_per_month": 5.3,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_browser"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 2,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic_osint_sources",
+    "domain": "osint",
+    "shared": [
+     "prismatic_browser",
+     "prismatic_core"
+    ],
+    "score": 29
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_browser",
+  "next": "prismatic_crawler"
+ },
+ "contract": {
+  "what": "prismatic_browser_orchestrator is one of 17 applications in OSINT and sources, with 11 modules in 1,374 lines and 5 test files. By lines it ranks 81 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 2 others in turn."
+ }
+}

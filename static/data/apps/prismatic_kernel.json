@@ -1,0 +1,129 @@
+{
+ "$comment": "Application prismatic_kernel of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_kernel/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_kernel.md",
+ "name": "prismatic_kernel",
+ "domain": "platform",
+ "description": "prismatic_kernel serves as the autonomous, self-healing core component of the Prismatic Platform, embodying principles of autonomic computing for robust system health management.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 20,
+ "metrics": {
+  "lib_files": 34,
+  "lib_lines": 9612,
+  "modules": 32,
+  "live_views": 0,
+  "gen_servers": 14,
+  "test_files": 27,
+  "mix_tasks": 6,
+  "bytes": 511405
+ },
+ "activity": {
+  "commits": 106,
+  "first": "2025-10-06",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "app_ide",
+  "prismatic",
+  "prismatic_mcp",
+  "prismatic_web"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_kernel",
+  "rank": {
+   "lines": {
+    "platform": 35,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 34,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 31,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 20,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 0.8,
+  "test_density": 0.84,
+  "domain_test_density": 0.64,
+  "lines_per_module": 300,
+  "layer": 2,
+  "layers": 11,
+  "months": 12,
+  "commits_per_month": 8.8,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "app_ide"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 29
+  },
+  "similar": [],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic_health",
+  "next": "prismatic_meta_registry"
+ },
+ "contract": {
+  "what": "prismatic_kernel is one of 10 applications in Platform core, with 32 modules in 9,612 lines and 27 test files. By lines it ranks 35 of 97 on the platform.",
+  "why": "A change here reaches 29 applications that depend on it, 4 of them directly; it relies on 1 other in turn."
+ }
+}

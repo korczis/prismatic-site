@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { run, siteCopy, write } from '../helpers/sandbox.mjs';
 
 test('derive writes, checks, refuses edits and orphans, and cleans up', () => {
-  const site = siteCopy({ data: ['data/platform.json', 'data/domains.toml', 'data/nav.toml', 'data/gates.toml'] });
+  const site = siteCopy({ data: ['data/platform.json', 'data/domains.toml', 'data/nav.toml', 'data/gates.toml', 'data/terms.toml'], extra: ['templates', 'static/js/viz'] });
   const derive = join(site.dir, 'scripts/derive.mjs');
   const first = run(derive);
   assert.equal(first.code, 0, first.err);

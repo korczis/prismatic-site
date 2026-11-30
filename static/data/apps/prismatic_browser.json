@@ -1,0 +1,104 @@
+{
+ "$comment": "Application prismatic_browser of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_browser/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_browser.md",
+ "name": "prismatic_browser",
+ "domain": "osint",
+ "description": "prismatic_browser is a specialized, high-performance headless browser automation engine meticulously engineered for Open-Source Intelligence (OSINT) data extraction from complex and dynamic web sources.",
+ "description_from": "README abstract",
+ "umbrella_deps": [],
+ "external_deps": 10,
+ "metrics": {
+  "lib_files": 21,
+  "lib_lines": 3660,
+  "modules": 27,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 19,
+  "mix_tasks": 1,
+  "bytes": 231938
+ },
+ "activity": {
+  "commits": 85,
+  "first": "2025-10-01",
+  "last": "2026-10-20"
+ },
+ "dependents": [
+  "prismatic_browser_orchestrator",
+  "prismatic_osint_sources"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_browser",
+  "rank": {
+   "lines": {
+    "platform": 59,
+    "domain": 8
+   },
+   "modules": {
+    "platform": 37,
+    "domain": 6
+   },
+   "tests": {
+    "platform": 40,
+    "domain": 8
+   },
+   "commits": {
+    "platform": 24,
+    "domain": 5
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 1.7,
+  "test_density": 0.7,
+  "domain_test_density": 1.28,
+  "lines_per_module": 136,
+  "layer": 1,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 6.5,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_browser_orchestrator",
+     "prismatic_osint_sources"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 35
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": null,
+  "next": "prismatic_browser_orchestrator"
+ },
+ "contract": {
+  "what": "prismatic_browser is one of 17 applications in OSINT and sources, with 27 modules in 3,660 lines and 19 test files. By lines it ranks 59 of 97 on the platform.",
+  "why": "A change here reaches 35 applications that depend on it, 2 of them directly; it relies on no other application: it is a foundation."
+ }
+}

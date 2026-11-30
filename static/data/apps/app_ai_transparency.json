@@ -1,0 +1,105 @@
+{
+ "$comment": "Application app_ai_transparency of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/app_ai_transparency/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/app_ai_transparency.md",
+ "name": "app_ai_transparency",
+ "domain": "ai-safety",
+ "description": "app_ai_transparency is a critical engineering component designed for operationalizing transparency and accountability within AI systems across the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_ai_alignment_core"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 1365,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 8,
+  "mix_tasks": 0,
+  "bytes": 119808
+ },
+ "activity": {
+  "commits": 21,
+  "first": "2026-02-07",
+  "last": "2026-08-30"
+ },
+ "dependents": [
+  "ai_compliance_audit"
+ ],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "app_ai_transparency",
+  "rank": {
+   "lines": {
+    "platform": 82,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 6
+   },
+   "tests": {
+    "platform": 75,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 81,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1.7,
+  "test_density": 0.89,
+  "domain_test_density": 0.62,
+  "lines_per_module": 152,
+  "layer": 2,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 3,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_ai_alignment_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 1
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_safety",
+   "prismatic_ai_alignment_core",
+   "ai_compliance_audit",
+   "app_ai_evo_monitor",
+   "app_ai_metacognitive",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "prismatic_resilience",
+   "app_ai_value_align"
+  ],
+  "prev": "app_ai_safety",
+  "next": "app_ai_value_align"
+ },
+ "contract": {
+  "what": "app_ai_transparency is one of 10 applications in AI safety and alignment, with 9 modules in 1,365 lines and 8 test files. By lines it ranks 82 of 97 on the platform.",
+  "why": "A change here reaches 1 application that depend on it, 1 of them directly; it relies on 1 other in turn."
+ }
+}

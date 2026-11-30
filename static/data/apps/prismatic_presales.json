@@ -1,0 +1,136 @@
+{
+ "$comment": "Application prismatic_presales of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_presales/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_presales.md",
+ "name": "prismatic_presales",
+ "domain": "due-diligence",
+ "description": "Presales intelligence platform providing competitive analysis, opportunity scoring, and deal qualification for sales teams.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_agents",
+  "prismatic_storage"
+ ],
+ "external_deps": 2,
+ "metrics": {
+  "lib_files": 9,
+  "lib_lines": 2727,
+  "modules": 9,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 12,
+  "mix_tasks": 0,
+  "bytes": 156797
+ },
+ "activity": {
+  "commits": 34,
+  "first": "2025-12-13",
+  "last": "2026-06-09"
+ },
+ "dependents": [],
+ "domain_name": "Due diligence and compliance",
+ "detail": {
+  "name": "prismatic_presales",
+  "rank": {
+   "lines": {
+    "platform": 67,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 77,
+    "domain": 7
+   },
+   "tests": {
+    "platform": 58,
+    "domain": 6
+   },
+   "commits": {
+    "platform": 67,
+    "domain": 6
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 7
+  },
+  "share_of_domain": 2.5,
+  "test_density": 1.33,
+  "domain_test_density": 1,
+  "lines_per_module": 303,
+  "layer": 7,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 5.7,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_agents"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 31,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_agents",
+     "prismatic_storage"
+    ],
+    "score": 9
+   },
+   {
+    "name": "prismatic_web",
+    "domain": "experience",
+    "shared": [
+     "prismatic",
+     "prismatic_agents"
+    ],
+    "score": 6
+   }
+  ],
+  "peers": [
+   "prismatic_dd",
+   "prismatic_cer",
+   "prismatic_compliance",
+   "prismatic_power_graph",
+   "prismatic_hawkeye",
+   "prismatic_hawkeye_web"
+  ],
+  "prev": "prismatic_power_graph",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_presales is one of 7 applications in Due diligence and compliance, with 9 modules in 2,727 lines and 12 test files. By lines it ranks 67 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 31 other applications."
+ }
+}

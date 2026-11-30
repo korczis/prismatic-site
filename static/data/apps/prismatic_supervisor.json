@@ -1,0 +1,105 @@
+{
+ "$comment": "Application prismatic_supervisor of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_supervisor/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_supervisor.md",
+ "name": "prismatic_supervisor",
+ "domain": "platform",
+ "description": "Dependency-aware startup orchestration with domain-based supervision, pluggable registry backends (ETS/Horde), auto-discovery across umbrella apps, and comprehensive health monitoring.",
+ "description_from": "README",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 7,
+ "metrics": {
+  "lib_files": 12,
+  "lib_lines": 3769,
+  "modules": 13,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 10,
+  "mix_tasks": 1,
+  "bytes": 203459
+ },
+ "activity": {
+  "commits": 33,
+  "first": "2026-02-09",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_health"
+ ],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_supervisor",
+  "rank": {
+   "lines": {
+    "platform": 58,
+    "domain": 8
+   },
+   "modules": {
+    "platform": 62,
+    "domain": 8
+   },
+   "tests": {
+    "platform": 67,
+    "domain": 7
+   },
+   "commits": {
+    "platform": 70,
+    "domain": 9
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 0.3,
+  "test_density": 0.77,
+  "domain_test_density": 0.64,
+  "lines_per_module": 290,
+  "layer": 2,
+  "layers": 11,
+  "months": 4,
+  "commits_per_month": 8.3,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_health"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 4
+  },
+  "similar": [],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_api",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic_meta_registry",
+  "next": "prismatic_system"
+ },
+ "contract": {
+  "what": "prismatic_supervisor is one of 10 applications in Platform core, with 13 modules in 3,769 lines and 10 test files. By lines it ranks 58 of 97 on the platform.",
+  "why": "A change here reaches 4 applications that depend on it, 1 of them directly; it relies on 1 other in turn."
+ }
+}

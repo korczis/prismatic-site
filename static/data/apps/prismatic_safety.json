@@ -1,0 +1,139 @@
+{
+ "$comment": "Application prismatic_safety of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_safety/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_safety.md",
+ "name": "prismatic_safety",
+ "domain": "ai-safety",
+ "description": "Safety and threat detection system providing risk assessment, security monitoring, and incident response capabilities.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 3,
+ "metrics": {
+  "lib_files": 58,
+  "lib_lines": 60766,
+  "modules": 80,
+  "live_views": 0,
+  "gen_servers": 41,
+  "test_files": 68,
+  "mix_tasks": 3,
+  "bytes": 2630902
+ },
+ "activity": {
+  "commits": 150,
+  "first": "2025-12-23",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "prismatic_3nl",
+  "prismatic_manipulation",
+  "prismatic_osint_sources",
+  "prismatic_perimeter_core",
+  "prismatic_quality_intelligence",
+  "prismatic_web"
+ ],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "prismatic_safety",
+  "rank": {
+   "lines": {
+    "platform": 7,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 16,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 14,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 14,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 74.5,
+  "test_density": 0.85,
+  "domain_test_density": 0.62,
+  "lines_per_module": 760,
+  "layer": 2,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 15,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_manipulation",
+     "prismatic_quality_intelligence"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter_core"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 37
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_ai_alignment_core",
+   "ai_compliance_audit",
+   "app_ai_evo_monitor",
+   "app_ai_metacognitive",
+   "app_ai_transparency",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "prismatic_resilience",
+   "app_ai_value_align"
+  ],
+  "prev": "prismatic_resilience",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_safety is one of 10 applications in AI safety and alignment, with 80 modules in 60,766 lines and 68 test files. By lines it ranks 7 of 97 on the platform.",
+  "why": "A change here reaches 37 applications that depend on it, 6 of them directly; it relies on 1 other in turn."
+ }
+}

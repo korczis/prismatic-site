@@ -1,0 +1,139 @@
+{
+ "$comment": "Application prismatic_prisc of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_prisc/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_prisc.md",
+ "name": "prismatic_prisc",
+ "domain": "reasoning",
+ "description": "Cryptographically verifiable dead-man switch system with Guardian Council governance and controlled secret release management.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_blackboard",
+  "prismatic_core"
+ ],
+ "external_deps": 8,
+ "metrics": {
+  "lib_files": 18,
+  "lib_lines": 4276,
+  "modules": 24,
+  "live_views": 0,
+  "gen_servers": 5,
+  "test_files": 23,
+  "mix_tasks": 0,
+  "bytes": 217548
+ },
+ "activity": {
+  "commits": 38,
+  "first": "2026-01-01",
+  "last": "2026-06-09"
+ },
+ "dependents": [],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_prisc",
+  "rank": {
+   "lines": {
+    "platform": 54,
+    "domain": 13
+   },
+   "modules": {
+    "platform": 40,
+    "domain": 8
+   },
+   "tests": {
+    "platform": 38,
+    "domain": 9
+   },
+   "commits": {
+    "platform": 64,
+    "domain": 11
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 1.7,
+  "test_density": 0.96,
+  "domain_test_density": 1.6,
+  "lines_per_module": 178,
+  "layer": 3,
+  "layers": 11,
+  "months": 5,
+  "commits_per_month": 7.6,
+  "depends_on": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_blackboard"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 3,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_3nl",
+    "domain": "tooling",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_bifurcation",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_osint_sources",
+    "domain": "osint",
+    "shared": [
+     "prismatic_blackboard",
+     "prismatic_core"
+    ],
+    "score": 29
+   }
+  ],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_patterns",
+  "next": "prismatic_quality_intelligence"
+ },
+ "contract": {
+  "what": "prismatic_prisc is one of 18 applications in Intelligence and reasoning, with 24 modules in 4,276 lines and 23 test files. By lines it ranks 54 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 3 other applications."
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "$comment": "Application prismatic_re_sources of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_re_sources/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_re_sources.md",
+ "name": "prismatic_re_sources",
+ "domain": "osint",
+ "description": "Real-estate source adapters — pluggable external market-signal connectors (Sreality.cz) feeding the Prismatic DD residential RE audit pipeline.",
+ "description_from": "README tagline",
+ "umbrella_deps": [
+  "prismatic_osint_core"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 3,
+  "lib_lines": 775,
+  "modules": 3,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 3,
+  "mix_tasks": 0,
+  "bytes": 48632
+ },
+ "activity": {
+  "commits": 1,
+  "first": "2026-06-27",
+  "last": "2026-06-27"
+ },
+ "dependents": [
+  "prismatic_dd"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_re_sources",
+  "rank": {
+   "lines": {
+    "platform": 92,
+    "domain": 17
+   },
+   "modules": {
+    "platform": 94,
+    "domain": 17
+   },
+   "tests": {
+    "platform": 94,
+    "domain": 17
+   },
+   "commits": {
+    "platform": 96,
+    "domain": 17
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 0.4,
+  "test_density": 1,
+  "domain_test_density": 1.28,
+  "lines_per_module": 258,
+  "layer": 4,
+  "layers": 11,
+  "months": 1,
+  "commits_per_month": 1,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_dd"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 4,
+   "up": 27
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator"
+  ],
+  "prev": "prismatic_property_intelligence",
+  "next": "prismatic_visitor_intelligence"
+ },
+ "contract": {
+  "what": "prismatic_re_sources is one of 17 applications in OSINT and sources, with 3 modules in 775 lines and 3 test files. By lines it ranks 92 of 97 on the platform.",
+  "why": "A change here reaches 27 applications that depend on it, 1 of them directly; it relies on 4 others in turn."
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "$comment": "Application prismatic_nexus of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_nexus/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_nexus.md",
+ "name": "prismatic_nexus",
+ "domain": "reasoning",
+ "description": "Prismatic Nexus is the unified entity resolution engine for the Prismatic Platform. It provides a canonical entity model with 10 entity types, full provenance tracking through evidence chains with confidence tiers, deterministic SHA-256 identity generation…",
+ "description_from": "README abstract",
+ "umbrella_deps": [],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 14,
+  "lib_lines": 3404,
+  "modules": 14,
+  "live_views": 0,
+  "gen_servers": 4,
+  "test_files": 12,
+  "mix_tasks": 0,
+  "bytes": 200728
+ },
+ "activity": {
+  "commits": 25,
+  "first": "2026-02-18",
+  "last": "2026-06-07"
+ },
+ "dependents": [
+  "prismatic_hydra"
+ ],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_nexus",
+  "rank": {
+   "lines": {
+    "platform": 62,
+    "domain": 14
+   },
+   "modules": {
+    "platform": 57,
+    "domain": 12
+   },
+   "tests": {
+    "platform": 58,
+    "domain": 11
+   },
+   "commits": {
+    "platform": 77,
+    "domain": 14
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 1.4,
+  "test_density": 0.86,
+  "domain_test_density": 1.6,
+  "lines_per_module": 243,
+  "layer": 1,
+  "layers": 11,
+  "months": 4,
+  "commits_per_month": 6.3,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_hydra"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 1
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_monte_carlo",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_nabla",
+  "next": "prismatic_patterns"
+ },
+ "contract": {
+  "what": "prismatic_nexus is one of 18 applications in Intelligence and reasoning, with 14 modules in 3,404 lines and 12 test files. By lines it ranks 62 of 97 on the platform.",
+  "why": "A change here reaches 1 application that depend on it, 1 of them directly; it relies on no other application: it is a foundation."
+ }
+}

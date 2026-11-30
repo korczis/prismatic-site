@@ -1,0 +1,396 @@
+{
+ "$comment": "Domain reasoning of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/reasoning/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/reasoning.md",
+ "id": "reasoning",
+ "name": "Intelligence and reasoning",
+ "summary": "Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is.",
+ "icon": "brain",
+ "apps": [
+  "prismatic_algorithms",
+  "prismatic_bifurcation",
+  "prismatic_deduction",
+  "prismatic_detection_engine",
+  "prismatic_intelligence",
+  "prismatic_intelligence_fusion",
+  "prismatic_issue_intel",
+  "prismatic_lean",
+  "prismatic_logic_prolog",
+  "prismatic_manipulation",
+  "prismatic_monte_carlo",
+  "prismatic_mycelial_nx",
+  "prismatic_nabla",
+  "prismatic_nexus",
+  "prismatic_patterns",
+  "prismatic_prisc",
+  "prismatic_quality_intelligence",
+  "prismatic_simulation"
+ ],
+ "detail": {
+  "id": "reasoning",
+  "share": {
+   "lines": 8.4,
+   "modules": 7.8,
+   "tests": 12.7,
+   "commits": 14,
+   "apps": 18.6
+  },
+  "rank": {
+   "lines": 3,
+   "modules": 3,
+   "tests": 3,
+   "commits": 5
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 842
+   },
+   {
+    "label": "LiveViews",
+    "value": 2
+   },
+   {
+    "label": "GenServers",
+    "value": 72
+   },
+   {
+    "label": "Mix tasks",
+    "value": 6
+   },
+   {
+    "label": "Library files",
+    "value": 493
+   },
+   {
+    "label": "Other dependencies",
+    "value": 129
+   }
+  ],
+  "test_density": 1.6,
+  "platform_test_density": 0.98,
+  "lines_per_module": 423,
+  "first": "2025-11-16",
+  "last": "2026-10-21",
+  "months": 11,
+  "layers": {
+   "low": 1,
+   "high": 9,
+   "of": 11
+  },
+  "edges": {
+   "inside": 4,
+   "out": 29,
+   "in": 14
+  },
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 8,
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 7,
+    "apps": [
+     "prismatic_osint_business_financial",
+     "prismatic_osint_core",
+     "prismatic_osint_czech_legal",
+     "prismatic_osint_eu_institutions",
+     "prismatic_osint_social_media",
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 5,
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 4,
+    "apps": [
+     "prismatic_agents",
+     "prismatic_blackboard"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 2,
+    "apps": [
+     "prismatic_safety"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1,
+    "apps": [
+     "prismatic_3nl"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 1,
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 1,
+    "apps": [
+     "prismatic_academy"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 5,
+    "apps": [
+     "prismatic",
+     "prismatic_api"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 3,
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 2,
+    "apps": [
+     "prismatic_agents",
+     "prismatic_hydra"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 2,
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1,
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 1,
+    "apps": [
+     "prismatic_3nl"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 13
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 7
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 6
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 5
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "edges": 4
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 3
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 3
+   },
+   {
+    "id": "tooling",
+    "name": "Developer tooling",
+    "edges": 2
+   }
+  ],
+  "foundations": [
+   "prismatic_deduction",
+   "prismatic_intelligence",
+   "prismatic_lean",
+   "prismatic_monte_carlo",
+   "prismatic_nexus",
+   "prismatic_simulation"
+  ],
+  "unused": [
+   "prismatic_deduction",
+   "prismatic_detection_engine",
+   "prismatic_intelligence_fusion",
+   "prismatic_issue_intel",
+   "prismatic_lean",
+   "prismatic_mycelial_nx",
+   "prismatic_prisc",
+   "prismatic_simulation"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_bifurcation",
+    "value": 3
+   },
+   {
+    "name": "prismatic_logic_prolog",
+    "value": 3
+   },
+   {
+    "name": "prismatic_nabla",
+    "value": 3
+   },
+   {
+    "name": "prismatic_intelligence",
+    "value": 2
+   },
+   {
+    "name": "prismatic_monte_carlo",
+    "value": 2
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_bifurcation",
+    "value": 49533
+   },
+   {
+    "name": "prismatic_monte_carlo",
+    "value": 42242
+   },
+   {
+    "name": "prismatic_mycelial_nx",
+    "value": 30826
+   },
+   {
+    "name": "prismatic_algorithms",
+    "value": 30212
+   },
+   {
+    "name": "prismatic_nabla",
+    "value": 28794
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_bifurcation",
+    "value": 96
+   },
+   {
+    "name": "prismatic_detection_engine",
+    "value": 76
+   },
+   {
+    "name": "prismatic_nabla",
+    "value": 72
+   },
+   {
+    "name": "prismatic_logic_prolog",
+    "value": 67
+   },
+   {
+    "name": "prismatic_monte_carlo",
+    "value": 67
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_simulation",
+    "value": "2026-08-13"
+   },
+   {
+    "name": "prismatic_issue_intel",
+    "value": "2026-05-14"
+   },
+   {
+    "name": "prismatic_intelligence",
+    "value": "2026-03-28"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0112-milestone-execution-protocol",
+    "number": 112,
+    "title": "Milestone Execution Protocol — a planning plane over GitLab",
+    "status": "proposed",
+    "apps": [
+     "prismatic_issue_intel"
+    ]
+   },
+   {
+    "id": "adr-0108-migration-roadmap-deletion-strategy",
+    "number": 108,
+    "title": "Migration Roadmap & Deletion Strategy (Phase 07)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_intelligence_fusion",
+     "prismatic_monte_carlo",
+     "prismatic_mycelial_nx",
+     "prismatic_nexus"
+    ]
+   },
+   {
+    "id": "adr-0103-canonical-cognitive-domain-model",
+    "number": 103,
+    "title": "Canonical Cognitive Domain Model (Phase 07A)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_nexus"
+    ]
+   },
+   {
+    "id": "adr-0085-wmd-contestability-foundation",
+    "number": 85,
+    "title": "WMD Contestability Foundation",
+    "status": "accepted",
+    "apps": [
+     "prismatic_intelligence"
+    ]
+   }
+  ],
+  "prev": "perimeter",
+  "next": "agents"
+ }
+}

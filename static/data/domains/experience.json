@@ -1,0 +1,425 @@
+{
+ "$comment": "Domain experience of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/domains/experience/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/domains/experience.md",
+ "id": "experience",
+ "name": "Web and learning",
+ "summary": "The Phoenix LiveView workspace people use, and the academy and labs that teach and demonstrate the methods.",
+ "icon": "window",
+ "apps": [
+  "prismatic_academy",
+  "prismatic_flatzone",
+  "prismatic_labs",
+  "prismatic_web"
+ ],
+ "detail": {
+  "id": "experience",
+  "share": {
+   "lines": 22.5,
+   "modules": 22.2,
+   "tests": 19.2,
+   "commits": 34.2,
+   "apps": 4.1
+  },
+  "rank": {
+   "lines": 2,
+   "modules": 2,
+   "tests": 2,
+   "commits": 2
+  },
+  "of": 11,
+  "numbers": [
+   {
+    "label": "Commits",
+    "value": 2050
+   },
+   {
+    "label": "LiveViews",
+    "value": 472
+   },
+   {
+    "label": "GenServers",
+    "value": 109
+   },
+   {
+    "label": "Mix tasks",
+    "value": 46
+   },
+   {
+    "label": "Library files",
+    "value": 1453
+   },
+   {
+    "label": "Other dependencies",
+    "value": 73
+   }
+  ],
+  "test_density": 0.85,
+  "platform_test_density": 0.98,
+  "lines_per_module": 396,
+  "first": "2025-09-16",
+  "last": "2026-10-22",
+  "months": 13,
+  "layers": {
+   "low": 1,
+   "high": 10,
+   "of": 11
+  },
+  "edges": {
+   "inside": 3,
+   "out": 35,
+   "in": 6
+  },
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 10,
+    "apps": [
+     "prismatic",
+     "prismatic_core",
+     "prismatic_health",
+     "prismatic_kernel",
+     "prismatic_meta_registry",
+     "prismatic_system",
+     "prismatic_telemetry",
+     "prismatic_tracking"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 6,
+    "apps": [
+     "prismatic_agents",
+     "prismatic_audio",
+     "prismatic_claude",
+     "prismatic_mcp",
+     "prismatic_ollama",
+     "prismatic_transcendence"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 5,
+    "apps": [
+     "prismatic_browser_orchestrator",
+     "prismatic_crawler",
+     "prismatic_osint_core",
+     "prismatic_osint_sources",
+     "prismatic_visitor_intelligence"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 4,
+    "apps": [
+     "prismatic_cer",
+     "prismatic_dd",
+     "prismatic_hawkeye",
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 4,
+    "apps": [
+     "prismatic_storage_core",
+     "prismatic_storage_duckdb",
+     "prismatic_storage_ecto"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 3,
+    "apps": [
+     "prismatic_manipulation",
+     "prismatic_nabla",
+     "prismatic_patterns"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 2,
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1,
+    "apps": [
+     "prismatic_safety"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 4,
+    "apps": [
+     "prismatic_api",
+     "prismatic_meta_registry"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 1,
+    "apps": [
+     "prismatic_intelligence_fusion"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 1,
+    "apps": [
+     "prismatic_crawler"
+    ]
+   }
+  ],
+  "coupled": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "edges": 14
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "edges": 6
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "edges": 6
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "edges": 4
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "edges": 4
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "edges": 4
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "edges": 2
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "edges": 1
+   }
+  ],
+  "foundations": [
+   "prismatic_flatzone"
+  ],
+  "unused": [
+   "prismatic_flatzone"
+  ],
+  "hubs": [
+   {
+    "name": "prismatic_academy",
+    "value": 4
+   },
+   {
+    "name": "prismatic_labs",
+    "value": 3
+   },
+   {
+    "name": "prismatic_web",
+    "value": 2
+   }
+  ],
+  "largest": [
+   {
+    "name": "prismatic_web",
+    "value": 631440
+   },
+   {
+    "name": "prismatic_academy",
+    "value": 30528
+   },
+   {
+    "name": "prismatic_labs",
+    "value": 4180
+   },
+   {
+    "name": "prismatic_flatzone",
+    "value": 2016
+   }
+  ],
+  "active": [
+   {
+    "name": "prismatic_web",
+    "value": 1900
+   },
+   {
+    "name": "prismatic_academy",
+    "value": 81
+   },
+   {
+    "name": "prismatic_labs",
+    "value": 60
+   },
+   {
+    "name": "prismatic_flatzone",
+    "value": 9
+   }
+  ],
+  "newest": [
+   {
+    "name": "prismatic_flatzone",
+    "value": "2026-04-29"
+   },
+   {
+    "name": "prismatic_academy",
+    "value": "2026-02-07"
+   },
+   {
+    "name": "prismatic_labs",
+    "value": "2026-01-27"
+   }
+  ],
+  "adrs": [
+   {
+    "id": "adr-0111-authority-boundary-for-self-modifying-subsystems",
+    "number": 111,
+    "title": "Authority Boundary for Self-Modifying Subsystems",
+    "status": "proposed",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0108-migration-roadmap-deletion-strategy",
+    "number": 108,
+    "title": "Migration Roadmap & Deletion Strategy (Phase 07)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0106-case-consolidation",
+    "number": 106,
+    "title": "Case Consolidation — jeden kanonický Case (Phase 07, slice P1.3)",
+    "status": "proposed",
+    "apps": [
+     "prismatic_academy",
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0094-prismatic-singularity-ui-architecture",
+    "number": 94,
+    "title": "Prismatic Singularity UI Architecture",
+    "status": "accepted",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0088-security-model",
+    "number": 88,
+    "title": "Security Model",
+    "status": "accepted",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0087-umbrella-structure",
+    "number": 87,
+    "title": "Umbrella Application Structure",
+    "status": "accepted",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0081-string-to-atom-whitelist-policy",
+    "number": 81,
+    "title": "String.to_atom Whitelist Policy",
+    "status": "unknown",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0080-decimal-guard-function-restriction",
+    "number": 80,
+    "title": "Decimal.* Function Guard Restriction",
+    "status": "unknown",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0079-process-sleep-ban-in-production",
+    "number": 79,
+    "title": "Process.sleep Ban in Production Code",
+    "status": "unknown",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0073-telemetry-enhanced-monitoring",
+    "number": 73,
+    "title": "Enhanced Telemetry Integration for Ops Suite",
+    "status": "proposed",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0066-telemetry-standardization",
+    "number": 66,
+    "title": "Telemetry Standardization for Hygiene Operations",
+    "status": "accepted",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0058-mcp-completion-and-self-healing",
+    "number": 58,
+    "title": "MCP Completion & Self-Healing Architecture",
+    "status": "proposed",
+    "apps": [
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "adr-0012-due-diligence-mvp",
+    "number": 12,
+    "title": "Due Diligence MVP Architecture",
+    "status": "accepted",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "prev": "platform",
+  "next": "tooling"
+ }
+}

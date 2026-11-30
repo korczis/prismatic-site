@@ -1,0 +1,144 @@
+# The concepts the site teaches: one entry per term, written by hand (words only; every number a
+# page shows next to a term is measured). scripts/lib/contract.mjs puts the terms a page kind lists
+# into that page's Learn block, each linking to the page that shows the term at work; the about page
+# lists them all. kinds: the page kinds whose Learn block carries the term (see data/gates.toml).
+
+[[term]]
+id = "umbrella"
+title = "Umbrella application"
+text = "An Elixir umbrella project holds many OTP applications in one repository, each under apps/ with its own mix.exs, code and tests, released together. Prismatic is one umbrella."
+href = "/architecture/"
+kinds = ["landing", "app", "apps", "architecture"]
+
+[[term]]
+id = "domain"
+title = "Domain"
+text = "A group of applications that serve one purpose, such as OSINT sources or storage. The grouping is written by hand as name patterns; which application lands where is derived."
+href = "/domains/"
+kinds = ["landing", "domain", "domains", "app"]
+
+[[term]]
+id = "dependency"
+title = "Umbrella dependency"
+text = "An application that another declares in its mix.exs with in_umbrella: true. Arrows in the graphs point from an application to what it depends on."
+href = "/architecture/"
+kinds = ["app", "domain", "architecture", "landing"]
+
+[[term]]
+id = "layer"
+title = "Architecture layer"
+text = "The applications laid out by their dependencies: layer 1 holds the foundations that depend on nothing, and every application sits above everything it depends on."
+href = "/architecture/"
+kinds = ["app", "domain", "architecture"]
+
+[[term]]
+id = "reach"
+title = "Reach"
+text = "How far a change travels: the applications that depend on this one directly or through others (up), and those it relies on in the same way (down)."
+href = "/architecture/"
+kinds = ["app"]
+
+[[term]]
+id = "test-density"
+title = "Test files per module"
+text = "Test files divided by modules: a rough measure of how much of an application is exercised by its own tests. It counts files, not coverage."
+href = "/apps/"
+kinds = ["app", "domain", "apps"]
+
+[[term]]
+id = "module"
+title = "Module"
+text = "An Elixir module, defined with defmodule, counted under an application's lib/. Modules are the units the platform's code is organised in."
+href = "/apps/"
+kinds = ["app", "apps", "landing"]
+
+[[term]]
+id = "shared-foundations"
+title = "Shared foundations"
+text = "Two applications built on the same foundations share dependencies. The share is measured as Jaccard similarity: the dependencies they have in common over all the dependencies either has."
+href = "/apps/"
+kinds = ["app"]
+
+[[term]]
+id = "adr"
+title = "Architecture decision record"
+text = "A short document that states one decision about how the platform is built: its context, the decision and what follows from it. Records cite each other by number."
+href = "/adrs/"
+kinds = ["adr", "adrs", "landing", "app", "domain"]
+
+[[term]]
+id = "adr-status"
+title = "Decision status"
+text = "Where a decision stands as its record says: proposed, accepted, implemented or superseded by a later one. A record that states none is shown as unknown."
+href = "/adrs/"
+kinds = ["adr", "adrs"]
+
+[[term]]
+id = "pillar"
+title = "Doctrine pillar"
+text = "One principle of the platform's written engineering doctrine. The site quotes each pillar from its sources; it does not claim a gate enforces it."
+href = "/doctrine/"
+kinds = ["pillar", "doctrine", "landing"]
+
+[[term]]
+id = "stated"
+title = "Stated, not proven"
+text = "The site reports what the platform's documents state and labels it as quoted. It writes that something is enforced only where the site measured it."
+href = "/about/"
+kinds = ["pillar", "rule", "doctrine", "governance", "workflow"]
+
+[[term]]
+id = "majordomus"
+title = "Majordomus"
+text = "The supervisory layer that keeps every worker, human or AI, inside the repository's rules: tasks with a scope, checks before progress is claimed, and records of decisions and handovers in .ai/."
+href = "/governance/"
+kinds = ["governance", "rule", "workflow", "landing"]
+
+[[term]]
+id = "rule"
+title = "Governance rule"
+text = "One rule of the Majordomus layer, with an identity, a version, a class and a statement. Some come from the vendored baseline, some are the project's own."
+href = "/governance/"
+kinds = ["rule", "governance", "landing"]
+
+[[term]]
+id = "rule-class"
+title = "Rule class"
+text = "What breaking a rule means: a blocking rule stops the work until it holds; other classes advise or record."
+href = "/governance/"
+kinds = ["rule", "governance"]
+
+[[term]]
+id = "workflow"
+title = "Workflow"
+text = "A written procedure every worker follows for a kind of work, such as the life of a task from its start to its finish."
+href = "/governance/"
+kinds = ["workflow", "governance"]
+
+[[term]]
+id = "mined"
+title = "Mined at one commit"
+text = "Every fact on the site is read from the platform's public mirror at one named commit, through a guard that drops any sentence that could name a client. The commit is named on every page."
+href = "/about/"
+kinds = ["landing", "about", "architecture", "activity", "apps", "app", "domains", "domain", "adrs", "adr", "doctrine", "pillar", "governance", "rule", "workflow"]
+
+[[term]]
+id = "commit-type"
+title = "Conventional commit type"
+text = "The prefix of a commit's subject (feat, fix, refactor, docs and so on) that says what kind of change it is. Commits without one are counted as other."
+href = "/activity/"
+kinds = ["activity"]
+
+[[term]]
+id = "gate"
+title = "Gate"
+text = "A check that runs before the site may change: it refuses a leaked name, a stale derived file, a broken link, an incomplete page or an untested line."
+href = "/about/"
+kinds = ["about", "landing"]
+
+[[term]]
+id = "live"
+title = "Live facts"
+text = "Facts the browser reads from the public mirror on GitHub while the page is open, such as its newest commit. They are labelled live and never mixed into the mined numbers."
+href = "/about/"
+kinds = ["landing", "about"]

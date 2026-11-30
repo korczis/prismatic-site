@@ -1,0 +1,114 @@
+{
+ "$comment": "Application prismatic_ir_pvm_web of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_ir_pvm_web/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_ir_pvm_web.md",
+ "name": "prismatic_ir_pvm_web",
+ "domain": "ir-pvm",
+ "description": "prismatic_ir_pvm_web serves as the dedicated web-based interface for the Prismatic Intermediate Representation (IR) and Process Virtual Machine (PVM) systems.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_ir_pvm"
+ ],
+ "external_deps": 15,
+ "metrics": {
+  "lib_files": 17,
+  "lib_lines": 2552,
+  "modules": 17,
+  "live_views": 7,
+  "gen_servers": 0,
+  "test_files": 15,
+  "mix_tasks": 0,
+  "bytes": 218018
+ },
+ "activity": {
+  "commits": 57,
+  "first": "2025-11-14",
+  "last": "2026-08-29"
+ },
+ "dependents": [],
+ "domain_name": "IR and process VM",
+ "detail": {
+  "name": "prismatic_ir_pvm_web",
+  "rank": {
+   "lines": {
+    "platform": 68,
+    "domain": 2
+   },
+   "modules": {
+    "platform": 50,
+    "domain": 2
+   },
+   "tests": {
+    "platform": 49,
+    "domain": 2
+   },
+   "commits": {
+    "platform": 47,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 2
+  },
+  "share_of_domain": 3,
+  "test_density": 0.88,
+  "domain_test_density": 1.34,
+  "lines_per_module": 150,
+  "layer": 7,
+  "layers": 11,
+  "months": 9,
+  "commits_per_month": 6.3,
+  "depends_on": [
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 31,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_compliance",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic",
+     "prismatic_ir_pvm"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_claude",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_ir_pvm"
+    ],
+    "score": 67
+   }
+  ],
+  "peers": [
+   "prismatic_ir_pvm"
+  ],
+  "prev": "prismatic_ir_pvm",
+  "next": null
+ },
+ "contract": {
+  "what": "prismatic_ir_pvm_web is one of 2 applications in IR and process VM, with 17 modules in 2,552 lines and 15 test files. By lines it ranks 68 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 31 other applications."
+ }
+}

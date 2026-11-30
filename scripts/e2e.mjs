@@ -12,7 +12,12 @@
 //     zero-width box are reported, not thrown;
 //   - the command palette (⌘K, Ctrl+K, "/", arrows, Enter, Escape), the theme toggle and its
 //     persistence, the applications table (words, domain, sort, all kept in the address), the
-//     decisions filter, the phone drawer and the desktop sidebar collapse.
+//     decisions filter, the phone drawer and the desktop sidebar collapse;
+//   - an application's explorer tabs (kept in the address, arrow keys), copying a snippet and a
+//     page's Markdown (with a clipboard, without one, and when the Markdown cannot load), preview
+//     cards (pointer, keyboard, Escape, a long press on a phone), and the landing's live facts
+//     against a stubbed GitHub API in every state it can answer (read, cached, current, quiet,
+//     offline): the audit never depends on GitHub.
 // The site's own scripts run under JS coverage; coverage/browser.json holds, per static/js file,
 // the lines that ran and the lines that never did (scripts/coverage.mjs judges them).
 //
@@ -67,9 +72,26 @@ async function harvest(page, { restart = true } = {}) {
 }
 
 // A page with coverage running and every error it raises recorded against `label()`.
-async function open(contextOptions = {}) {
+// The public mirror's GitHub API, stubbed: the audit never depends on GitHub, and every answer the
+// landing's live block (static/js/components/live.js, ADR 0003) can meet is served on purpose.
+const ago = (hours) => new Date(Date.now() - hours * 3600000).toISOString();
+const GITHUB = {
+  ok: { commits: [{ sha: 'a'.repeat(40), commit: { committer: { date: ago(2) } } }], compare: { ahead_by: 3 }, runs: { workflow_runs: [{ conclusion: 'success', status: 'completed', html_url: 'https://github.com/korczis/prismatic-platform/actions/runs/1' }] } },
+  current: { commits: [{ sha: 'b'.repeat(40), commit: { committer: { date: ago(0.2) } } }], compare: { ahead_by: 0 }, runs: { workflow_runs: [{ conclusion: null, status: 'in_progress', html_url: 'https://github.com/korczis/prismatic-platform/actions/runs/2' }] } },
+  quiet: { commits: [{ sha: 'c'.repeat(40), commit: { committer: { date: ago(72) } } }], compare: null, runs: null },
+  offline: { commits: null, compare: null, runs: null },
+};
+async function github(route, mode) {
+  const answer = GITHUB[mode];
+  const part = /\/compare\//.test(route.request().url()) ? 'compare' : /\/actions\/runs/.test(route.request().url()) ? 'runs' : 'commits';
+  await route.fulfill(answer[part] ? { status: 200, contentType: 'application/json', body: JSON.stringify(answer[part]) } : { status: 503, contentType: 'application/json', body: '{}' });
+}
+
+async function open(contextOptions = {}, { clipboard = true, mirror = 'ok' } = {}) {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, ...contextOptions });
-  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: ORIGIN }).catch(() => {});
+  await context.route('https://api.github.com/**', (route) => github(route, mirror));
+  if (clipboard) await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: ORIGIN }).catch(() => {});
+  else await context.addInitScript(() => { Object.defineProperty(navigator, 'clipboard', { value: { writeText: () => Promise.reject(new Error('refused')) } }); }); // untested: runs inside the page (addInitScript), never in Node
   const page = await context.newPage();
   await page.coverage.startJSCoverage({ resetOnNavigation: false });
   for (const name of ['goto', 'reload']) {
@@ -91,9 +113,15 @@ async function open(contextOptions = {}) {
   return page;
 }
 const go = async (page, path, { wait = 'load' } = {}) => page.goto(`${BASE}${path}`, { waitUntil: wait });
+// A visual in a closed tab is drawn when its tab opens (static/js/site.js): open the tab first.
+const reveal = async (page, sel) => {
+  const tab = await page.$eval(sel, (f) => { const panel = f.closest('[role="tabpanel"]'); return panel && panel.classList.contains('hidden') ? panel.getAttribute('aria-labelledby') : null; }); // untested: runs inside the page (page.$eval), never in Node
+  if (tab) await page.click(`#${tab}`);
+};
 const drawn = async (page) => {
   const ids = await page.$$eval('figure[data-viz]', (fs) => fs.map((f) => f.dataset.viz));
   for (const id of ids) {
+    await reveal(page, `figure[data-viz="${id}"]`);
     try {
       await page.waitForSelector(`figure[data-viz="${id}"][data-drawn="true"]`, { timeout: 8000 });
       const w = await page.$eval(`figure[data-viz="${id}"] canvas`, (c) => c.width);
@@ -163,6 +191,7 @@ for (const path of SAMPLE) {
   const kinds = await vizPage.evaluate(() => Object.keys(window.PrismaticSite.renderers));
   for (const id of ids) {
     const sel = `figure[data-viz="${id}"]`;
+    await reveal(vizPage, sel);
     const kind = await vizPage.$eval(sel, (f) => f.dataset.kind);
     if (!kinds.includes(kind)) fail(path, `renderer ${kind} is not registered`);
     // Every value of every parameter.
@@ -388,6 +417,78 @@ if (!main.url().includes(`status=${statuses[0]}`)) fail('/adrs/', 'the status fi
 await main.reload({ waitUntil: 'networkidle' });
 await main.selectOption('#adr-status', '');
 await main.fill('#adr-q', '');
+
+step('explorer tabs, usage copy, page Markdown, preview cards');
+const appPath = pick(/^\/apps\/.+\//);
+const tabs = await open();
+await go(tabs, appPath, { wait: 'networkidle' });
+await tabs.click('#compare');
+if (!tabs.url().includes('tab=compare')) fail(appPath, 'the open tab is not kept in the address');
+await tabs.reload({ waitUntil: 'networkidle' });
+if (await tabs.$eval('#panel-compare', (p) => p.classList.contains('hidden'))) fail(appPath, 'the tab in the address does not open on load');
+await tabs.focus('#compare');
+await tabs.keyboard.press('ArrowRight');
+if ((await tabs.evaluate(() => document.activeElement.id)) !== 'timeline') fail(appPath, 'ArrowRight does not move to the next tab');
+for (const key of ['Home', 'End', 'ArrowLeft', 'a']) await tabs.keyboard.press(key);
+await tabs.click('#neighbourhood');
+if (tabs.url().includes('tab=')) fail(appPath, 'the first tab leaves its key in the address');
+await tabs.click('[data-copy="code-mix"]');
+await tabs.waitForTimeout(200);
+if (!(await tabs.evaluate(() => navigator.clipboard.readText())).includes('in_umbrella: true')) fail(appPath, 'a snippet copy does not copy the snippet');
+await tabs.click('#page-contract [data-copy-url]');
+await tabs.waitForTimeout(400);
+if (!(await tabs.evaluate(() => navigator.clipboard.readText())).startsWith('# ')) fail(appPath, 'Copy as Markdown does not copy the page as Markdown');
+await tabs.waitForTimeout(1900);
+// Preview cards: the pointer, the keyboard, Escape and leaving.
+const previewed = '#page-contract [data-connected="out"] a[href*="/domains/"]';
+await tabs.hover(previewed);
+await tabs.waitForTimeout(600);
+if (!(await tabs.$eval('#link-preview', (c) => !c.classList.contains('hidden') && c.textContent.length > 20))) fail(appPath, 'hovering a domain link shows no preview card');
+await tabs.mouse.move(2, 2);
+await tabs.waitForTimeout(100);
+await tabs.focus(previewed);
+await tabs.waitForTimeout(300);
+await tabs.keyboard.press('Escape');
+if (await tabs.$eval('#link-preview', (c) => !c.classList.contains('hidden'))) fail(appPath, 'Escape does not close the preview card');
+await tabs.focus('a[href="#what"]');
+// Without a clipboard the text is selected in place; a Markdown that cannot load says so.
+const bare = await open({}, { clipboard: false });
+await go(bare, appPath, { wait: 'networkidle' });
+await bare.click('[data-copy="code-mix"]');
+await bare.click('[data-copy="code-mix"]');
+await bare.waitForTimeout(150);
+if (!(await bare.$('textarea[data-copy-fallback]'))) fail(appPath, 'without a clipboard the snippet is not offered for copying');
+bare.expected404 = true;
+await bare.route('**/md/**', (route) => route.fulfill({ status: 404, body: '' }));
+await bare.click('#page-contract [data-copy-url]');
+await bare.waitForTimeout(300);
+if (!/Could not load/.test(await bare.$eval('#page-contract [data-copy-url]', (b) => b.dataset.copied || ''))) fail(appPath, 'a Markdown that cannot load is not reported');
+bare.expected404 = false;
+// A long press on a phone previews without following the link.
+await go(phone, '/', { wait: 'networkidle' });
+const pressedFrom = phone.url();
+await phone.evaluate(() => { const a = document.querySelector('#map a[href*="/domains/"]'); a.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [new Touch({ identifier: 1, target: a, clientX: 4, clientY: 4 })] })); document.body.dispatchEvent(new TouchEvent('touchstart', { bubbles: true })); a.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [new Touch({ identifier: 2, target: a, clientX: 4, clientY: 4 })] })); }); // untested: runs inside the page (page.evaluate), never in Node
+await phone.waitForTimeout(700);
+if (!(await phone.$eval('#link-preview', (c) => !c.classList.contains('hidden')))) fail('/ (390px)', 'a long press shows no preview card');
+await phone.evaluate(() => { const a = document.querySelector('#map a[href*="/domains/"]'); a.dispatchEvent(new TouchEvent('touchend', { bubbles: true })); a.click(); }); // untested: runs inside the page (page.evaluate), never in Node
+await phone.waitForTimeout(300);
+if (phone.url() !== pressedFrom) fail('/ (390px)', 'the click that ends a long press followed the link');
+
+step('live facts from the public mirror: read, cached, current, quiet, offline');
+const liveState = async (page) => page.$eval('[data-live]', (b) => ({ state: b.dataset.state, ahead: b.querySelector('[data-live-field="ahead"]').textContent, ci: b.querySelector('[data-live-field="ci"]').textContent })); // untested: runs inside the page (page.$eval), never in Node
+for (const [mirror, want] of [['ok', { state: 'live', ahead: /^3 since/, ci: /success/ }], ['current', { state: 'live', ahead: /^none/, ci: /in_progress/ }], ['quiet', { state: 'live', ahead: /unknown/, ci: /no run recorded/ }], ['offline', { state: 'offline', ahead: /not read yet/, ci: /not read yet/ }]]) {
+  const page = await open({}, { mirror });
+  // A mirror that answers 503 on purpose logs it; that is the state under test, not a finding.
+  page.expected404 = mirror === 'quiet' || mirror === 'offline';
+  await go(page, '/', { wait: 'networkidle' });
+  await page.waitForTimeout(200);
+  const got = await liveState(page);
+  if (got.state !== want.state || !want.ahead.test(got.ahead) || !want.ci.test(got.ci)) fail(`/ (mirror ${mirror})`, `the live block shows ${JSON.stringify(got)}`);
+  if (mirror === 'ok') {
+    await page.reload({ waitUntil: 'networkidle' });
+    if ((await liveState(page)).state !== 'live') fail('/ (mirror ok)', 'the cached live facts are not shown after a reload');
+  }
+}
 
 // Coverage of the site's own scripts, merged over every page and every document that ran them.
 for (const page of pages) await harvest(page, { restart: false });

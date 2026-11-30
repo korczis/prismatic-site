@@ -1,0 +1,183 @@
+{
+ "$comment": "Application prismatic_crawler of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_crawler/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_crawler.md",
+ "name": "prismatic_crawler",
+ "domain": "osint",
+ "description": "prismatic_crawler is a sophisticated, ethical web crawling and data acquisition system within the Prismatic Platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_storage",
+  "prismatic_web"
+ ],
+ "external_deps": 14,
+ "metrics": {
+  "lib_files": 35,
+  "lib_lines": 15418,
+  "modules": 39,
+  "live_views": 0,
+  "gen_servers": 7,
+  "test_files": 46,
+  "mix_tasks": 8,
+  "bytes": 927297
+ },
+ "activity": {
+  "commits": 116,
+  "first": "2025-09-27",
+  "last": "2026-10-21"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_crawler",
+  "rank": {
+   "lines": {
+    "platform": 27,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 29,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 21,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 19,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 7.2,
+  "test_density": 1.18,
+  "domain_test_density": 1.28,
+  "lines_per_module": 395,
+  "layer": 3,
+  "layers": 11,
+  "months": 13,
+  "commits_per_month": 8.9,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 57,
+   "up": 2
+  },
+  "similar": [
+   {
+    "name": "prismatic_property_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_ir_pvm",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_perimeter_core",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_web"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage"
+    ],
+    "score": 9
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_czech_autocrawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_browser_orchestrator",
+  "next": "prismatic_crawler_core"
+ },
+ "contract": {
+  "what": "prismatic_crawler is one of 17 applications in OSINT and sources, with 39 modules in 15,418 lines and 46 test files. By lines it ranks 27 of 97 on the platform.",
+  "why": "A change here reaches 2 applications that depend on it, 1 of them directly; it relies on 57 others in turn."
+ }
+}

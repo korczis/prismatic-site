@@ -1,0 +1,111 @@
+{
+ "$comment": "Application prismatic_monte_carlo of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_monte_carlo/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_monte_carlo.md",
+ "name": "prismatic_monte_carlo",
+ "domain": "reasoning",
+ "description": "prismatic_monte_carlo is a high-performance, pure-functional probabilistic simulation engine within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [],
+ "external_deps": 11,
+ "metrics": {
+  "lib_files": 73,
+  "lib_lines": 42242,
+  "modules": 88,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 498,
+  "mix_tasks": 1,
+  "bytes": 5764770
+ },
+ "activity": {
+  "commits": 67,
+  "first": "2025-12-18",
+  "last": "2026-06-09"
+ },
+ "dependents": [
+  "prismatic_api",
+  "prismatic_bifurcation"
+ ],
+ "domain_name": "Intelligence and reasoning",
+ "detail": {
+  "name": "prismatic_monte_carlo",
+  "rank": {
+   "lines": {
+    "platform": 12,
+    "domain": 2
+   },
+   "modules": {
+    "platform": 13,
+    "domain": 2
+   },
+   "tests": {
+    "platform": 3,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 34,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 18
+  },
+  "share_of_domain": 16.9,
+  "test_density": 5.66,
+  "domain_test_density": 1.6,
+  "lines_per_module": 480,
+  "layer": 1,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 11.2,
+  "depends_on": [],
+  "used_by": [
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_bifurcation"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_api"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 0,
+   "up": 28
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_bifurcation",
+   "prismatic_mycelial_nx",
+   "prismatic_algorithms",
+   "prismatic_nabla",
+   "prismatic_detection_engine",
+   "prismatic_deduction",
+   "prismatic_manipulation",
+   "prismatic_quality_intelligence",
+   "prismatic_issue_intel",
+   "prismatic_intelligence_fusion",
+   "prismatic_intelligence",
+   "prismatic_prisc",
+   "prismatic_nexus",
+   "prismatic_logic_prolog",
+   "prismatic_simulation",
+   "prismatic_patterns",
+   "prismatic_lean"
+  ],
+  "prev": "prismatic_manipulation",
+  "next": "prismatic_mycelial_nx"
+ },
+ "contract": {
+  "what": "prismatic_monte_carlo is one of 18 applications in Intelligence and reasoning, with 88 modules in 42,242 lines and 498 test files. By lines it ranks 12 of 97 on the platform.",
+  "why": "A change here reaches 28 applications that depend on it, 2 of them directly; it relies on no other application: it is a foundation."
+ }
+}

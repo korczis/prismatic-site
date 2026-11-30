@@ -1,0 +1,110 @@
+{
+ "$comment": "Application prismatic_hawkeye of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_hawkeye/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_hawkeye.md",
+ "name": "prismatic_hawkeye",
+ "domain": "due-diligence",
+ "description": "prismatic_hawkeye is designed as the dedicated domain application for the Prismatic Platform's advanced visitor intelligence and probabilistic decision-maker inference capabilities.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 17,
+  "lib_lines": 3966,
+  "modules": 17,
+  "live_views": 0,
+  "gen_servers": 2,
+  "test_files": 16,
+  "mix_tasks": 5,
+  "bytes": 240110
+ },
+ "activity": {
+  "commits": 66,
+  "first": "2025-12-28",
+  "last": "2026-08-30"
+ },
+ "dependents": [
+  "prismatic_hawkeye_web",
+  "prismatic_web"
+ ],
+ "domain_name": "Due diligence and compliance",
+ "detail": {
+  "name": "prismatic_hawkeye",
+  "rank": {
+   "lines": {
+    "platform": 57,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 50,
+    "domain": 4
+   },
+   "tests": {
+    "platform": 46,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 37,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 7
+  },
+  "share_of_domain": 3.7,
+  "test_density": 0.94,
+  "domain_test_density": 1,
+  "lines_per_module": 233,
+  "layer": 7,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 8.3,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_hawkeye_web"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 31,
+   "up": 4
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_dd",
+   "prismatic_cer",
+   "prismatic_compliance",
+   "prismatic_power_graph",
+   "prismatic_presales",
+   "prismatic_hawkeye_web"
+  ],
+  "prev": "prismatic_dd",
+  "next": "prismatic_hawkeye_web"
+ },
+ "contract": {
+  "what": "prismatic_hawkeye is one of 7 applications in Due diligence and compliance, with 17 modules in 3,966 lines and 16 test files. By lines it ranks 57 of 97 on the platform.",
+  "why": "A change here reaches 4 applications that depend on it, 2 of them directly; it relies on 31 others in turn."
+ }
+}

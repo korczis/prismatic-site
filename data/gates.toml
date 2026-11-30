@@ -59,12 +59,44 @@ where = "all"
 
 [[gate]]
 id = "detail"
-what = "Every domain and application page is a full detail page: every section below, in order, filled, linked from the page's own navigation, its visuals drawn, and no application named without its link."
+what = "Every page carries the five derived blocks of the page contract (what it is, why it matters, learn, explore, connected) from the mined commit, every page it says links to it does, and it has its Markdown and its line in llms.txt; the landing, domain and application pages also carry every section below, in order, filled, linked from their own navigation, their visuals drawn, their own share card, and no application named without its link."
 where = "all"
+
+# The page contract: the blocks every page of the site carries (templates/partials/contract.html,
+# data/contract.json from scripts/lib/contract.mjs), in this order (rule project.every-page-teaches).
+[[gate.block]]
+id = "what"
+title = "What it is"
+holds = "What the page is about, in a sentence or two of measured facts."
+
+[[gate.block]]
+id = "why"
+title = "Why it matters"
+holds = "What depends on it, what it decides or what it changes, measured."
+
+[[gate.block]]
+id = "explore"
+title = "Explore"
+holds = "Interactive ways into it: views of the site's visuals already set to it, a copy of the page for a language model, its JSON, search."
+
+[[gate.block]]
+id = "learn"
+title = "Learn"
+holds = "The concepts the page uses (data/terms.toml), each linked to where it is shown, and how to read each visual on the page."
+
+[[gate.block]]
+id = "connected"
+title = "Connected"
+holds = "The pages it links to and the pages that link to it; the gate checks every one of the latter against the built site."
 
 # The kinds of detail page the detail gate judges (scripts/check-detail.mjs) and the about page
 # documents: the address of each page (<key> is the domain id or application name) and how many
 # visuals it owes.
+[[gate.page]]
+kind = "landing"
+path = "/"
+visuals = 5
+
 [[gate.page]]
 kind = "domain"
 path = "/domains/<key>/"
@@ -73,9 +105,45 @@ visuals = 4
 [[gate.page]]
 kind = "app"
 path = "/apps/<key>/"
-visuals = 3
+visuals = 6
 
 # The sections of each kind, in page order: id (data-detail and #anchor), title, and what it holds.
+[[gate.section]]
+page = "landing"
+id = "what"
+title = "In short"
+holds = "The platform in measured prose: its size, its largest and most active domains, the domains most tied together, its foundations and layers, how it was built and how its decisions stand; every name a link."
+
+[[gate.section]]
+page = "landing"
+id = "live"
+title = "Live"
+holds = "The public mirror's newest commit, when it was made, how many commits it is ahead of the site, and its latest CI run, read by the browser from GitHub, with the mined snapshot as the fallback."
+
+[[gate.section]]
+page = "landing"
+id = "map"
+title = "The map"
+holds = "Every domain with its share and rank, a treemap of where the code is, and a graph of how the domains depend on each other."
+
+[[gate.section]]
+page = "landing"
+id = "activity"
+title = "How it was built"
+holds = "Commits and merges week by week, and each month's work by kind."
+
+[[gate.section]]
+page = "landing"
+id = "governance"
+title = "How it is governed"
+holds = "Every governance rule in a sunburst by origin and class, the latest decisions and the doctrine's pillars."
+
+[[gate.section]]
+page = "landing"
+id = "explore"
+title = "Explore"
+holds = "A card into every part of the site and its files for language models and agents."
+
 [[gate.section]]
 page = "domain"
 id = "what"
@@ -120,6 +188,12 @@ holds = "The architecture decision records that name its applications, with the 
 
 [[gate.section]]
 page = "domain"
+id = "share"
+title = "Share"
+holds = "Its own share card and metadata as a link shows them, and its address, Markdown and JSON, each one click to copy."
+
+[[gate.section]]
+page = "domain"
 id = "related"
 title = "Related"
 holds = "The other domains ranked by the dependencies that cross between them and this one, and the previous and next domain."
@@ -138,6 +212,12 @@ holds = "Modules, lines, test files, commits, LiveViews, GenServers, Mix tasks a
 
 [[gate.section]]
 page = "app"
+id = "explore"
+title = "Explorer"
+holds = "Tabs kept in the address: its neighbourhood with steps and direction, a comparison with any other application and its domain's median, and when it and its peers were worked on."
+
+[[gate.section]]
+page = "app"
 id = "dependencies"
 title = "Dependencies"
 holds = "Its neighbourhood in the dependency graph, a sankey of the domains on either side, and what it depends on and what depends on it, grouped by domain."
@@ -150,6 +230,12 @@ holds = "A ranked bar chart of its domain with the application marked, and every
 
 [[gate.section]]
 page = "app"
+id = "usage"
+title = "Usage"
+holds = "Illustrative usage derived from the umbrella's structure: its dependency line, getting and testing it, reading it as JSON or Markdown; highlighted, in tabs, one click to copy."
+
+[[gate.section]]
+page = "app"
 id = "related"
 title = "Related"
 holds = "The applications built on the same foundations: those sharing at least two of its dependencies, with the shared ones."
@@ -159,6 +245,12 @@ page = "app"
 id = "decisions"
 title = "Decisions"
 holds = "The architecture decision records that name it, with their status."
+
+[[gate.section]]
+page = "app"
+id = "share"
+title = "Share"
+holds = "Its own share card and metadata as a link shows them, and its address, Markdown and JSON, each one click to copy."
 
 [[gate.section]]
 page = "app"

@@ -1,0 +1,176 @@
+{
+ "$comment": "Application prismatic_czech_autocrawler of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_czech_autocrawler/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_czech_autocrawler.md",
+ "name": "prismatic_czech_autocrawler",
+ "domain": "osint",
+ "description": "prismatic_czech_autocrawler is an intelligent, autonomous crawling engine specifically engineered for high-fidelity Open-Source Intelligence (OSINT) data acquisition from Czech business registries.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_osint_sources",
+  "prismatic_storage_core",
+  "prismatic_storage_meilisearch"
+ ],
+ "external_deps": 12,
+ "metrics": {
+  "lib_files": 14,
+  "lib_lines": 8624,
+  "modules": 14,
+  "live_views": 0,
+  "gen_servers": 8,
+  "test_files": 24,
+  "mix_tasks": 0,
+  "bytes": 548001
+ },
+ "activity": {
+  "commits": 47,
+  "first": "2025-12-23",
+  "last": "2026-06-09"
+ },
+ "dependents": [],
+ "domain_name": "OSINT and sources",
+ "detail": {
+  "name": "prismatic_czech_autocrawler",
+  "rank": {
+   "lines": {
+    "platform": 37,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 57,
+    "domain": 10
+   },
+   "tests": {
+    "platform": 35,
+    "domain": 6
+   },
+   "commits": {
+    "platform": 59,
+    "domain": 12
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 17
+  },
+  "share_of_domain": 4,
+  "test_density": 1.71,
+  "domain_test_density": 1.28,
+  "lines_per_module": 616,
+  "layer": 7,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 7.8,
+  "depends_on": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core",
+     "prismatic_storage_meilisearch"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 31,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_perimeter_web",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic",
+     "prismatic_osint_sources",
+     "prismatic_storage_core"
+    ],
+    "score": 43
+   },
+   {
+    "name": "prismatic_czech_courts",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_academy",
+    "domain": "experience",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_storage_core"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_perimeter",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_osint_sources",
+     "prismatic_storage_core"
+    ],
+    "score": 25
+   },
+   {
+    "name": "prismatic_detection_engine",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_osint_sources",
+     "prismatic_storage_core"
+    ],
+    "score": 22
+   }
+  ],
+  "peers": [
+   "prismatic_osint_sources",
+   "prismatic_osint_core",
+   "prismatic_visitor_intelligence",
+   "prismatic_osint_network",
+   "prismatic_crawler",
+   "prismatic_osint_social_media",
+   "prismatic_browser",
+   "prismatic_osint_eu_institutions",
+   "prismatic_property_intelligence",
+   "prismatic_czech_courts",
+   "prismatic_osint_business_financial",
+   "prismatic_crawler_core",
+   "prismatic_osint_czech_legal",
+   "prismatic_isds",
+   "prismatic_browser_orchestrator",
+   "prismatic_re_sources"
+  ],
+  "prev": "prismatic_crawler_core",
+  "next": "prismatic_czech_courts"
+ },
+ "contract": {
+  "what": "prismatic_czech_autocrawler is one of 17 applications in OSINT and sources, with 14 modules in 8,624 lines and 24 test files. By lines it ranks 37 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 31 other applications."
+ }
+}

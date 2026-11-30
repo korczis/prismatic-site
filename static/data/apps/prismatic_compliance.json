@@ -1,0 +1,139 @@
+{
+ "$comment": "Application prismatic_compliance of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_compliance/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_compliance.md",
+ "name": "prismatic_compliance",
+ "domain": "due-diligence",
+ "description": "prismatic_compliance is an automated, declarative compliance assessment and reporting framework within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_ir_pvm"
+ ],
+ "external_deps": 6,
+ "metrics": {
+  "lib_files": 35,
+  "lib_lines": 14420,
+  "modules": 64,
+  "live_views": 0,
+  "gen_servers": 6,
+  "test_files": 51,
+  "mix_tasks": 0,
+  "bytes": 1026171
+ },
+ "activity": {
+  "commits": 61,
+  "first": "2025-12-13",
+  "last": "2026-06-09"
+ },
+ "dependents": [
+  "ai_compliance_audit",
+  "prismatic_perimeter",
+  "prismatic_perimeter_web"
+ ],
+ "domain_name": "Due diligence and compliance",
+ "detail": {
+  "name": "prismatic_compliance",
+  "rank": {
+   "lines": {
+    "platform": 28,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 20,
+    "domain": 2
+   },
+   "tests": {
+    "platform": 19,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 42,
+    "domain": 4
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 7
+  },
+  "share_of_domain": 13.3,
+  "test_density": 0.8,
+  "domain_test_density": 1,
+  "lines_per_module": 225,
+  "layer": 7,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 10.2,
+  "depends_on": [
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter",
+     "prismatic_perimeter_web"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 31,
+   "up": 6
+  },
+  "similar": [
+   {
+    "name": "prismatic_ir_pvm_web",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic",
+     "prismatic_ir_pvm"
+    ],
+    "score": 100
+   },
+   {
+    "name": "prismatic_claude",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_ir_pvm"
+    ],
+    "score": 67
+   }
+  ],
+  "peers": [
+   "prismatic_dd",
+   "prismatic_cer",
+   "prismatic_power_graph",
+   "prismatic_hawkeye",
+   "prismatic_presales",
+   "prismatic_hawkeye_web"
+  ],
+  "prev": "prismatic_cer",
+  "next": "prismatic_dd"
+ },
+ "contract": {
+  "what": "prismatic_compliance is one of 7 applications in Due diligence and compliance, with 64 modules in 14,420 lines and 51 test files. By lines it ranks 28 of 97 on the platform.",
+  "why": "A change here reaches 6 applications that depend on it, 3 of them directly; it relies on 31 others in turn."
+ }
+}

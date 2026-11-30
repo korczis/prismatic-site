@@ -1,0 +1,186 @@
+{
+ "$comment": "Application prismatic_storage of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage.md",
+ "name": "prismatic_storage",
+ "domain": "storage",
+ "description": "prismatic_storage provides a unified, polymorphic abstraction layer for data persistence and retrieval within the Prismatic Platform.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core",
+  "prismatic_storage_core"
+ ],
+ "external_deps": 16,
+ "metrics": {
+  "lib_files": 41,
+  "lib_lines": 26929,
+  "modules": 48,
+  "live_views": 0,
+  "gen_servers": 10,
+  "test_files": 40,
+  "mix_tasks": 2,
+  "bytes": 1386093
+ },
+ "activity": {
+  "commits": 160,
+  "first": "2025-09-16",
+  "last": "2026-07-14"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_cer",
+  "prismatic_crawler",
+  "prismatic_ir_pvm",
+  "prismatic_perimeter_core",
+  "prismatic_presales",
+  "prismatic_property_intelligence",
+  "prismatic_visitor_intelligence"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage",
+  "rank": {
+   "lines": {
+    "platform": 22,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 26,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 23,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 11,
+    "domain": 2
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 51.7,
+  "test_density": 0.83,
+  "domain_test_density": 0.96,
+  "lines_per_module": 561,
+  "layer": 2,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 16,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_crawler",
+     "prismatic_property_intelligence",
+     "prismatic_visitor_intelligence"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_cer",
+     "prismatic_presales"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   },
+   {
+    "id": "perimeter",
+    "name": "Perimeter and security",
+    "apps": [
+     "prismatic_perimeter_core"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 2,
+   "up": 29
+  },
+  "similar": [
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_perimeter",
+    "domain": "perimeter",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 33
+   },
+   {
+    "name": "ai_compliance_audit",
+    "domain": "ai-safety",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 20
+   },
+   {
+    "name": "prismatic",
+    "domain": "platform",
+    "shared": [
+     "prismatic_core",
+     "prismatic_storage_core"
+    ],
+    "score": 10
+   }
+  ],
+  "peers": [
+   "prismatic_storage_core",
+   "prismatic_storage_kuzudb",
+   "prismatic_storage_duckdb",
+   "prismatic_storage_ets",
+   "prismatic_storage_redis",
+   "prismatic_storage_meilisearch",
+   "prismatic_storage_ecto"
+  ],
+  "prev": null,
+  "next": "prismatic_storage_core"
+ },
+ "contract": {
+  "what": "prismatic_storage is one of 8 applications in Storage, with 48 modules in 26,929 lines and 40 test files. By lines it ranks 22 of 97 on the platform.",
+  "why": "A change here reaches 29 applications that depend on it, 8 of them directly; it relies on 2 others in turn."
+ }
+}

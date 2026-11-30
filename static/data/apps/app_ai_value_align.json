@@ -1,0 +1,105 @@
+{
+ "$comment": "Application app_ai_value_align of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/app_ai_value_align/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/app_ai_value_align.md",
+ "name": "app_ai_value_align",
+ "domain": "ai-safety",
+ "description": "Value elicitation, assessment, and integration engine for AI systems within the Prismatic Platform.",
+ "description_from": "README tagline",
+ "umbrella_deps": [
+  "prismatic_ai_alignment_core"
+ ],
+ "external_deps": 4,
+ "metrics": {
+  "lib_files": 10,
+  "lib_lines": 780,
+  "modules": 10,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 5,
+  "mix_tasks": 0,
+  "bytes": 72139
+ },
+ "activity": {
+  "commits": 19,
+  "first": "2026-02-07",
+  "last": "2026-08-30"
+ },
+ "dependents": [
+  "ai_compliance_audit"
+ ],
+ "domain_name": "AI safety and alignment",
+ "detail": {
+  "name": "app_ai_value_align",
+  "rank": {
+   "lines": {
+    "platform": 91,
+    "domain": 10
+   },
+   "modules": {
+    "platform": 71,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 84,
+    "domain": 8
+   },
+   "commits": {
+    "platform": 83,
+    "domain": 6
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 1,
+  "test_density": 0.5,
+  "domain_test_density": 0.62,
+  "lines_per_module": 78,
+  "layer": 2,
+  "layers": 11,
+  "months": 7,
+  "commits_per_month": 2.7,
+  "depends_on": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "prismatic_ai_alignment_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 1
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_safety",
+   "prismatic_ai_alignment_core",
+   "ai_compliance_audit",
+   "app_ai_evo_monitor",
+   "app_ai_metacognitive",
+   "app_ai_transparency",
+   "app_ai_interpretability",
+   "app_ai_safety",
+   "prismatic_resilience"
+  ],
+  "prev": "app_ai_transparency",
+  "next": "prismatic_ai_alignment_core"
+ },
+ "contract": {
+  "what": "app_ai_value_align is one of 10 applications in AI safety and alignment, with 10 modules in 780 lines and 5 test files. By lines it ranks 91 of 97 on the platform.",
+  "why": "A change here reaches 1 application that depend on it, 1 of them directly; it relies on 1 other in turn."
+ }
+}

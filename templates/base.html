@@ -44,6 +44,7 @@
     <div id="main-content" class="relative h-full w-full min-w-0 overflow-y-auto bg-gray-50 dark:bg-gray-900 lg:ml-64">
       <main id="main" tabindex="-1" class="focus:outline-none">
         {%- block content %}{% endblock content %}
+        {%- include "partials/contract.html" %}
       </main>
       {%- include "partials/footer.html" %}
     </div>
@@ -54,6 +55,8 @@
   {%- block viz %}{% endblock viz %}
   <script src="{{ get_url(path='js/site.js', cachebust=true) }}" defer></script>
   <script src="{{ get_url(path='js/components/palette.js', cachebust=true) }}" defer></script>
+  <script src="{{ get_url(path='js/components/copy.js', cachebust=true) }}" defer></script>
+  <script src="{{ get_url(path='js/components/preview.js', cachebust=true) }}" defer></script>
   <script src="{{ get_url(path='js/vendor/alpine.min.js', cachebust=true) }}" defer></script>
 </body>
 </html>

@@ -1,0 +1,121 @@
+{
+ "$comment": "Application prismatic_storage_ets of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage_ets/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage_ets.md",
+ "name": "prismatic_storage_ets",
+ "domain": "storage",
+ "description": "ETS (Erlang Term Storage) in-memory key-value storage backend for distributed caching and real-time data access.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 1,
+ "metrics": {
+  "lib_files": 2,
+  "lib_lines": 1325,
+  "modules": 2,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 6,
+  "mix_tasks": 0,
+  "bytes": 201182
+ },
+ "activity": {
+  "commits": 54,
+  "first": "2025-09-16",
+  "last": "2026-06-09"
+ },
+ "dependents": [
+  "ai_compliance_audit",
+  "prismatic",
+  "prismatic_cer",
+  "prismatic_tracking"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage_ets",
+  "rank": {
+   "lines": {
+    "platform": 83,
+    "domain": 5
+   },
+   "modules": {
+    "platform": 96,
+    "domain": 7
+   },
+   "tests": {
+    "platform": 81,
+    "domain": 6
+   },
+   "commits": {
+    "platform": 51,
+    "domain": 8
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 2.5,
+  "test_density": 3,
+  "domain_test_density": 0.96,
+  "lines_per_module": 663,
+  "layer": 2,
+  "layers": 11,
+  "months": 9,
+  "commits_per_month": 6,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_tracking"
+    ]
+   },
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_cer"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 27
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_storage",
+   "prismatic_storage_core",
+   "prismatic_storage_kuzudb",
+   "prismatic_storage_duckdb",
+   "prismatic_storage_redis",
+   "prismatic_storage_meilisearch",
+   "prismatic_storage_ecto"
+  ],
+  "prev": "prismatic_storage_ecto",
+  "next": "prismatic_storage_kuzudb"
+ },
+ "contract": {
+  "what": "prismatic_storage_ets is one of 8 applications in Storage, with 2 modules in 1,325 lines and 6 test files. By lines it ranks 83 of 97 on the platform.",
+  "why": "A change here reaches 27 applications that depend on it, 4 of them directly; it relies on 1 other in turn."
+ }
+}

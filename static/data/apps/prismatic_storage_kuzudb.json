@@ -1,0 +1,119 @@
+{
+ "$comment": "Application prismatic_storage_kuzudb of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_storage_kuzudb/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_storage_kuzudb.md",
+ "name": "prismatic_storage_kuzudb",
+ "domain": "storage",
+ "description": "KuzuDB graph database storage integration for relationship mapping, knowledge graphs, and graph analytics.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_storage_core"
+ ],
+ "external_deps": 5,
+ "metrics": {
+  "lib_files": 15,
+  "lib_lines": 6642,
+  "modules": 15,
+  "live_views": 0,
+  "gen_servers": 1,
+  "test_files": 11,
+  "mix_tasks": 3,
+  "bytes": 8275257
+ },
+ "activity": {
+  "commits": 173,
+  "first": "2025-09-16",
+  "last": "2026-07-11"
+ },
+ "dependents": [
+  "prismatic",
+  "prismatic_osint_sources",
+  "prismatic_power_graph"
+ ],
+ "domain_name": "Storage",
+ "detail": {
+  "name": "prismatic_storage_kuzudb",
+  "rank": {
+   "lines": {
+    "platform": 45,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 54,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 63,
+    "domain": 4
+   },
+   "commits": {
+    "platform": 10,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 8
+  },
+  "share_of_domain": 12.8,
+  "test_density": 0.73,
+  "domain_test_density": 0.96,
+  "lines_per_module": 443,
+  "layer": 2,
+  "layers": 11,
+  "months": 10,
+  "commits_per_month": 17.3,
+  "depends_on": [
+   {
+    "id": "storage",
+    "name": "Storage",
+    "apps": [
+     "prismatic_storage_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_power_graph"
+    ]
+   },
+   {
+    "id": "osint",
+    "name": "OSINT and sources",
+    "apps": [
+     "prismatic_osint_sources"
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 35
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_storage",
+   "prismatic_storage_core",
+   "prismatic_storage_duckdb",
+   "prismatic_storage_ets",
+   "prismatic_storage_redis",
+   "prismatic_storage_meilisearch",
+   "prismatic_storage_ecto"
+  ],
+  "prev": "prismatic_storage_ets",
+  "next": "prismatic_storage_meilisearch"
+ },
+ "contract": {
+  "what": "prismatic_storage_kuzudb is one of 8 applications in Storage, with 15 modules in 6,642 lines and 11 test files. By lines it ranks 45 of 97 on the platform.",
+  "why": "A change here reaches 35 applications that depend on it, 3 of them directly; it relies on 1 other in turn."
+ }
+}

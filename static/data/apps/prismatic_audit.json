@@ -1,0 +1,101 @@
+{
+ "$comment": "Application prismatic_audit of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_audit/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_audit.md",
+ "name": "prismatic_audit",
+ "domain": "perimeter",
+ "description": "prismatic_audit serves as a robust, immutable audit trail and versioning system for the Prismatic Platform, providing comprehensive capabilities for tracking and verifying all modifications to monitored entities.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic_core"
+ ],
+ "external_deps": 3,
+ "metrics": {
+  "lib_files": 4,
+  "lib_lines": 879,
+  "modules": 4,
+  "live_views": 0,
+  "gen_servers": 0,
+  "test_files": 5,
+  "mix_tasks": 0,
+  "bytes": 112433
+ },
+ "activity": {
+  "commits": 34,
+  "first": "2025-12-15",
+  "last": "2026-06-09"
+ },
+ "dependents": [
+  "ai_compliance_audit"
+ ],
+ "domain_name": "Perimeter and security",
+ "detail": {
+  "name": "prismatic_audit",
+  "rank": {
+   "lines": {
+    "platform": 88,
+    "domain": 6
+   },
+   "modules": {
+    "platform": 91,
+    "domain": 6
+   },
+   "tests": {
+    "platform": 84,
+    "domain": 5
+   },
+   "commits": {
+    "platform": 67,
+    "domain": 5
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 6
+  },
+  "share_of_domain": 0.9,
+  "test_density": 1.25,
+  "domain_test_density": 0.85,
+  "lines_per_module": 220,
+  "layer": 2,
+  "layers": 11,
+  "months": 6,
+  "commits_per_month": 5.7,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic_core"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "ai-safety",
+    "name": "AI safety and alignment",
+    "apps": [
+     "ai_compliance_audit"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 1,
+   "up": 1
+  },
+  "similar": [],
+  "peers": [
+   "prismatic_perimeter_web",
+   "prismatic_perimeter",
+   "prismatic_quantum_security",
+   "prismatic_perimeter_core",
+   "prismatic_auth"
+  ],
+  "prev": null,
+  "next": "prismatic_auth"
+ },
+ "contract": {
+  "what": "prismatic_audit is one of 6 applications in Perimeter and security, with 4 modules in 879 lines and 5 test files. By lines it ranks 88 of 97 on the platform.",
+  "why": "A change here reaches 1 application that depend on it, 1 of them directly; it relies on 1 other in turn."
+ }
+}

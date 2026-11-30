@@ -1,0 +1,170 @@
+{
+ "$comment": "Application prismatic_claude of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_claude/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_claude.md",
+ "name": "prismatic_claude",
+ "domain": "agents",
+ "description": "prismatic_claude is the dedicated module for integrating Claude AI models into the Prismatic Platform, providing advanced session context management, AIAD (AI-Assisted Development) ecosystem coordination, and robust analytical capabilities.",
+ "description_from": "README abstract",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_core",
+  "prismatic_ir_pvm"
+ ],
+ "external_deps": 9,
+ "metrics": {
+  "lib_files": 154,
+  "lib_lines": 76992,
+  "modules": 161,
+  "live_views": 0,
+  "gen_servers": 38,
+  "test_files": 232,
+  "mix_tasks": 16,
+  "bytes": 4631951
+ },
+ "activity": {
+  "commits": 286,
+  "first": "2025-10-31",
+  "last": "2026-07-14"
+ },
+ "dependents": [
+  "prismatic_web"
+ ],
+ "domain_name": "Agents and models",
+ "detail": {
+  "name": "prismatic_claude",
+  "rank": {
+   "lines": {
+    "platform": 5,
+    "domain": 1
+   },
+   "modules": {
+    "platform": 7,
+    "domain": 1
+   },
+   "tests": {
+    "platform": 6,
+    "domain": 1
+   },
+   "commits": {
+    "platform": 3,
+    "domain": 1
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 37.4,
+  "test_density": 1.44,
+  "domain_test_density": 1,
+  "lines_per_module": 478,
+  "layer": 7,
+  "layers": 11,
+  "months": 8,
+  "commits_per_month": 35.8,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "ir-pvm",
+    "name": "IR and process VM",
+    "apps": [
+     "prismatic_ir_pvm"
+    ]
+   }
+  ],
+  "used_by": [
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_web"
+    ]
+   }
+  ],
+  "reach": {
+   "down": 31,
+   "up": 3
+  },
+  "similar": [
+   {
+    "name": "prismatic_compliance",
+    "domain": "due-diligence",
+    "shared": [
+     "prismatic",
+     "prismatic_ir_pvm"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_ir_pvm_web",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic",
+     "prismatic_ir_pvm"
+    ],
+    "score": 67
+   },
+   {
+    "name": "prismatic_visitor_intelligence",
+    "domain": "osint",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 50
+   },
+   {
+    "name": "prismatic_agents",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 29
+   },
+   {
+    "name": "prismatic_api",
+    "domain": "platform",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 22
+   }
+  ],
+  "peers": [
+   "prismatic_mcp",
+   "prismatic_agents",
+   "prismatic_transcendence",
+   "prismatic_blackboard",
+   "prismatic_hydra",
+   "prismatic_ollama",
+   "prismatic_audio",
+   "prismatic_conversations",
+   "prismatic_embodiment"
+  ],
+  "prev": "prismatic_blackboard",
+  "next": "prismatic_conversations"
+ },
+ "contract": {
+  "what": "prismatic_claude is one of 10 applications in Agents and models, with 161 modules in 76,992 lines and 232 test files. By lines it ranks 5 of 97 on the platform.",
+  "why": "A change here reaches 3 applications that depend on it, 1 of them directly; it relies on 31 others in turn."
+ }
+}

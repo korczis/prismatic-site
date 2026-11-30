@@ -1,0 +1,191 @@
+{
+ "$comment": "Application prismatic_api of Prismatic, mined at commit 3d827cc863.",
+ "page": "https://korczis.github.io/prismatic-site/apps/prismatic_api/",
+ "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_api.md",
+ "name": "prismatic_api",
+ "domain": "platform",
+ "description": "Auto-introspecting REST API gateway -- discovers all Prismatic facade modules and exposes them as OpenAPI 3.0 endpoints with zero manual configuration.",
+ "description_from": "README tagline",
+ "umbrella_deps": [
+  "prismatic",
+  "prismatic_academy",
+  "prismatic_core",
+  "prismatic_dd",
+  "prismatic_labs",
+  "prismatic_mcp",
+  "prismatic_monte_carlo",
+  "prismatic_web"
+ ],
+ "external_deps": 11,
+ "metrics": {
+  "lib_files": 109,
+  "lib_lines": 43135,
+  "modules": 133,
+  "live_views": 0,
+  "gen_servers": 29,
+  "test_files": 135,
+  "mix_tasks": 2,
+  "bytes": 3084430
+ },
+ "activity": {
+  "commits": 155,
+  "first": "2026-01-31",
+  "last": "2026-10-21"
+ },
+ "dependents": [],
+ "domain_name": "Platform core",
+ "detail": {
+  "name": "prismatic_api",
+  "rank": {
+   "lines": {
+    "platform": 11,
+    "domain": 3
+   },
+   "modules": {
+    "platform": 8,
+    "domain": 3
+   },
+   "tests": {
+    "platform": 10,
+    "domain": 3
+   },
+   "commits": {
+    "platform": 13,
+    "domain": 3
+   }
+  },
+  "of": {
+   "platform": 97,
+   "domain": 10
+  },
+  "share_of_domain": 3.8,
+  "test_density": 1.02,
+  "domain_test_density": 0.64,
+  "lines_per_module": 324,
+  "layer": 11,
+  "layers": 11,
+  "months": 9,
+  "commits_per_month": 17.2,
+  "depends_on": [
+   {
+    "id": "platform",
+    "name": "Platform core",
+    "apps": [
+     "prismatic",
+     "prismatic_core"
+    ]
+   },
+   {
+    "id": "experience",
+    "name": "Web and learning",
+    "apps": [
+     "prismatic_academy",
+     "prismatic_labs",
+     "prismatic_web"
+    ]
+   },
+   {
+    "id": "agents",
+    "name": "Agents and models",
+    "apps": [
+     "prismatic_mcp"
+    ]
+   },
+   {
+    "id": "due-diligence",
+    "name": "Due diligence and compliance",
+    "apps": [
+     "prismatic_dd"
+    ]
+   },
+   {
+    "id": "reasoning",
+    "name": "Intelligence and reasoning",
+    "apps": [
+     "prismatic_monte_carlo"
+    ]
+   }
+  ],
+  "used_by": [],
+  "reach": {
+   "down": 58,
+   "up": 0
+  },
+  "similar": [
+   {
+    "name": "prismatic_intelligence_fusion",
+    "domain": "reasoning",
+    "shared": [
+     "prismatic",
+     "prismatic_academy",
+     "prismatic_core",
+     "prismatic_dd"
+    ],
+    "score": 40
+   },
+   {
+    "name": "prismatic_agents",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_core",
+     "prismatic_mcp"
+    ],
+    "score": 33
+   },
+   {
+    "name": "prismatic_claude",
+    "domain": "agents",
+    "shared": [
+     "prismatic",
+     "prismatic_core"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic_crawler",
+    "domain": "osint",
+    "shared": [
+     "prismatic_core",
+     "prismatic_web"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic_ir_pvm",
+    "domain": "ir-pvm",
+    "shared": [
+     "prismatic_core",
+     "prismatic_mcp"
+    ],
+    "score": 22
+   },
+   {
+    "name": "prismatic_meta_registry",
+    "domain": "platform",
+    "shared": [
+     "prismatic_academy",
+     "prismatic_dd"
+    ],
+    "score": 22
+   }
+  ],
+  "peers": [
+   "prismatic",
+   "prismatic_core",
+   "prismatic_telemetry",
+   "prismatic_health",
+   "prismatic_kernel",
+   "prismatic_tracking",
+   "prismatic_supervisor",
+   "prismatic_system",
+   "prismatic_meta_registry"
+  ],
+  "prev": "prismatic",
+  "next": "prismatic_core"
+ },
+ "contract": {
+  "what": "prismatic_api is one of 10 applications in Platform core, with 133 modules in 43,135 lines and 135 test files. By lines it ranks 11 of 97 on the platform.",
+  "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 58 other applications."
+ }
+}
