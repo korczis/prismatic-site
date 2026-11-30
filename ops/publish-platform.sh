@@ -43,6 +43,9 @@ for f in "$CONF/nda-denylist.txt" "$CONF/secrets.txt" "$CONF/mailmap"; do
 done
 
 # Paths that never leave the private repository, at any point of history (filter-repo paths file).
+# Every .claude/ tree is an allowlist: only the definitions (skills, agents, rules, commands, modules,
+# settings.json) are public; session notes, reports, investigations, archives and todos of agents
+# name the subjects they worked on, many of them in no denylist.
 PRIVATE_PATHS=$(cat <<'EOF'
 cases/
 garden/
@@ -56,8 +59,15 @@ regex:(^|/)dd[-_]cases/
 docs/dd/CASE_INVENTORY.md
 docs/dd/CASE_MIGRATION_REPORT.md
 .emergency_backups/
-.claude/session-context/
-.claude/memory/
+regex:(^|/)\.claude/(?!(skills|agents|rules|commands|modules)/|settings\.json$)
+apps/prismatic_dd/priv/data/
+apps/prismatic_presales/data/
+regex:(^|/)priv/content/(dd/)?cases/
+sites/promo/content/dd/cases/
+docs/reports/
+docs/sales/
+docs/personas/
+docs/executive/
 .zed/extensions/prismatic-mcp/target/
 .envrc
 .envrc.local

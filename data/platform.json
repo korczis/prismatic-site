@@ -2,8 +2,8 @@
   "$schema": "./platform.schema.json",
   "source": {
     "ref": "main",
-    "commit": "87dd401a4d03bb3ad5f7b28c0d6a6cb0e16c4a05",
-    "short": "87dd401a4d",
+    "commit": "3d827cc863b20748a95c4c3fa0eb8317317d0f88",
+    "short": "3d827cc863",
     "date": "2026-10-22T09:32:40+02:00",
     "repository": "prismatic-platform",
     "public": "https://github.com/korczis/prismatic-platform"
@@ -13,7 +13,7 @@
     "modules": 7597,
     "lib_lines": 2967664,
     "lib_files": 6590,
-    "test_files": 7452,
+    "test_files": 7449,
     "live_views": 493,
     "gen_servers": 1230,
     "mix_tasks": 532,
@@ -24,10 +24,10 @@
     "workflows": 7,
     "claude_skills": 64,
     "claude_agents": 21,
-    "commits": 6267,
-    "merges": 276,
+    "commits": 5995,
+    "merges": 265,
     "umbrella_edges": 251,
-    "files": 47737
+    "files": 41899
   },
   "domains": [
     {
@@ -243,7 +243,7 @@
         "gen_servers": 0,
         "test_files": 7,
         "mix_tasks": 0,
-        "bytes": 291856
+        "bytes": 291472
       },
       "activity": {
         "commits": 24,
@@ -269,7 +269,7 @@
         "gen_servers": 0,
         "test_files": 9,
         "mix_tasks": 0,
-        "bytes": 149694
+        "bytes": 149310
       },
       "activity": {
         "commits": 18,
@@ -298,10 +298,10 @@
         "gen_servers": 0,
         "test_files": 8,
         "mix_tasks": 0,
-        "bytes": 94521
+        "bytes": 94137
       },
       "activity": {
-        "commits": 19,
+        "commits": 18,
         "first": "2026-02-07",
         "last": "2026-08-30"
       },
@@ -324,10 +324,10 @@
         "gen_servers": 0,
         "test_files": 8,
         "mix_tasks": 0,
-        "bytes": 138147
+        "bytes": 137762
       },
       "activity": {
-        "commits": 22,
+        "commits": 21,
         "first": "2026-02-07",
         "last": "2026-08-30"
       },
@@ -350,10 +350,10 @@
         "gen_servers": 0,
         "test_files": 9,
         "mix_tasks": 0,
-        "bytes": 104416
+        "bytes": 104032
       },
       "activity": {
-        "commits": 22,
+        "commits": 19,
         "first": "2026-02-07",
         "last": "2026-08-30"
       },
@@ -378,10 +378,10 @@
         "gen_servers": 0,
         "test_files": 8,
         "mix_tasks": 0,
-        "bytes": 120192
+        "bytes": 119808
       },
       "activity": {
-        "commits": 25,
+        "commits": 21,
         "first": "2026-02-07",
         "last": "2026-08-30"
       },
@@ -406,10 +406,10 @@
         "gen_servers": 0,
         "test_files": 5,
         "mix_tasks": 0,
-        "bytes": 72522
+        "bytes": 72139
       },
       "activity": {
-        "commits": 20,
+        "commits": 19,
         "first": "2026-02-07",
         "last": "2026-08-30"
       },
@@ -436,10 +436,10 @@
         "gen_servers": 10,
         "test_files": 25,
         "mix_tasks": 0,
-        "bytes": 517365
+        "bytes": 516980
       },
       "activity": {
-        "commits": 47,
+        "commits": 46,
         "first": "2026-02-11",
         "last": "2026-08-29"
       },
@@ -482,10 +482,10 @@
         "gen_servers": 491,
         "test_files": 1388,
         "mix_tasks": 348,
-        "bytes": 129814865
+        "bytes": 129533511
       },
       "activity": {
-        "commits": 1616,
+        "commits": 1605,
         "first": "2025-09-16",
         "last": "2026-10-22"
       },
@@ -595,10 +595,10 @@
         "gen_servers": 33,
         "test_files": 41,
         "mix_tasks": 5,
-        "bytes": 1852796
+        "bytes": 1852412
       },
       "activity": {
-        "commits": 192,
+        "commits": 191,
         "first": "2025-10-01",
         "last": "2026-10-20"
       },
@@ -624,10 +624,10 @@
         "gen_servers": 6,
         "test_files": 2,
         "mix_tasks": 0,
-        "bytes": 283799
+        "bytes": 283415
       },
       "activity": {
-        "commits": 27,
+        "commits": 26,
         "first": "2026-02-07",
         "last": "2026-08-30"
       },
@@ -659,10 +659,10 @@
         "gen_servers": 4,
         "test_files": 7,
         "mix_tasks": 0,
-        "bytes": 1550616
+        "bytes": 1549894
       },
       "activity": {
-        "commits": 55,
+        "commits": 54,
         "first": "2026-01-27",
         "last": "2026-08-30"
       },
@@ -694,10 +694,10 @@
         "gen_servers": 29,
         "test_files": 135,
         "mix_tasks": 2,
-        "bytes": 3085491
+        "bytes": 3084430
       },
       "activity": {
-        "commits": 167,
+        "commits": 155,
         "first": "2026-01-31",
         "last": "2026-10-21"
       },
@@ -720,10 +720,10 @@
         "gen_servers": 3,
         "test_files": 17,
         "mix_tasks": 0,
-        "bytes": 196941
+        "bytes": 196557
       },
       "activity": {
-        "commits": 61,
+        "commits": 60,
         "first": "2025-10-12",
         "last": "2026-06-09"
       },
@@ -777,10 +777,10 @@
         "gen_servers": 1,
         "test_files": 10,
         "mix_tasks": 0,
-        "bytes": 109206
+        "bytes": 108484
       },
       "activity": {
-        "commits": 39,
+        "commits": 38,
         "first": "2025-12-15",
         "last": "2026-06-09"
       },
@@ -806,10 +806,10 @@
         "gen_servers": 10,
         "test_files": 147,
         "mix_tasks": 1,
-        "bytes": 4461329
+        "bytes": 4460944
       },
       "activity": {
-        "commits": 97,
+        "commits": 96,
         "first": "2025-12-20",
         "last": "2026-06-09"
       },
@@ -836,10 +836,10 @@
         "gen_servers": 6,
         "test_files": 27,
         "mix_tasks": 0,
-        "bytes": 703348
+        "bytes": 702964
       },
       "activity": {
-        "commits": 98,
+        "commits": 93,
         "first": "2025-11-16",
         "last": "2026-07-26"
       },
@@ -866,10 +866,10 @@
         "gen_servers": 4,
         "test_files": 19,
         "mix_tasks": 1,
-        "bytes": 232322
+        "bytes": 231938
       },
       "activity": {
-        "commits": 125,
+        "commits": 85,
         "first": "2025-10-01",
         "last": "2026-10-20"
       },
@@ -930,10 +930,10 @@
         "gen_servers": 6,
         "test_files": 68,
         "mix_tasks": 12,
-        "bytes": 2719947
+        "bytes": 2654628
       },
       "activity": {
-        "commits": 195,
+        "commits": 194,
         "first": "2025-12-01",
         "last": "2026-10-22"
       },
@@ -960,10 +960,10 @@
         "gen_servers": 38,
         "test_files": 232,
         "mix_tasks": 16,
-        "bytes": 4638287
+        "bytes": 4631951
       },
       "activity": {
-        "commits": 289,
+        "commits": 286,
         "first": "2025-10-31",
         "last": "2026-07-14"
       },
@@ -989,10 +989,10 @@
         "gen_servers": 6,
         "test_files": 51,
         "mix_tasks": 0,
-        "bytes": 1026893
+        "bytes": 1026171
       },
       "activity": {
-        "commits": 64,
+        "commits": 61,
         "first": "2025-12-13",
         "last": "2026-06-09"
       },
@@ -1041,10 +1041,10 @@
         "gen_servers": 27,
         "test_files": 220,
         "mix_tasks": 6,
-        "bytes": 4716557
+        "bytes": 4372168
       },
       "activity": {
-        "commits": 251,
+        "commits": 248,
         "first": "2025-10-03",
         "last": "2026-10-21"
       },
@@ -1135,10 +1135,10 @@
         "gen_servers": 1,
         "test_files": 15,
         "mix_tasks": 0,
-        "bytes": 183323
+        "bytes": 182939
       },
       "activity": {
-        "commits": 54,
+        "commits": 48,
         "first": "2025-11-16",
         "last": "2026-06-09"
       },
@@ -1159,10 +1159,10 @@
         "gen_servers": 8,
         "test_files": 40,
         "mix_tasks": 0,
-        "bytes": 593517
+        "bytes": 579063
       },
       "activity": {
-        "commits": 109,
+        "commits": 96,
         "first": "2025-11-24",
         "last": "2026-07-26"
       },
@@ -1251,10 +1251,10 @@
         "gen_servers": 8,
         "test_files": 182,
         "mix_tasks": 7,
-        "bytes": 3113595
+        "bytes": 3110686
       },
       "activity": {
-        "commits": 196,
+        "commits": 159,
         "first": "2026-02-06",
         "last": "2026-10-20"
       },
@@ -1281,10 +1281,10 @@
         "gen_servers": 2,
         "test_files": 29,
         "mix_tasks": 0,
-        "bytes": 701744
+        "bytes": 701360
       },
       "activity": {
-        "commits": 70,
+        "commits": 63,
         "first": "2026-01-27",
         "last": "2026-07-26"
       },
@@ -1313,10 +1313,10 @@
         "gen_servers": 0,
         "test_files": 15,
         "mix_tasks": 0,
-        "bytes": 641748
+        "bytes": 627138
       },
       "activity": {
-        "commits": 79,
+        "commits": 76,
         "first": "2025-11-16",
         "last": "2026-10-08"
       },
@@ -1369,7 +1369,7 @@
         "bytes": 46614
       },
       "activity": {
-        "commits": 27,
+        "commits": 26,
         "first": "2026-01-30",
         "last": "2026-08-29"
       },
@@ -1390,7 +1390,7 @@
         "gen_servers": 2,
         "test_files": 17,
         "mix_tasks": 2,
-        "bytes": 127983
+        "bytes": 127599
       },
       "activity": {
         "commits": 9,
@@ -1416,10 +1416,10 @@
         "gen_servers": 2,
         "test_files": 16,
         "mix_tasks": 5,
-        "bytes": 240495
+        "bytes": 240110
       },
       "activity": {
-        "commits": 68,
+        "commits": 66,
         "first": "2025-12-28",
         "last": "2026-08-30"
       },
@@ -1445,10 +1445,10 @@
         "gen_servers": 0,
         "test_files": 13,
         "mix_tasks": 0,
-        "bytes": 93877
+        "bytes": 93492
       },
       "activity": {
-        "commits": 40,
+        "commits": 39,
         "first": "2025-12-28",
         "last": "2026-08-29"
       },
@@ -1501,10 +1501,10 @@
         "gen_servers": 4,
         "test_files": 11,
         "mix_tasks": 0,
-        "bytes": 168888
+        "bytes": 168504
       },
       "activity": {
-        "commits": 35,
+        "commits": 23,
         "first": "2026-02-18",
         "last": "2026-06-07"
       },
@@ -1525,10 +1525,10 @@
         "gen_servers": 4,
         "test_files": 12,
         "mix_tasks": 0,
-        "bytes": 212984
+        "bytes": 212600
       },
       "activity": {
-        "commits": 18,
+        "commits": 15,
         "first": "2026-03-28",
         "last": "2026-07-26"
       },
@@ -1587,10 +1587,10 @@
         "gen_servers": 48,
         "test_files": 277,
         "mix_tasks": 9,
-        "bytes": 5784602
+        "bytes": 5427066
       },
       "activity": {
-        "commits": 248,
+        "commits": 246,
         "first": "2025-11-14",
         "last": "2026-10-20"
       },
@@ -1619,10 +1619,10 @@
         "gen_servers": 0,
         "test_files": 15,
         "mix_tasks": 0,
-        "bytes": 218402
+        "bytes": 218018
       },
       "activity": {
-        "commits": 59,
+        "commits": 57,
         "first": "2025-11-14",
         "last": "2026-08-29"
       },
@@ -1643,10 +1643,10 @@
         "gen_servers": 0,
         "test_files": 5,
         "mix_tasks": 0,
-        "bytes": 98699
+        "bytes": 98315
       },
       "activity": {
-        "commits": 15,
+        "commits": 14,
         "first": "2026-03-07",
         "last": "2026-06-07"
       },
@@ -1697,10 +1697,10 @@
         "gen_servers": 14,
         "test_files": 27,
         "mix_tasks": 6,
-        "bytes": 512127
+        "bytes": 511405
       },
       "activity": {
-        "commits": 109,
+        "commits": 106,
         "first": "2025-10-06",
         "last": "2026-10-21"
       },
@@ -1729,10 +1729,10 @@
         "gen_servers": 4,
         "test_files": 17,
         "mix_tasks": 0,
-        "bytes": 352294
+        "bytes": 351910
       },
       "activity": {
-        "commits": 61,
+        "commits": 60,
         "first": "2026-01-27",
         "last": "2026-06-07"
       },
@@ -1757,10 +1757,10 @@
         "gen_servers": 0,
         "test_files": 6,
         "mix_tasks": 0,
-        "bytes": 89642
+        "bytes": 89258
       },
       "activity": {
-        "commits": 103,
+        "commits": 58,
         "first": "2025-12-20",
         "last": "2026-06-07"
       },
@@ -1783,10 +1783,10 @@
         "gen_servers": 1,
         "test_files": 25,
         "mix_tasks": 0,
-        "bytes": 1036492
+        "bytes": 1036108
       },
       "activity": {
-        "commits": 78,
+        "commits": 67,
         "first": "2025-11-17",
         "last": "2026-06-09"
       },
@@ -1845,10 +1845,10 @@
         "gen_servers": 38,
         "test_files": 106,
         "mix_tasks": 8,
-        "bytes": 3154861
+        "bytes": 3154477
       },
       "activity": {
-        "commits": 252,
+        "commits": 251,
         "first": "2025-10-08",
         "last": "2026-10-21"
       },
@@ -1905,10 +1905,10 @@
         "gen_servers": 1,
         "test_files": 498,
         "mix_tasks": 1,
-        "bytes": 5765155
+        "bytes": 5764770
       },
       "activity": {
-        "commits": 68,
+        "commits": 67,
         "first": "2025-12-18",
         "last": "2026-06-09"
       },
@@ -1934,10 +1934,10 @@
         "gen_servers": 16,
         "test_files": 34,
         "mix_tasks": 2,
-        "bytes": 7425333
+        "bytes": 7411896
       },
       "activity": {
-        "commits": 58,
+        "commits": 55,
         "first": "2026-01-26",
         "last": "2026-06-09"
       },
@@ -1960,10 +1960,10 @@
         "gen_servers": 3,
         "test_files": 51,
         "mix_tasks": 0,
-        "bytes": 1847116
+        "bytes": 1842822
       },
       "activity": {
-        "commits": 91,
+        "commits": 72,
         "first": "2025-12-17",
         "last": "2026-07-26"
       },
@@ -1988,10 +1988,10 @@
         "gen_servers": 4,
         "test_files": 12,
         "mix_tasks": 0,
-        "bytes": 201112
+        "bytes": 200728
       },
       "activity": {
-        "commits": 28,
+        "commits": 25,
         "first": "2026-02-18",
         "last": "2026-06-07"
       },
@@ -2014,10 +2014,10 @@
         "gen_servers": 3,
         "test_files": 12,
         "mix_tasks": 0,
-        "bytes": 178841
+        "bytes": 178457
       },
       "activity": {
-        "commits": 43,
+        "commits": 30,
         "first": "2026-02-01",
         "last": "2026-10-09"
       },
@@ -2044,10 +2044,10 @@
         "gen_servers": 0,
         "test_files": 10,
         "mix_tasks": 0,
-        "bytes": 169029
+        "bytes": 168307
       },
       "activity": {
-        "commits": 44,
+        "commits": 41,
         "first": "2025-11-16",
         "last": "2026-10-08"
       },
@@ -2073,10 +2073,10 @@
         "gen_servers": 12,
         "test_files": 65,
         "mix_tasks": 6,
-        "bytes": 1836219
+        "bytes": 1835835
       },
       "activity": {
-        "commits": 221,
+        "commits": 146,
         "first": "2025-11-16",
         "last": "2026-10-21"
       },
@@ -2117,10 +2117,10 @@
         "gen_servers": 0,
         "test_files": 16,
         "mix_tasks": 0,
-        "bytes": 212531
+        "bytes": 211809
       },
       "activity": {
-        "commits": 52,
+        "commits": 51,
         "first": "2025-11-16",
         "last": "2026-10-22"
       },
@@ -2206,10 +2206,10 @@
         "gen_servers": 1,
         "test_files": 23,
         "mix_tasks": 0,
-        "bytes": 499500
+        "bytes": 498778
       },
       "activity": {
-        "commits": 33,
+        "commits": 30,
         "first": "2025-11-16",
         "last": "2026-10-09"
       },
@@ -2240,10 +2240,10 @@
         "gen_servers": 6,
         "test_files": 382,
         "mix_tasks": 8,
-        "bytes": 6095482
+        "bytes": 5965682
       },
       "activity": {
-        "commits": 260,
+        "commits": 254,
         "first": "2025-11-16",
         "last": "2026-10-22"
       },
@@ -2280,10 +2280,10 @@
         "gen_servers": 2,
         "test_files": 4,
         "mix_tasks": 0,
-        "bytes": 105337
+        "bytes": 104952
       },
       "activity": {
-        "commits": 24,
+        "commits": 23,
         "first": "2026-02-26",
         "last": "2026-06-07"
       },
@@ -2313,10 +2313,10 @@
         "gen_servers": 32,
         "test_files": 82,
         "mix_tasks": 0,
-        "bytes": 2710770
+        "bytes": 2710386
       },
       "activity": {
-        "commits": 148,
+        "commits": 143,
         "first": "2025-12-28",
         "last": "2026-10-22"
       },
@@ -2344,10 +2344,10 @@
         "gen_servers": 5,
         "test_files": 17,
         "mix_tasks": 0,
-        "bytes": 347542
+        "bytes": 346820
       },
       "activity": {
-        "commits": 53,
+        "commits": 50,
         "first": "2025-12-26",
         "last": "2026-07-14"
       },
@@ -2378,10 +2378,10 @@
         "gen_servers": 30,
         "test_files": 89,
         "mix_tasks": 0,
-        "bytes": 2901235
+        "bytes": 2900851
       },
       "activity": {
-        "commits": 77,
+        "commits": 76,
         "first": "2026-01-31",
         "last": "2026-10-21"
       },
@@ -2408,10 +2408,10 @@
         "gen_servers": 5,
         "test_files": 5,
         "mix_tasks": 0,
-        "bytes": 259642
+        "bytes": 259257
       },
       "activity": {
-        "commits": 36,
+        "commits": 34,
         "first": "2026-02-17",
         "last": "2026-06-07"
       },
@@ -2440,10 +2440,10 @@
         "gen_servers": 4,
         "test_files": 12,
         "mix_tasks": 0,
-        "bytes": 156855
+        "bytes": 156797
       },
       "activity": {
-        "commits": 35,
+        "commits": 34,
         "first": "2025-12-13",
         "last": "2026-06-09"
       },
@@ -2632,10 +2632,10 @@
         "gen_servers": 41,
         "test_files": 68,
         "mix_tasks": 3,
-        "bytes": 2631624
+        "bytes": 2630902
       },
       "activity": {
-        "commits": 165,
+        "commits": 150,
         "first": "2025-12-23",
         "last": "2026-10-21"
       },
@@ -2690,10 +2690,10 @@
         "gen_servers": 10,
         "test_files": 40,
         "mix_tasks": 2,
-        "bytes": 1396371
+        "bytes": 1386093
       },
       "activity": {
-        "commits": 161,
+        "commits": 160,
         "first": "2025-09-16",
         "last": "2026-07-14"
       },
@@ -2723,10 +2723,10 @@
         "gen_servers": 1,
         "test_files": 29,
         "mix_tasks": 0,
-        "bytes": 926103
+        "bytes": 925719
       },
       "activity": {
-        "commits": 144,
+        "commits": 117,
         "first": "2025-09-16",
         "last": "2026-10-08"
       },
@@ -2773,10 +2773,10 @@
         "gen_servers": 1,
         "test_files": 15,
         "mix_tasks": 4,
-        "bytes": 268976
+        "bytes": 259408
       },
       "activity": {
-        "commits": 85,
+        "commits": 72,
         "first": "2025-11-23",
         "last": "2026-10-21"
       },
@@ -2802,10 +2802,10 @@
         "gen_servers": 0,
         "test_files": 5,
         "mix_tasks": 0,
-        "bytes": 89708
+        "bytes": 82943
       },
       "activity": {
-        "commits": 86,
+        "commits": 69,
         "first": "2025-09-16",
         "last": "2026-07-26"
       },
@@ -2834,10 +2834,10 @@
         "gen_servers": 0,
         "test_files": 6,
         "mix_tasks": 0,
-        "bytes": 212697
+        "bytes": 201182
       },
       "activity": {
-        "commits": 56,
+        "commits": 54,
         "first": "2025-09-16",
         "last": "2026-06-09"
       },
@@ -2865,10 +2865,10 @@
         "gen_servers": 1,
         "test_files": 11,
         "mix_tasks": 3,
-        "bytes": 8275641
+        "bytes": 8275257
       },
       "activity": {
-        "commits": 196,
+        "commits": 173,
         "first": "2025-09-16",
         "last": "2026-07-11"
       },
@@ -2895,10 +2895,10 @@
         "gen_servers": 0,
         "test_files": 8,
         "mix_tasks": 0,
-        "bytes": 221666
+        "bytes": 221282
       },
       "activity": {
-        "commits": 110,
+        "commits": 74,
         "first": "2025-09-16",
         "last": "2026-06-09"
       },
@@ -2925,10 +2925,10 @@
         "gen_servers": 1,
         "test_files": 5,
         "mix_tasks": 0,
-        "bytes": 113322
+        "bytes": 112938
       },
       "activity": {
-        "commits": 76,
+        "commits": 67,
         "first": "2025-09-16",
         "last": "2026-07-11"
       },
@@ -2954,10 +2954,10 @@
         "gen_servers": 4,
         "test_files": 10,
         "mix_tasks": 1,
-        "bytes": 204181
+        "bytes": 203459
       },
       "activity": {
-        "commits": 34,
+        "commits": 33,
         "first": "2026-02-09",
         "last": "2026-06-07"
       },
@@ -2982,10 +2982,10 @@
         "gen_servers": 5,
         "test_files": 10,
         "mix_tasks": 0,
-        "bytes": 285018
+        "bytes": 283957
       },
       "activity": {
-        "commits": 47,
+        "commits": 45,
         "first": "2026-02-23",
         "last": "2026-10-20"
       },
@@ -3009,10 +3009,10 @@
         "gen_servers": 14,
         "test_files": 14,
         "mix_tasks": 1,
-        "bytes": 573681
+        "bytes": 573297
       },
       "activity": {
-        "commits": 84,
+        "commits": 82,
         "first": "2025-12-17",
         "last": "2026-10-20"
       },
@@ -3095,10 +3095,10 @@
         "gen_servers": 18,
         "test_files": 13,
         "mix_tasks": 3,
-        "bytes": 709510
+        "bytes": 709126
       },
       "activity": {
-        "commits": 73,
+        "commits": 60,
         "first": "2025-12-23",
         "last": "2026-07-12"
       },
@@ -3125,10 +3125,10 @@
         "gen_servers": 8,
         "test_files": 38,
         "mix_tasks": 1,
-        "bytes": 1385282
+        "bytes": 1384897
       },
       "activity": {
-        "commits": 120,
+        "commits": 119,
         "first": "2025-12-14",
         "last": "2026-10-21"
       },
@@ -3184,10 +3184,10 @@
         "gen_servers": 93,
         "test_files": 1365,
         "mix_tasks": 44,
-        "bytes": 113669323
+        "bytes": 112942147
       },
       "activity": {
-        "commits": 1918,
+        "commits": 1900,
         "first": "2025-09-16",
         "last": "2026-10-22"
       },
@@ -6203,34 +6203,26 @@
   "languages": [
     {
       "name": "Markdown",
-      "files": 19427,
-      "bytes": 211384806,
+      "files": 14116,
+      "bytes": 132449203,
       "extensions": [
         "md"
       ]
     },
     {
       "name": "Elixir",
-      "files": 8894,
-      "bytes": 107068132,
+      "files": 8886,
+      "bytes": 106976164,
       "extensions": [
         "ex"
       ]
     },
     {
       "name": "Elixir script",
-      "files": 8537,
-      "bytes": 67667246,
+      "files": 8511,
+      "bytes": 67342595,
       "extensions": [
         "exs"
-      ]
-    },
-    {
-      "name": "JSON",
-      "files": 711,
-      "bytes": 30362603,
-      "extensions": [
-        "json"
       ]
     },
     {
@@ -6244,24 +6236,32 @@
     },
     {
       "name": "HTML",
-      "files": 262,
-      "bytes": 7627258,
+      "files": 259,
+      "bytes": 7533245,
       "extensions": [
         "html"
       ]
     },
     {
       "name": "Shell",
-      "files": 808,
-      "bytes": 7073651,
+      "files": 761,
+      "bytes": 6764134,
       "extensions": [
         "sh"
       ]
     },
     {
+      "name": "JSON",
+      "files": 455,
+      "bytes": 4965703,
+      "extensions": [
+        "json"
+      ]
+    },
+    {
       "name": "YAML",
-      "files": 286,
-      "bytes": 2618227,
+      "files": 273,
+      "bytes": 2539955,
       "extensions": [
         "yaml",
         "yml"
@@ -6269,8 +6269,8 @@
     },
     {
       "name": "HEEx",
-      "files": 132,
-      "bytes": 1720652,
+      "files": 130,
+      "bytes": 1689595,
       "extensions": [
         "heex"
       ]
@@ -6285,8 +6285,8 @@
     },
     {
       "name": "CSS",
-      "files": 36,
-      "bytes": 846605,
+      "files": 35,
+      "bytes": 832317,
       "extensions": [
         "css"
       ]
@@ -6301,8 +6301,8 @@
     },
     {
       "name": "Prolog",
-      "files": 128,
-      "bytes": 449318,
+      "files": 127,
+      "bytes": 430173,
       "extensions": [
         "pl"
       ]
@@ -6317,8 +6317,8 @@
     },
     {
       "name": "Lean",
-      "files": 22,
-      "bytes": 173089,
+      "files": 21,
+      "bytes": 160702,
       "extensions": [
         "lean"
       ]
@@ -6341,17 +6341,17 @@
       ],
       [
         "2025-09-22",
-        40,
+        32,
         0
       ],
       [
         "2025-09-29",
-        209,
+        190,
         0
       ],
       [
         "2025-10-06",
-        187,
+        172,
         2
       ],
       [
@@ -6361,12 +6361,12 @@
       ],
       [
         "2025-10-20",
-        49,
+        45,
         1
       ],
       [
         "2025-10-27",
-        109,
+        107,
         2
       ],
       [
@@ -6376,42 +6376,42 @@
       ],
       [
         "2025-11-10",
-        112,
-        14
+        99,
+        11
       ],
       [
         "2025-11-17",
-        132,
-        48
+        118,
+        43
       ],
       [
         "2025-11-24",
-        320,
+        301,
         0
       ],
       [
         "2025-12-01",
-        274,
+        258,
         0
       ],
       [
         "2025-12-08",
-        372,
+        349,
         1
       ],
       [
         "2025-12-15",
-        260,
+        235,
         0
       ],
       [
         "2025-12-22",
-        165,
+        162,
         4
       ],
       [
         "2025-12-29",
-        172,
+        168,
         1
       ],
       [
@@ -6426,42 +6426,42 @@
       ],
       [
         "2026-01-19",
-        148,
+        140,
         1
       ],
       [
         "2026-01-26",
-        395,
+        364,
         1
       ],
       [
         "2026-02-02",
-        68,
+        63,
         0
       ],
       [
         "2026-02-09",
-        260,
+        241,
         0
       ],
       [
         "2026-02-16",
-        363,
+        355,
         3
       ],
       [
         "2026-02-23",
-        355,
+        352,
         0
       ],
       [
         "2026-03-02",
-        92,
+        90,
         0
       ],
       [
         "2026-03-09",
-        167,
+        165,
         0
       ],
       [
@@ -6471,17 +6471,17 @@
       ],
       [
         "2026-03-23",
-        180,
+        179,
         0
       ],
       [
         "2026-03-30",
-        42,
+        41,
         0
       ],
       [
         "2026-04-06",
-        49,
+        48,
         0
       ],
       [
@@ -6491,42 +6491,42 @@
       ],
       [
         "2026-04-20",
-        63,
+        62,
         0
       ],
       [
         "2026-04-27",
-        182,
+        177,
         0
       ],
       [
         "2026-05-04",
-        357,
+        352,
         0
       ],
       [
         "2026-05-11",
-        45,
+        44,
         4
       ],
       [
         "2026-05-18",
-        50,
+        49,
         0
       ],
       [
         "2026-05-25",
-        69,
+        68,
         12
       ],
       [
         "2026-06-01",
-        77,
+        75,
         4
       ],
       [
         "2026-06-08",
-        32,
+        31,
         0
       ],
       [
@@ -6546,17 +6546,17 @@
       ],
       [
         "2026-07-06",
-        33,
+        32,
         19
       ],
       [
         "2026-07-13",
-        28,
-        9
+        23,
+        6
       ],
       [
         "2026-07-20",
-        40,
+        39,
         1
       ],
       [
@@ -6576,7 +6576,7 @@
       ],
       [
         "2026-08-17",
-        68,
+        66,
         7
       ],
       [
@@ -6639,7 +6639,7 @@
         "build": 0,
         "style": 0,
         "revert": 0,
-        "other": 87
+        "other": 77
       },
       {
         "month": "2025-10",
@@ -6647,22 +6647,22 @@
         "fix": 25,
         "refactor": 17,
         "chore": 6,
-        "docs": 17,
+        "docs": 11,
         "test": 6,
         "perf": 0,
         "ci": 0,
         "build": 0,
         "style": 3,
         "revert": 0,
-        "other": 403
+        "other": 371
       },
       {
         "month": "2025-11",
-        "feat": 273,
+        "feat": 263,
         "fix": 142,
         "refactor": 23,
-        "chore": 38,
-        "docs": 84,
+        "chore": 37,
+        "docs": 49,
         "test": 21,
         "perf": 2,
         "ci": 6,
@@ -6673,56 +6673,56 @@
       },
       {
         "month": "2025-12",
-        "feat": 391,
-        "fix": 232,
+        "feat": 381,
+        "fix": 231,
         "refactor": 36,
-        "chore": 85,
-        "docs": 86,
+        "chore": 80,
+        "docs": 45,
         "test": 35,
         "perf": 2,
         "ci": 3,
         "build": 0,
         "style": 1,
         "revert": 0,
-        "other": 214
+        "other": 204
       },
       {
         "month": "2026-01",
-        "feat": 247,
+        "feat": 243,
         "fix": 245,
         "refactor": 6,
-        "chore": 92,
-        "docs": 53,
+        "chore": 63,
+        "docs": 46,
         "test": 39,
         "perf": 1,
         "ci": 4,
         "build": 0,
         "style": 19,
         "revert": 0,
-        "other": 58
+        "other": 55
       },
       {
         "month": "2026-02",
-        "feat": 334,
-        "fix": 385,
+        "feat": 329,
+        "fix": 381,
         "refactor": 35,
-        "chore": 118,
-        "docs": 35,
+        "chore": 99,
+        "docs": 33,
         "test": 33,
         "perf": 14,
         "ci": 0,
         "build": 0,
         "style": 32,
         "revert": 0,
-        "other": 49
+        "other": 45
       },
       {
         "month": "2026-03",
-        "feat": 186,
-        "fix": 152,
+        "feat": 185,
+        "fix": 151,
         "refactor": 115,
-        "chore": 105,
-        "docs": 27,
+        "chore": 102,
+        "docs": 26,
         "test": 20,
         "perf": 11,
         "ci": 0,
@@ -6736,8 +6736,8 @@
         "feat": 115,
         "fix": 31,
         "refactor": 23,
-        "chore": 31,
-        "docs": 12,
+        "chore": 29,
+        "docs": 11,
         "test": 14,
         "perf": 3,
         "ci": 2,
@@ -6751,8 +6751,8 @@
         "feat": 159,
         "fix": 93,
         "refactor": 175,
-        "chore": 97,
-        "docs": 86,
+        "chore": 91,
+        "docs": 79,
         "test": 19,
         "perf": 8,
         "ci": 6,
@@ -6767,7 +6767,7 @@
         "fix": 32,
         "refactor": 9,
         "chore": 24,
-        "docs": 10,
+        "docs": 7,
         "test": 9,
         "perf": 1,
         "ci": 20,
@@ -6782,7 +6782,7 @@
         "fix": 35,
         "refactor": 5,
         "chore": 10,
-        "docs": 23,
+        "docs": 16,
         "test": 7,
         "perf": 1,
         "ci": 3,
@@ -6797,7 +6797,7 @@
         "fix": 92,
         "refactor": 20,
         "chore": 15,
-        "docs": 11,
+        "docs": 9,
         "test": 7,
         "perf": 4,
         "ci": 1,

@@ -1775,7 +1775,7 @@
     "gen_servers": 0,
     "test_files": 7,
     "mix_tasks": 0,
-    "bytes": 291856
+    "bytes": 291472
    },
    "activity": {
     "commits": 24,
@@ -1804,7 +1804,7 @@
     "gen_servers": 0,
     "test_files": 9,
     "mix_tasks": 0,
-    "bytes": 149694
+    "bytes": 149310
    },
    "activity": {
     "commits": 18,
@@ -1836,10 +1836,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 94521
+    "bytes": 94137
    },
    "activity": {
-    "commits": 19,
+    "commits": 18,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -1865,10 +1865,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 138147
+    "bytes": 137762
    },
    "activity": {
-    "commits": 22,
+    "commits": 21,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -1894,10 +1894,10 @@
     "gen_servers": 0,
     "test_files": 9,
     "mix_tasks": 0,
-    "bytes": 104416
+    "bytes": 104032
    },
    "activity": {
-    "commits": 22,
+    "commits": 19,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -1925,10 +1925,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 120192
+    "bytes": 119808
    },
    "activity": {
-    "commits": 25,
+    "commits": 21,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -1956,17 +1956,17 @@
     "gen_servers": 0,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 72522
+    "bytes": 72139
    },
    "activity": {
-    "commits": 20,
+    "commits": 19,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
    "dependents": [
     "ai_compliance_audit"
    ],
-   "size": "71 KB",
+   "size": "70 KB",
    "search": "app_ai_value_align value elicitation, assessment, and integration engine for ai systems within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/app_ai_value_align"
   },
@@ -1989,10 +1989,10 @@
     "gen_servers": 10,
     "test_files": 25,
     "mix_tasks": 0,
-    "bytes": 517365
+    "bytes": 516980
    },
    "activity": {
-    "commits": 47,
+    "commits": 46,
     "first": "2026-02-11",
     "last": "2026-08-29"
    },
@@ -2038,10 +2038,10 @@
     "gen_servers": 491,
     "test_files": 1388,
     "mix_tasks": 348,
-    "bytes": 129814865
+    "bytes": 129533511
    },
    "activity": {
-    "commits": 1616,
+    "commits": 1605,
     "first": "2025-09-16",
     "last": "2026-10-22"
    },
@@ -2064,7 +2064,7 @@
     "prismatic_visitor_intelligence",
     "prismatic_web"
    ],
-   "size": "123.8 MB",
+   "size": "123.5 MB",
    "search": "prismatic supervision strategy: :one_for_one - independent failure isolation. each child can crash and restart without affecting siblings.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic"
   },
@@ -2160,10 +2160,10 @@
     "gen_servers": 33,
     "test_files": 41,
     "mix_tasks": 5,
-    "bytes": 1852796
+    "bytes": 1852412
    },
    "activity": {
-    "commits": 192,
+    "commits": 191,
     "first": "2025-10-01",
     "last": "2026-10-20"
    },
@@ -2192,10 +2192,10 @@
     "gen_servers": 6,
     "test_files": 2,
     "mix_tasks": 0,
-    "bytes": 283799
+    "bytes": 283415
    },
    "activity": {
-    "commits": 27,
+    "commits": 26,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -2230,10 +2230,10 @@
     "gen_servers": 4,
     "test_files": 7,
     "mix_tasks": 0,
-    "bytes": 1550616
+    "bytes": 1549894
    },
    "activity": {
-    "commits": 55,
+    "commits": 54,
     "first": "2026-01-27",
     "last": "2026-08-30"
    },
@@ -2268,10 +2268,10 @@
     "gen_servers": 29,
     "test_files": 135,
     "mix_tasks": 2,
-    "bytes": 3085491
+    "bytes": 3084430
    },
    "activity": {
-    "commits": 167,
+    "commits": 155,
     "first": "2026-01-31",
     "last": "2026-10-21"
    },
@@ -2297,10 +2297,10 @@
     "gen_servers": 3,
     "test_files": 17,
     "mix_tasks": 0,
-    "bytes": 196941
+    "bytes": 196557
    },
    "activity": {
-    "commits": 61,
+    "commits": 60,
     "first": "2025-10-12",
     "last": "2026-06-09"
    },
@@ -2360,15 +2360,15 @@
     "gen_servers": 1,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 109206
+    "bytes": 108484
    },
    "activity": {
-    "commits": 39,
+    "commits": 38,
     "first": "2025-12-15",
     "last": "2026-06-09"
    },
    "dependents": [],
-   "size": "107 KB",
+   "size": "106 KB",
    "search": "prismatic_auth prismatic_auth serves as the native, multi-model authorization system for the prismatic platform, implementing sophisticated access control lists (acl), role-based access control (rbac), and attribute-based access control (abac) patterns.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_auth"
   },
@@ -2392,10 +2392,10 @@
     "gen_servers": 10,
     "test_files": 147,
     "mix_tasks": 1,
-    "bytes": 4461329
+    "bytes": 4460944
    },
    "activity": {
-    "commits": 97,
+    "commits": 96,
     "first": "2025-12-20",
     "last": "2026-06-09"
    },
@@ -2425,10 +2425,10 @@
     "gen_servers": 6,
     "test_files": 27,
     "mix_tasks": 0,
-    "bytes": 703348
+    "bytes": 702964
    },
    "activity": {
-    "commits": 98,
+    "commits": 93,
     "first": "2025-11-16",
     "last": "2026-07-26"
    },
@@ -2439,7 +2439,7 @@
     "prismatic_osint_sources",
     "prismatic_prisc"
    ],
-   "size": "687 KB",
+   "size": "686 KB",
    "search": "prismatic_blackboard prismatic_blackboard implements the classic blackboard architecture pattern, serving as a central, shared knowledge repository for multi-agent collaboration and loosely-coupled component coordination within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_blackboard"
   },
@@ -2458,10 +2458,10 @@
     "gen_servers": 4,
     "test_files": 19,
     "mix_tasks": 1,
-    "bytes": 232322
+    "bytes": 231938
    },
    "activity": {
-    "commits": 125,
+    "commits": 85,
     "first": "2025-10-01",
     "last": "2026-10-20"
    },
@@ -2528,17 +2528,17 @@
     "gen_servers": 6,
     "test_files": 68,
     "mix_tasks": 12,
-    "bytes": 2719947
+    "bytes": 2654628
    },
    "activity": {
-    "commits": 195,
+    "commits": 194,
     "first": "2025-12-01",
     "last": "2026-10-22"
    },
    "dependents": [
     "prismatic_web"
    ],
-   "size": "2.6 MB",
+   "size": "2.5 MB",
    "search": "prismatic_cer prismatic_cer is a specialized, production-grade compliance platform enabling critical infrastructure operators (cios) in the czech republic to achieve and maintain adherence to national legislation, specifically law 266/2025 sb.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_cer"
   },
@@ -2561,10 +2561,10 @@
     "gen_servers": 38,
     "test_files": 232,
     "mix_tasks": 16,
-    "bytes": 4638287
+    "bytes": 4631951
    },
    "activity": {
-    "commits": 289,
+    "commits": 286,
     "first": "2025-10-31",
     "last": "2026-07-14"
    },
@@ -2593,10 +2593,10 @@
     "gen_servers": 6,
     "test_files": 51,
     "mix_tasks": 0,
-    "bytes": 1026893
+    "bytes": 1026171
    },
    "activity": {
-    "commits": 64,
+    "commits": 61,
     "first": "2025-12-13",
     "last": "2026-06-09"
    },
@@ -2605,7 +2605,7 @@
     "prismatic_perimeter",
     "prismatic_perimeter_web"
    ],
-   "size": "1003 KB",
+   "size": "1002 KB",
    "search": "prismatic_compliance prismatic_compliance is an automated, declarative compliance assessment and reporting framework within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_compliance"
   },
@@ -2651,10 +2651,10 @@
     "gen_servers": 27,
     "test_files": 220,
     "mix_tasks": 6,
-    "bytes": 4716557
+    "bytes": 4372168
    },
    "activity": {
-    "commits": 251,
+    "commits": 248,
     "first": "2025-10-03",
     "last": "2026-10-21"
    },
@@ -2696,7 +2696,7 @@
     "prismatic_visitor_intelligence",
     "prismatic_web"
    ],
-   "size": "4.5 MB",
+   "size": "4.2 MB",
    "search": "prismatic_core prismatic_core serves as the architectural backbone of the prismatic platform, a sophisticated intelligence and analytics ecosystem.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_core"
   },
@@ -2751,10 +2751,10 @@
     "gen_servers": 1,
     "test_files": 15,
     "mix_tasks": 0,
-    "bytes": 183323
+    "bytes": 182939
    },
    "activity": {
-    "commits": 54,
+    "commits": 48,
     "first": "2025-11-16",
     "last": "2026-06-09"
    },
@@ -2778,15 +2778,15 @@
     "gen_servers": 8,
     "test_files": 40,
     "mix_tasks": 0,
-    "bytes": 593517
+    "bytes": 579063
    },
    "activity": {
-    "commits": 109,
+    "commits": 96,
     "first": "2025-11-24",
     "last": "2026-07-26"
    },
    "dependents": [],
-   "size": "580 KB",
+   "size": "565 KB",
    "search": "prismatic_credo prismatic_credo is a specialized static analysis module within the prismatic platform, providing a suite of custom credo checks.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_credo"
   },
@@ -2879,10 +2879,10 @@
     "gen_servers": 8,
     "test_files": 182,
     "mix_tasks": 7,
-    "bytes": 3113595
+    "bytes": 3110686
    },
    "activity": {
-    "commits": 196,
+    "commits": 159,
     "first": "2026-02-06",
     "last": "2026-10-20"
    },
@@ -2912,10 +2912,10 @@
     "gen_servers": 2,
     "test_files": 29,
     "mix_tasks": 0,
-    "bytes": 701744
+    "bytes": 701360
    },
    "activity": {
-    "commits": 70,
+    "commits": 63,
     "first": "2026-01-27",
     "last": "2026-07-26"
    },
@@ -2947,15 +2947,15 @@
     "gen_servers": 0,
     "test_files": 15,
     "mix_tasks": 0,
-    "bytes": 641748
+    "bytes": 627138
    },
    "activity": {
-    "commits": 79,
+    "commits": 76,
     "first": "2025-11-16",
     "last": "2026-10-08"
    },
    "dependents": [],
-   "size": "627 KB",
+   "size": "612 KB",
    "search": "prismatic_detection_engine prismatic_detection_engine is a universal, multi-vector detection and comparison platform engineered for advanced white-hat intelligence operations within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_detection_engine"
   },
@@ -3009,7 +3009,7 @@
     "bytes": 46614
    },
    "activity": {
-    "commits": 27,
+    "commits": 26,
     "first": "2026-01-30",
     "last": "2026-08-29"
    },
@@ -3033,7 +3033,7 @@
     "gen_servers": 2,
     "test_files": 17,
     "mix_tasks": 2,
-    "bytes": 127983
+    "bytes": 127599
    },
    "activity": {
     "commits": 9,
@@ -3062,10 +3062,10 @@
     "gen_servers": 2,
     "test_files": 16,
     "mix_tasks": 5,
-    "bytes": 240495
+    "bytes": 240110
    },
    "activity": {
-    "commits": 68,
+    "commits": 66,
     "first": "2025-12-28",
     "last": "2026-08-30"
    },
@@ -3073,7 +3073,7 @@
     "prismatic_hawkeye_web",
     "prismatic_web"
    ],
-   "size": "235 KB",
+   "size": "234 KB",
    "search": "prismatic_hawkeye prismatic_hawkeye is designed as the dedicated domain application for the prismatic platform's advanced visitor intelligence and probabilistic decision-maker inference capabilities.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_hawkeye"
   },
@@ -3094,15 +3094,15 @@
     "gen_servers": 0,
     "test_files": 13,
     "mix_tasks": 0,
-    "bytes": 93877
+    "bytes": 93492
    },
    "activity": {
-    "commits": 40,
+    "commits": 39,
     "first": "2025-12-28",
     "last": "2026-08-29"
    },
    "dependents": [],
-   "size": "92 KB",
+   "size": "91 KB",
    "search": "prismatic_hawkeye_web prismatic_hawkeye_web is designed as the dedicated web application within the prismatic platform, serving as the primary user interface and api gateway for hawkeye's visitor intelligence domain.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_hawkeye_web"
   },
@@ -3156,10 +3156,10 @@
     "gen_servers": 4,
     "test_files": 11,
     "mix_tasks": 0,
-    "bytes": 168888
+    "bytes": 168504
    },
    "activity": {
-    "commits": 35,
+    "commits": 23,
     "first": "2026-02-18",
     "last": "2026-06-07"
    },
@@ -3183,10 +3183,10 @@
     "gen_servers": 4,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 212984
+    "bytes": 212600
    },
    "activity": {
-    "commits": 18,
+    "commits": 15,
     "first": "2026-03-28",
     "last": "2026-07-26"
    },
@@ -3251,10 +3251,10 @@
     "gen_servers": 48,
     "test_files": 277,
     "mix_tasks": 9,
-    "bytes": 5784602
+    "bytes": 5427066
    },
    "activity": {
-    "commits": 248,
+    "commits": 246,
     "first": "2025-11-14",
     "last": "2026-10-20"
    },
@@ -3264,7 +3264,7 @@
     "prismatic_compliance",
     "prismatic_ir_pvm_web"
    ],
-   "size": "5.5 MB",
+   "size": "5.2 MB",
    "search": "prismatic_ir_pvm prismatic_ir_pvm is a revolutionary workflow engine within the prismatic platform, designed to bridge the gap between human intent and machine execution for complex, dynamic processes.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_ir_pvm"
   },
@@ -3286,10 +3286,10 @@
     "gen_servers": 0,
     "test_files": 15,
     "mix_tasks": 0,
-    "bytes": 218402
+    "bytes": 218018
    },
    "activity": {
-    "commits": 59,
+    "commits": 57,
     "first": "2025-11-14",
     "last": "2026-08-29"
    },
@@ -3313,10 +3313,10 @@
     "gen_servers": 0,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 98699
+    "bytes": 98315
    },
    "activity": {
-    "commits": 15,
+    "commits": 14,
     "first": "2026-03-07",
     "last": "2026-06-07"
    },
@@ -3373,10 +3373,10 @@
     "gen_servers": 14,
     "test_files": 27,
     "mix_tasks": 6,
-    "bytes": 512127
+    "bytes": 511405
    },
    "activity": {
-    "commits": 109,
+    "commits": 106,
     "first": "2025-10-06",
     "last": "2026-10-21"
    },
@@ -3386,7 +3386,7 @@
     "prismatic_mcp",
     "prismatic_web"
    ],
-   "size": "500 KB",
+   "size": "499 KB",
    "search": "prismatic_kernel prismatic_kernel serves as the autonomous, self-healing core component of the prismatic platform, embodying principles of autonomic computing for robust system health management.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_kernel"
   },
@@ -3408,10 +3408,10 @@
     "gen_servers": 4,
     "test_files": 17,
     "mix_tasks": 0,
-    "bytes": 352294
+    "bytes": 351910
    },
    "activity": {
-    "commits": 61,
+    "commits": 60,
     "first": "2026-01-27",
     "last": "2026-06-07"
    },
@@ -3439,15 +3439,15 @@
     "gen_servers": 0,
     "test_files": 6,
     "mix_tasks": 0,
-    "bytes": 89642
+    "bytes": 89258
    },
    "activity": {
-    "commits": 103,
+    "commits": 58,
     "first": "2025-12-20",
     "last": "2026-06-07"
    },
    "dependents": [],
-   "size": "88 KB",
+   "size": "87 KB",
    "search": "prismatic_lean ",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_lean"
   },
@@ -3468,10 +3468,10 @@
     "gen_servers": 1,
     "test_files": 25,
     "mix_tasks": 0,
-    "bytes": 1036492
+    "bytes": 1036108
    },
    "activity": {
-    "commits": 78,
+    "commits": 67,
     "first": "2025-11-17",
     "last": "2026-06-09"
    },
@@ -3536,10 +3536,10 @@
     "gen_servers": 38,
     "test_files": 106,
     "mix_tasks": 8,
-    "bytes": 3154861
+    "bytes": 3154477
    },
    "activity": {
-    "commits": 252,
+    "commits": 251,
     "first": "2025-10-08",
     "last": "2026-10-21"
    },
@@ -3602,10 +3602,10 @@
     "gen_servers": 1,
     "test_files": 498,
     "mix_tasks": 1,
-    "bytes": 5765155
+    "bytes": 5764770
    },
    "activity": {
-    "commits": 68,
+    "commits": 67,
     "first": "2025-12-18",
     "last": "2026-06-09"
    },
@@ -3634,10 +3634,10 @@
     "gen_servers": 16,
     "test_files": 34,
     "mix_tasks": 2,
-    "bytes": 7425333
+    "bytes": 7411896
    },
    "activity": {
-    "commits": 58,
+    "commits": 55,
     "first": "2026-01-26",
     "last": "2026-06-09"
    },
@@ -3663,10 +3663,10 @@
     "gen_servers": 3,
     "test_files": 51,
     "mix_tasks": 0,
-    "bytes": 1847116
+    "bytes": 1842822
    },
    "activity": {
-    "commits": 91,
+    "commits": 72,
     "first": "2025-12-17",
     "last": "2026-07-26"
    },
@@ -3694,10 +3694,10 @@
     "gen_servers": 4,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 201112
+    "bytes": 200728
    },
    "activity": {
-    "commits": 28,
+    "commits": 25,
     "first": "2026-02-18",
     "last": "2026-06-07"
    },
@@ -3723,10 +3723,10 @@
     "gen_servers": 3,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 178841
+    "bytes": 178457
    },
    "activity": {
-    "commits": 43,
+    "commits": 30,
     "first": "2026-02-01",
     "last": "2026-10-09"
    },
@@ -3734,7 +3734,7 @@
     "prismatic_dd",
     "prismatic_labs"
    ],
-   "size": "175 KB",
+   "size": "174 KB",
    "search": "prismatic_ollama prismatic_ollama is a standalone otp application providing a clean, fully typed interface to local ollama ai models. it wraps the ollama http api behind a facade pattern with 10 public functions, all introspectable by the prismatic api auto-discovery system.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_ollama"
   },
@@ -3756,17 +3756,17 @@
     "gen_servers": 0,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 169029
+    "bytes": 168307
    },
    "activity": {
-    "commits": 44,
+    "commits": 41,
     "first": "2025-11-16",
     "last": "2026-10-08"
    },
    "dependents": [
     "prismatic_detection_engine"
    ],
-   "size": "165 KB",
+   "size": "164 KB",
    "search": "prismatic_osint_business_financial domain aggregation layer for business and financial intelligence, unifying data from 8 international osint sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_business_financial"
   },
@@ -3788,10 +3788,10 @@
     "gen_servers": 12,
     "test_files": 65,
     "mix_tasks": 6,
-    "bytes": 1836219
+    "bytes": 1835835
    },
    "activity": {
-    "commits": 221,
+    "commits": 146,
     "first": "2025-11-16",
     "last": "2026-10-21"
    },
@@ -3835,10 +3835,10 @@
     "gen_servers": 0,
     "test_files": 16,
     "mix_tasks": 0,
-    "bytes": 212531
+    "bytes": 211809
    },
    "activity": {
-    "commits": 52,
+    "commits": 51,
     "first": "2025-11-16",
     "last": "2026-10-22"
    },
@@ -3846,7 +3846,7 @@
     "prismatic_cer",
     "prismatic_detection_engine"
    ],
-   "size": "208 KB",
+   "size": "207 KB",
    "search": "prismatic_osint_czech_legal domain aggregation layer for czech legal intelligence, correlating data from 4 production czech legal osint sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_czech_legal"
   },
@@ -3933,17 +3933,17 @@
     "gen_servers": 1,
     "test_files": 23,
     "mix_tasks": 0,
-    "bytes": 499500
+    "bytes": 498778
    },
    "activity": {
-    "commits": 33,
+    "commits": 30,
     "first": "2025-11-16",
     "last": "2026-10-09"
    },
    "dependents": [
     "prismatic_detection_engine"
    ],
-   "size": "488 KB",
+   "size": "487 KB",
    "search": "prismatic_osint_social_media domain aggregation layer for social media intelligence (socmint), unifying data from 8 social media osint sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_social_media"
   },
@@ -3970,10 +3970,10 @@
     "gen_servers": 6,
     "test_files": 382,
     "mix_tasks": 8,
-    "bytes": 6095482
+    "bytes": 5965682
    },
    "activity": {
-    "commits": 260,
+    "commits": 254,
     "first": "2025-11-16",
     "last": "2026-10-22"
    },
@@ -3992,7 +3992,7 @@
     "prismatic_perimeter_web",
     "prismatic_web"
    ],
-   "size": "5.8 MB",
+   "size": "5.7 MB",
    "search": "prismatic_osint_sources source adapter implementations and registry for prismatic osint ecosystem with 27,000+ intelligence source definitions.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_sources"
   },
@@ -4013,17 +4013,17 @@
     "gen_servers": 2,
     "test_files": 4,
     "mix_tasks": 0,
-    "bytes": 105337
+    "bytes": 104952
    },
    "activity": {
-    "commits": 24,
+    "commits": 23,
     "first": "2026-02-26",
     "last": "2026-06-07"
    },
    "dependents": [
     "prismatic_web"
    ],
-   "size": "103 KB",
+   "size": "102 KB",
    "search": "prismatic_patterns prismatic patterns is the platform's shared otp pattern library, providing reusable, battle-tested patterns for common distributed systems challenges.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_patterns"
   },
@@ -4049,10 +4049,10 @@
     "gen_servers": 32,
     "test_files": 82,
     "mix_tasks": 0,
-    "bytes": 2710770
+    "bytes": 2710386
    },
    "activity": {
-    "commits": 148,
+    "commits": 143,
     "first": "2025-12-28",
     "last": "2026-10-22"
    },
@@ -4083,10 +4083,10 @@
     "gen_servers": 5,
     "test_files": 17,
     "mix_tasks": 0,
-    "bytes": 347542
+    "bytes": 346820
    },
    "activity": {
-    "commits": 53,
+    "commits": 50,
     "first": "2025-12-26",
     "last": "2026-07-14"
    },
@@ -4120,10 +4120,10 @@
     "gen_servers": 30,
     "test_files": 89,
     "mix_tasks": 0,
-    "bytes": 2901235
+    "bytes": 2900851
    },
    "activity": {
-    "commits": 77,
+    "commits": 76,
     "first": "2026-01-31",
     "last": "2026-10-21"
    },
@@ -4153,10 +4153,10 @@
     "gen_servers": 5,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 259642
+    "bytes": 259257
    },
    "activity": {
-    "commits": 36,
+    "commits": 34,
     "first": "2026-02-17",
     "last": "2026-06-07"
    },
@@ -4165,7 +4165,7 @@
     "prismatic_dd",
     "prismatic_web"
    ],
-   "size": "254 KB",
+   "size": "253 KB",
    "search": "prismatic_power_graph prismatic powergraph is a high-performance, versioned graph storage engine designed to bridge the gap between in-memory transactional speed and persistent graph analytical capabilities.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_power_graph"
   },
@@ -4188,10 +4188,10 @@
     "gen_servers": 4,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 156855
+    "bytes": 156797
    },
    "activity": {
-    "commits": 35,
+    "commits": 34,
     "first": "2025-12-13",
     "last": "2026-06-09"
    },
@@ -4401,10 +4401,10 @@
     "gen_servers": 41,
     "test_files": 68,
     "mix_tasks": 3,
-    "bytes": 2631624
+    "bytes": 2630902
    },
    "activity": {
-    "commits": 165,
+    "commits": 150,
     "first": "2025-12-23",
     "last": "2026-10-21"
    },
@@ -4465,10 +4465,10 @@
     "gen_servers": 10,
     "test_files": 40,
     "mix_tasks": 2,
-    "bytes": 1396371
+    "bytes": 1386093
    },
    "activity": {
-    "commits": 161,
+    "commits": 160,
     "first": "2025-09-16",
     "last": "2026-07-14"
    },
@@ -4501,10 +4501,10 @@
     "gen_servers": 1,
     "test_files": 29,
     "mix_tasks": 0,
-    "bytes": 926103
+    "bytes": 925719
    },
    "activity": {
-    "commits": 144,
+    "commits": 117,
     "first": "2025-09-16",
     "last": "2026-10-08"
    },
@@ -4554,10 +4554,10 @@
     "gen_servers": 1,
     "test_files": 15,
     "mix_tasks": 4,
-    "bytes": 268976
+    "bytes": 259408
    },
    "activity": {
-    "commits": 85,
+    "commits": 72,
     "first": "2025-11-23",
     "last": "2026-10-21"
    },
@@ -4565,7 +4565,7 @@
     "prismatic",
     "prismatic_web"
    ],
-   "size": "263 KB",
+   "size": "253 KB",
    "search": "prismatic_storage_duckdb duckdb storage backend integration for analytical queries, columnar storage, and in-process data warehousing.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_duckdb"
   },
@@ -4586,10 +4586,10 @@
     "gen_servers": 0,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 89708
+    "bytes": 82943
    },
    "activity": {
-    "commits": 86,
+    "commits": 69,
     "first": "2025-09-16",
     "last": "2026-07-26"
    },
@@ -4600,7 +4600,7 @@
     "prismatic_tracking",
     "prismatic_web"
    ],
-   "size": "88 KB",
+   "size": "81 KB",
    "search": "prismatic_storage_ecto ecto storage abstraction layer providing sql database integration, migrations, and relational data management.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_ecto"
   },
@@ -4621,10 +4621,10 @@
     "gen_servers": 0,
     "test_files": 6,
     "mix_tasks": 0,
-    "bytes": 212697
+    "bytes": 201182
    },
    "activity": {
-    "commits": 56,
+    "commits": 54,
     "first": "2025-09-16",
     "last": "2026-06-09"
    },
@@ -4634,7 +4634,7 @@
     "prismatic_cer",
     "prismatic_tracking"
    ],
-   "size": "208 KB",
+   "size": "196 KB",
    "search": "prismatic_storage_ets ets (erlang term storage) in-memory key-value storage backend for distributed caching and real-time data access.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_ets"
   },
@@ -4655,10 +4655,10 @@
     "gen_servers": 1,
     "test_files": 11,
     "mix_tasks": 3,
-    "bytes": 8275641
+    "bytes": 8275257
    },
    "activity": {
-    "commits": 196,
+    "commits": 173,
     "first": "2025-09-16",
     "last": "2026-07-11"
    },
@@ -4688,10 +4688,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 221666
+    "bytes": 221282
    },
    "activity": {
-    "commits": 110,
+    "commits": 74,
     "first": "2025-09-16",
     "last": "2026-06-09"
    },
@@ -4721,10 +4721,10 @@
     "gen_servers": 1,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 113322
+    "bytes": 112938
    },
    "activity": {
-    "commits": 76,
+    "commits": 67,
     "first": "2025-09-16",
     "last": "2026-07-11"
    },
@@ -4732,7 +4732,7 @@
     "prismatic",
     "prismatic_osint_core"
    ],
-   "size": "111 KB",
+   "size": "110 KB",
    "search": "prismatic_storage_redis redis cache backend integration for distributed caching, sessions, and high-performance data structures.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_redis"
   },
@@ -4753,10 +4753,10 @@
     "gen_servers": 4,
     "test_files": 10,
     "mix_tasks": 1,
-    "bytes": 204181
+    "bytes": 203459
    },
    "activity": {
-    "commits": 34,
+    "commits": 33,
     "first": "2026-02-09",
     "last": "2026-06-07"
    },
@@ -4784,10 +4784,10 @@
     "gen_servers": 5,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 285018
+    "bytes": 283957
    },
    "activity": {
-    "commits": 47,
+    "commits": 45,
     "first": "2026-02-23",
     "last": "2026-10-20"
    },
@@ -4795,7 +4795,7 @@
     "prismatic_health",
     "prismatic_web"
    ],
-   "size": "278 KB",
+   "size": "277 KB",
    "search": "prismatic_system prismatic system is the platform-wide system intelligence and self-healing engine for the prismatic platform. it provides crash intelligence analysis, structured event routing, automatic healing of degraded services, persistent event storage, real-time stream…",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_system"
   },
@@ -4814,10 +4814,10 @@
     "gen_servers": 14,
     "test_files": 14,
     "mix_tasks": 1,
-    "bytes": 573681
+    "bytes": 573297
    },
    "activity": {
-    "commits": 84,
+    "commits": 82,
     "first": "2025-12-17",
     "last": "2026-10-20"
    },
@@ -4909,10 +4909,10 @@
     "gen_servers": 18,
     "test_files": 13,
     "mix_tasks": 3,
-    "bytes": 709510
+    "bytes": 709126
    },
    "activity": {
-    "commits": 73,
+    "commits": 60,
     "first": "2025-12-23",
     "last": "2026-07-12"
    },
@@ -4942,10 +4942,10 @@
     "gen_servers": 8,
     "test_files": 38,
     "mix_tasks": 1,
-    "bytes": 1385282
+    "bytes": 1384897
    },
    "activity": {
-    "commits": 120,
+    "commits": 119,
     "first": "2025-12-14",
     "last": "2026-10-21"
    },
@@ -5004,10 +5004,10 @@
     "gen_servers": 93,
     "test_files": 1365,
     "mix_tasks": 44,
-    "bytes": 113669323
+    "bytes": 112942147
    },
    "activity": {
-    "commits": 1918,
+    "commits": 1900,
     "first": "2025-09-16",
     "last": "2026-10-22"
    },
@@ -5015,7 +5015,7 @@
     "prismatic_api",
     "prismatic_crawler"
    ],
-   "size": "108.4 MB",
+   "size": "107.7 MB",
    "search": "prismatic_web prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_web"
   }
@@ -5047,7 +5047,7 @@
     "gen_servers": 0,
     "test_files": 7,
     "mix_tasks": 0,
-    "bytes": 291856
+    "bytes": 291472
    },
    "activity": {
     "commits": 24,
@@ -5076,7 +5076,7 @@
     "gen_servers": 0,
     "test_files": 9,
     "mix_tasks": 0,
-    "bytes": 149694
+    "bytes": 149310
    },
    "activity": {
     "commits": 18,
@@ -5108,10 +5108,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 94521
+    "bytes": 94137
    },
    "activity": {
-    "commits": 19,
+    "commits": 18,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -5137,10 +5137,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 138147
+    "bytes": 137762
    },
    "activity": {
-    "commits": 22,
+    "commits": 21,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -5166,10 +5166,10 @@
     "gen_servers": 0,
     "test_files": 9,
     "mix_tasks": 0,
-    "bytes": 104416
+    "bytes": 104032
    },
    "activity": {
-    "commits": 22,
+    "commits": 19,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -5197,10 +5197,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 120192
+    "bytes": 119808
    },
    "activity": {
-    "commits": 25,
+    "commits": 21,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -5228,17 +5228,17 @@
     "gen_servers": 0,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 72522
+    "bytes": 72139
    },
    "activity": {
-    "commits": 20,
+    "commits": 19,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
    "dependents": [
     "ai_compliance_audit"
    ],
-   "size": "71 KB",
+   "size": "70 KB",
    "search": "app_ai_value_align value elicitation, assessment, and integration engine for ai systems within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/app_ai_value_align"
   },
@@ -5261,10 +5261,10 @@
     "gen_servers": 10,
     "test_files": 25,
     "mix_tasks": 0,
-    "bytes": 517365
+    "bytes": 516980
    },
    "activity": {
-    "commits": 47,
+    "commits": 46,
     "first": "2026-02-11",
     "last": "2026-08-29"
    },
@@ -5310,10 +5310,10 @@
     "gen_servers": 491,
     "test_files": 1388,
     "mix_tasks": 348,
-    "bytes": 129814865
+    "bytes": 129533511
    },
    "activity": {
-    "commits": 1616,
+    "commits": 1605,
     "first": "2025-09-16",
     "last": "2026-10-22"
    },
@@ -5336,7 +5336,7 @@
     "prismatic_visitor_intelligence",
     "prismatic_web"
    ],
-   "size": "123.8 MB",
+   "size": "123.5 MB",
    "search": "prismatic supervision strategy: :one_for_one - independent failure isolation. each child can crash and restart without affecting siblings.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic"
   },
@@ -5432,10 +5432,10 @@
     "gen_servers": 33,
     "test_files": 41,
     "mix_tasks": 5,
-    "bytes": 1852796
+    "bytes": 1852412
    },
    "activity": {
-    "commits": 192,
+    "commits": 191,
     "first": "2025-10-01",
     "last": "2026-10-20"
    },
@@ -5464,10 +5464,10 @@
     "gen_servers": 6,
     "test_files": 2,
     "mix_tasks": 0,
-    "bytes": 283799
+    "bytes": 283415
    },
    "activity": {
-    "commits": 27,
+    "commits": 26,
     "first": "2026-02-07",
     "last": "2026-08-30"
    },
@@ -5502,10 +5502,10 @@
     "gen_servers": 4,
     "test_files": 7,
     "mix_tasks": 0,
-    "bytes": 1550616
+    "bytes": 1549894
    },
    "activity": {
-    "commits": 55,
+    "commits": 54,
     "first": "2026-01-27",
     "last": "2026-08-30"
    },
@@ -5540,10 +5540,10 @@
     "gen_servers": 29,
     "test_files": 135,
     "mix_tasks": 2,
-    "bytes": 3085491
+    "bytes": 3084430
    },
    "activity": {
-    "commits": 167,
+    "commits": 155,
     "first": "2026-01-31",
     "last": "2026-10-21"
    },
@@ -5569,10 +5569,10 @@
     "gen_servers": 3,
     "test_files": 17,
     "mix_tasks": 0,
-    "bytes": 196941
+    "bytes": 196557
    },
    "activity": {
-    "commits": 61,
+    "commits": 60,
     "first": "2025-10-12",
     "last": "2026-06-09"
    },
@@ -5632,15 +5632,15 @@
     "gen_servers": 1,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 109206
+    "bytes": 108484
    },
    "activity": {
-    "commits": 39,
+    "commits": 38,
     "first": "2025-12-15",
     "last": "2026-06-09"
    },
    "dependents": [],
-   "size": "107 KB",
+   "size": "106 KB",
    "search": "prismatic_auth prismatic_auth serves as the native, multi-model authorization system for the prismatic platform, implementing sophisticated access control lists (acl), role-based access control (rbac), and attribute-based access control (abac) patterns.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_auth"
   },
@@ -5664,10 +5664,10 @@
     "gen_servers": 10,
     "test_files": 147,
     "mix_tasks": 1,
-    "bytes": 4461329
+    "bytes": 4460944
    },
    "activity": {
-    "commits": 97,
+    "commits": 96,
     "first": "2025-12-20",
     "last": "2026-06-09"
    },
@@ -5697,10 +5697,10 @@
     "gen_servers": 6,
     "test_files": 27,
     "mix_tasks": 0,
-    "bytes": 703348
+    "bytes": 702964
    },
    "activity": {
-    "commits": 98,
+    "commits": 93,
     "first": "2025-11-16",
     "last": "2026-07-26"
    },
@@ -5711,7 +5711,7 @@
     "prismatic_osint_sources",
     "prismatic_prisc"
    ],
-   "size": "687 KB",
+   "size": "686 KB",
    "search": "prismatic_blackboard prismatic_blackboard implements the classic blackboard architecture pattern, serving as a central, shared knowledge repository for multi-agent collaboration and loosely-coupled component coordination within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_blackboard"
   },
@@ -5730,10 +5730,10 @@
     "gen_servers": 4,
     "test_files": 19,
     "mix_tasks": 1,
-    "bytes": 232322
+    "bytes": 231938
    },
    "activity": {
-    "commits": 125,
+    "commits": 85,
     "first": "2025-10-01",
     "last": "2026-10-20"
    },
@@ -5800,17 +5800,17 @@
     "gen_servers": 6,
     "test_files": 68,
     "mix_tasks": 12,
-    "bytes": 2719947
+    "bytes": 2654628
    },
    "activity": {
-    "commits": 195,
+    "commits": 194,
     "first": "2025-12-01",
     "last": "2026-10-22"
    },
    "dependents": [
     "prismatic_web"
    ],
-   "size": "2.6 MB",
+   "size": "2.5 MB",
    "search": "prismatic_cer prismatic_cer is a specialized, production-grade compliance platform enabling critical infrastructure operators (cios) in the czech republic to achieve and maintain adherence to national legislation, specifically law 266/2025 sb.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_cer"
   },
@@ -5833,10 +5833,10 @@
     "gen_servers": 38,
     "test_files": 232,
     "mix_tasks": 16,
-    "bytes": 4638287
+    "bytes": 4631951
    },
    "activity": {
-    "commits": 289,
+    "commits": 286,
     "first": "2025-10-31",
     "last": "2026-07-14"
    },
@@ -5865,10 +5865,10 @@
     "gen_servers": 6,
     "test_files": 51,
     "mix_tasks": 0,
-    "bytes": 1026893
+    "bytes": 1026171
    },
    "activity": {
-    "commits": 64,
+    "commits": 61,
     "first": "2025-12-13",
     "last": "2026-06-09"
    },
@@ -5877,7 +5877,7 @@
     "prismatic_perimeter",
     "prismatic_perimeter_web"
    ],
-   "size": "1003 KB",
+   "size": "1002 KB",
    "search": "prismatic_compliance prismatic_compliance is an automated, declarative compliance assessment and reporting framework within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_compliance"
   },
@@ -5923,10 +5923,10 @@
     "gen_servers": 27,
     "test_files": 220,
     "mix_tasks": 6,
-    "bytes": 4716557
+    "bytes": 4372168
    },
    "activity": {
-    "commits": 251,
+    "commits": 248,
     "first": "2025-10-03",
     "last": "2026-10-21"
    },
@@ -5968,7 +5968,7 @@
     "prismatic_visitor_intelligence",
     "prismatic_web"
    ],
-   "size": "4.5 MB",
+   "size": "4.2 MB",
    "search": "prismatic_core prismatic_core serves as the architectural backbone of the prismatic platform, a sophisticated intelligence and analytics ecosystem.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_core"
   },
@@ -6023,10 +6023,10 @@
     "gen_servers": 1,
     "test_files": 15,
     "mix_tasks": 0,
-    "bytes": 183323
+    "bytes": 182939
    },
    "activity": {
-    "commits": 54,
+    "commits": 48,
     "first": "2025-11-16",
     "last": "2026-06-09"
    },
@@ -6050,15 +6050,15 @@
     "gen_servers": 8,
     "test_files": 40,
     "mix_tasks": 0,
-    "bytes": 593517
+    "bytes": 579063
    },
    "activity": {
-    "commits": 109,
+    "commits": 96,
     "first": "2025-11-24",
     "last": "2026-07-26"
    },
    "dependents": [],
-   "size": "580 KB",
+   "size": "565 KB",
    "search": "prismatic_credo prismatic_credo is a specialized static analysis module within the prismatic platform, providing a suite of custom credo checks.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_credo"
   },
@@ -6151,10 +6151,10 @@
     "gen_servers": 8,
     "test_files": 182,
     "mix_tasks": 7,
-    "bytes": 3113595
+    "bytes": 3110686
    },
    "activity": {
-    "commits": 196,
+    "commits": 159,
     "first": "2026-02-06",
     "last": "2026-10-20"
    },
@@ -6184,10 +6184,10 @@
     "gen_servers": 2,
     "test_files": 29,
     "mix_tasks": 0,
-    "bytes": 701744
+    "bytes": 701360
    },
    "activity": {
-    "commits": 70,
+    "commits": 63,
     "first": "2026-01-27",
     "last": "2026-07-26"
    },
@@ -6219,15 +6219,15 @@
     "gen_servers": 0,
     "test_files": 15,
     "mix_tasks": 0,
-    "bytes": 641748
+    "bytes": 627138
    },
    "activity": {
-    "commits": 79,
+    "commits": 76,
     "first": "2025-11-16",
     "last": "2026-10-08"
    },
    "dependents": [],
-   "size": "627 KB",
+   "size": "612 KB",
    "search": "prismatic_detection_engine prismatic_detection_engine is a universal, multi-vector detection and comparison platform engineered for advanced white-hat intelligence operations within the prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_detection_engine"
   },
@@ -6281,7 +6281,7 @@
     "bytes": 46614
    },
    "activity": {
-    "commits": 27,
+    "commits": 26,
     "first": "2026-01-30",
     "last": "2026-08-29"
    },
@@ -6305,7 +6305,7 @@
     "gen_servers": 2,
     "test_files": 17,
     "mix_tasks": 2,
-    "bytes": 127983
+    "bytes": 127599
    },
    "activity": {
     "commits": 9,
@@ -6334,10 +6334,10 @@
     "gen_servers": 2,
     "test_files": 16,
     "mix_tasks": 5,
-    "bytes": 240495
+    "bytes": 240110
    },
    "activity": {
-    "commits": 68,
+    "commits": 66,
     "first": "2025-12-28",
     "last": "2026-08-30"
    },
@@ -6345,7 +6345,7 @@
     "prismatic_hawkeye_web",
     "prismatic_web"
    ],
-   "size": "235 KB",
+   "size": "234 KB",
    "search": "prismatic_hawkeye prismatic_hawkeye is designed as the dedicated domain application for the prismatic platform's advanced visitor intelligence and probabilistic decision-maker inference capabilities.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_hawkeye"
   },
@@ -6366,15 +6366,15 @@
     "gen_servers": 0,
     "test_files": 13,
     "mix_tasks": 0,
-    "bytes": 93877
+    "bytes": 93492
    },
    "activity": {
-    "commits": 40,
+    "commits": 39,
     "first": "2025-12-28",
     "last": "2026-08-29"
    },
    "dependents": [],
-   "size": "92 KB",
+   "size": "91 KB",
    "search": "prismatic_hawkeye_web prismatic_hawkeye_web is designed as the dedicated web application within the prismatic platform, serving as the primary user interface and api gateway for hawkeye's visitor intelligence domain.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_hawkeye_web"
   },
@@ -6428,10 +6428,10 @@
     "gen_servers": 4,
     "test_files": 11,
     "mix_tasks": 0,
-    "bytes": 168888
+    "bytes": 168504
    },
    "activity": {
-    "commits": 35,
+    "commits": 23,
     "first": "2026-02-18",
     "last": "2026-06-07"
    },
@@ -6455,10 +6455,10 @@
     "gen_servers": 4,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 212984
+    "bytes": 212600
    },
    "activity": {
-    "commits": 18,
+    "commits": 15,
     "first": "2026-03-28",
     "last": "2026-07-26"
    },
@@ -6523,10 +6523,10 @@
     "gen_servers": 48,
     "test_files": 277,
     "mix_tasks": 9,
-    "bytes": 5784602
+    "bytes": 5427066
    },
    "activity": {
-    "commits": 248,
+    "commits": 246,
     "first": "2025-11-14",
     "last": "2026-10-20"
    },
@@ -6536,7 +6536,7 @@
     "prismatic_compliance",
     "prismatic_ir_pvm_web"
    ],
-   "size": "5.5 MB",
+   "size": "5.2 MB",
    "search": "prismatic_ir_pvm prismatic_ir_pvm is a revolutionary workflow engine within the prismatic platform, designed to bridge the gap between human intent and machine execution for complex, dynamic processes.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_ir_pvm"
   },
@@ -6558,10 +6558,10 @@
     "gen_servers": 0,
     "test_files": 15,
     "mix_tasks": 0,
-    "bytes": 218402
+    "bytes": 218018
    },
    "activity": {
-    "commits": 59,
+    "commits": 57,
     "first": "2025-11-14",
     "last": "2026-08-29"
    },
@@ -6585,10 +6585,10 @@
     "gen_servers": 0,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 98699
+    "bytes": 98315
    },
    "activity": {
-    "commits": 15,
+    "commits": 14,
     "first": "2026-03-07",
     "last": "2026-06-07"
    },
@@ -6645,10 +6645,10 @@
     "gen_servers": 14,
     "test_files": 27,
     "mix_tasks": 6,
-    "bytes": 512127
+    "bytes": 511405
    },
    "activity": {
-    "commits": 109,
+    "commits": 106,
     "first": "2025-10-06",
     "last": "2026-10-21"
    },
@@ -6658,7 +6658,7 @@
     "prismatic_mcp",
     "prismatic_web"
    ],
-   "size": "500 KB",
+   "size": "499 KB",
    "search": "prismatic_kernel prismatic_kernel serves as the autonomous, self-healing core component of the prismatic platform, embodying principles of autonomic computing for robust system health management.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_kernel"
   },
@@ -6680,10 +6680,10 @@
     "gen_servers": 4,
     "test_files": 17,
     "mix_tasks": 0,
-    "bytes": 352294
+    "bytes": 351910
    },
    "activity": {
-    "commits": 61,
+    "commits": 60,
     "first": "2026-01-27",
     "last": "2026-06-07"
    },
@@ -6711,15 +6711,15 @@
     "gen_servers": 0,
     "test_files": 6,
     "mix_tasks": 0,
-    "bytes": 89642
+    "bytes": 89258
    },
    "activity": {
-    "commits": 103,
+    "commits": 58,
     "first": "2025-12-20",
     "last": "2026-06-07"
    },
    "dependents": [],
-   "size": "88 KB",
+   "size": "87 KB",
    "search": "prismatic_lean ",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_lean"
   },
@@ -6740,10 +6740,10 @@
     "gen_servers": 1,
     "test_files": 25,
     "mix_tasks": 0,
-    "bytes": 1036492
+    "bytes": 1036108
    },
    "activity": {
-    "commits": 78,
+    "commits": 67,
     "first": "2025-11-17",
     "last": "2026-06-09"
    },
@@ -6808,10 +6808,10 @@
     "gen_servers": 38,
     "test_files": 106,
     "mix_tasks": 8,
-    "bytes": 3154861
+    "bytes": 3154477
    },
    "activity": {
-    "commits": 252,
+    "commits": 251,
     "first": "2025-10-08",
     "last": "2026-10-21"
    },
@@ -6874,10 +6874,10 @@
     "gen_servers": 1,
     "test_files": 498,
     "mix_tasks": 1,
-    "bytes": 5765155
+    "bytes": 5764770
    },
    "activity": {
-    "commits": 68,
+    "commits": 67,
     "first": "2025-12-18",
     "last": "2026-06-09"
    },
@@ -6906,10 +6906,10 @@
     "gen_servers": 16,
     "test_files": 34,
     "mix_tasks": 2,
-    "bytes": 7425333
+    "bytes": 7411896
    },
    "activity": {
-    "commits": 58,
+    "commits": 55,
     "first": "2026-01-26",
     "last": "2026-06-09"
    },
@@ -6935,10 +6935,10 @@
     "gen_servers": 3,
     "test_files": 51,
     "mix_tasks": 0,
-    "bytes": 1847116
+    "bytes": 1842822
    },
    "activity": {
-    "commits": 91,
+    "commits": 72,
     "first": "2025-12-17",
     "last": "2026-07-26"
    },
@@ -6966,10 +6966,10 @@
     "gen_servers": 4,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 201112
+    "bytes": 200728
    },
    "activity": {
-    "commits": 28,
+    "commits": 25,
     "first": "2026-02-18",
     "last": "2026-06-07"
    },
@@ -6995,10 +6995,10 @@
     "gen_servers": 3,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 178841
+    "bytes": 178457
    },
    "activity": {
-    "commits": 43,
+    "commits": 30,
     "first": "2026-02-01",
     "last": "2026-10-09"
    },
@@ -7006,7 +7006,7 @@
     "prismatic_dd",
     "prismatic_labs"
    ],
-   "size": "175 KB",
+   "size": "174 KB",
    "search": "prismatic_ollama prismatic_ollama is a standalone otp application providing a clean, fully typed interface to local ollama ai models. it wraps the ollama http api behind a facade pattern with 10 public functions, all introspectable by the prismatic api auto-discovery system.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_ollama"
   },
@@ -7028,17 +7028,17 @@
     "gen_servers": 0,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 169029
+    "bytes": 168307
    },
    "activity": {
-    "commits": 44,
+    "commits": 41,
     "first": "2025-11-16",
     "last": "2026-10-08"
    },
    "dependents": [
     "prismatic_detection_engine"
    ],
-   "size": "165 KB",
+   "size": "164 KB",
    "search": "prismatic_osint_business_financial domain aggregation layer for business and financial intelligence, unifying data from 8 international osint sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_business_financial"
   },
@@ -7060,10 +7060,10 @@
     "gen_servers": 12,
     "test_files": 65,
     "mix_tasks": 6,
-    "bytes": 1836219
+    "bytes": 1835835
    },
    "activity": {
-    "commits": 221,
+    "commits": 146,
     "first": "2025-11-16",
     "last": "2026-10-21"
    },
@@ -7107,10 +7107,10 @@
     "gen_servers": 0,
     "test_files": 16,
     "mix_tasks": 0,
-    "bytes": 212531
+    "bytes": 211809
    },
    "activity": {
-    "commits": 52,
+    "commits": 51,
     "first": "2025-11-16",
     "last": "2026-10-22"
    },
@@ -7118,7 +7118,7 @@
     "prismatic_cer",
     "prismatic_detection_engine"
    ],
-   "size": "208 KB",
+   "size": "207 KB",
    "search": "prismatic_osint_czech_legal domain aggregation layer for czech legal intelligence, correlating data from 4 production czech legal osint sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_czech_legal"
   },
@@ -7205,17 +7205,17 @@
     "gen_servers": 1,
     "test_files": 23,
     "mix_tasks": 0,
-    "bytes": 499500
+    "bytes": 498778
    },
    "activity": {
-    "commits": 33,
+    "commits": 30,
     "first": "2025-11-16",
     "last": "2026-10-09"
    },
    "dependents": [
     "prismatic_detection_engine"
    ],
-   "size": "488 KB",
+   "size": "487 KB",
    "search": "prismatic_osint_social_media domain aggregation layer for social media intelligence (socmint), unifying data from 8 social media osint sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_social_media"
   },
@@ -7242,10 +7242,10 @@
     "gen_servers": 6,
     "test_files": 382,
     "mix_tasks": 8,
-    "bytes": 6095482
+    "bytes": 5965682
    },
    "activity": {
-    "commits": 260,
+    "commits": 254,
     "first": "2025-11-16",
     "last": "2026-10-22"
    },
@@ -7264,7 +7264,7 @@
     "prismatic_perimeter_web",
     "prismatic_web"
    ],
-   "size": "5.8 MB",
+   "size": "5.7 MB",
    "search": "prismatic_osint_sources source adapter implementations and registry for prismatic osint ecosystem with 27,000+ intelligence source definitions.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_sources"
   },
@@ -7285,17 +7285,17 @@
     "gen_servers": 2,
     "test_files": 4,
     "mix_tasks": 0,
-    "bytes": 105337
+    "bytes": 104952
    },
    "activity": {
-    "commits": 24,
+    "commits": 23,
     "first": "2026-02-26",
     "last": "2026-06-07"
    },
    "dependents": [
     "prismatic_web"
    ],
-   "size": "103 KB",
+   "size": "102 KB",
    "search": "prismatic_patterns prismatic patterns is the platform's shared otp pattern library, providing reusable, battle-tested patterns for common distributed systems challenges.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_patterns"
   },
@@ -7321,10 +7321,10 @@
     "gen_servers": 32,
     "test_files": 82,
     "mix_tasks": 0,
-    "bytes": 2710770
+    "bytes": 2710386
    },
    "activity": {
-    "commits": 148,
+    "commits": 143,
     "first": "2025-12-28",
     "last": "2026-10-22"
    },
@@ -7355,10 +7355,10 @@
     "gen_servers": 5,
     "test_files": 17,
     "mix_tasks": 0,
-    "bytes": 347542
+    "bytes": 346820
    },
    "activity": {
-    "commits": 53,
+    "commits": 50,
     "first": "2025-12-26",
     "last": "2026-07-14"
    },
@@ -7392,10 +7392,10 @@
     "gen_servers": 30,
     "test_files": 89,
     "mix_tasks": 0,
-    "bytes": 2901235
+    "bytes": 2900851
    },
    "activity": {
-    "commits": 77,
+    "commits": 76,
     "first": "2026-01-31",
     "last": "2026-10-21"
    },
@@ -7425,10 +7425,10 @@
     "gen_servers": 5,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 259642
+    "bytes": 259257
    },
    "activity": {
-    "commits": 36,
+    "commits": 34,
     "first": "2026-02-17",
     "last": "2026-06-07"
    },
@@ -7437,7 +7437,7 @@
     "prismatic_dd",
     "prismatic_web"
    ],
-   "size": "254 KB",
+   "size": "253 KB",
    "search": "prismatic_power_graph prismatic powergraph is a high-performance, versioned graph storage engine designed to bridge the gap between in-memory transactional speed and persistent graph analytical capabilities.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_power_graph"
   },
@@ -7460,10 +7460,10 @@
     "gen_servers": 4,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 156855
+    "bytes": 156797
    },
    "activity": {
-    "commits": 35,
+    "commits": 34,
     "first": "2025-12-13",
     "last": "2026-06-09"
    },
@@ -7673,10 +7673,10 @@
     "gen_servers": 41,
     "test_files": 68,
     "mix_tasks": 3,
-    "bytes": 2631624
+    "bytes": 2630902
    },
    "activity": {
-    "commits": 165,
+    "commits": 150,
     "first": "2025-12-23",
     "last": "2026-10-21"
    },
@@ -7737,10 +7737,10 @@
     "gen_servers": 10,
     "test_files": 40,
     "mix_tasks": 2,
-    "bytes": 1396371
+    "bytes": 1386093
    },
    "activity": {
-    "commits": 161,
+    "commits": 160,
     "first": "2025-09-16",
     "last": "2026-07-14"
    },
@@ -7773,10 +7773,10 @@
     "gen_servers": 1,
     "test_files": 29,
     "mix_tasks": 0,
-    "bytes": 926103
+    "bytes": 925719
    },
    "activity": {
-    "commits": 144,
+    "commits": 117,
     "first": "2025-09-16",
     "last": "2026-10-08"
    },
@@ -7826,10 +7826,10 @@
     "gen_servers": 1,
     "test_files": 15,
     "mix_tasks": 4,
-    "bytes": 268976
+    "bytes": 259408
    },
    "activity": {
-    "commits": 85,
+    "commits": 72,
     "first": "2025-11-23",
     "last": "2026-10-21"
    },
@@ -7837,7 +7837,7 @@
     "prismatic",
     "prismatic_web"
    ],
-   "size": "263 KB",
+   "size": "253 KB",
    "search": "prismatic_storage_duckdb duckdb storage backend integration for analytical queries, columnar storage, and in-process data warehousing.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_duckdb"
   },
@@ -7858,10 +7858,10 @@
     "gen_servers": 0,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 89708
+    "bytes": 82943
    },
    "activity": {
-    "commits": 86,
+    "commits": 69,
     "first": "2025-09-16",
     "last": "2026-07-26"
    },
@@ -7872,7 +7872,7 @@
     "prismatic_tracking",
     "prismatic_web"
    ],
-   "size": "88 KB",
+   "size": "81 KB",
    "search": "prismatic_storage_ecto ecto storage abstraction layer providing sql database integration, migrations, and relational data management.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_ecto"
   },
@@ -7893,10 +7893,10 @@
     "gen_servers": 0,
     "test_files": 6,
     "mix_tasks": 0,
-    "bytes": 212697
+    "bytes": 201182
    },
    "activity": {
-    "commits": 56,
+    "commits": 54,
     "first": "2025-09-16",
     "last": "2026-06-09"
    },
@@ -7906,7 +7906,7 @@
     "prismatic_cer",
     "prismatic_tracking"
    ],
-   "size": "208 KB",
+   "size": "196 KB",
    "search": "prismatic_storage_ets ets (erlang term storage) in-memory key-value storage backend for distributed caching and real-time data access.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_ets"
   },
@@ -7927,10 +7927,10 @@
     "gen_servers": 1,
     "test_files": 11,
     "mix_tasks": 3,
-    "bytes": 8275641
+    "bytes": 8275257
    },
    "activity": {
-    "commits": 196,
+    "commits": 173,
     "first": "2025-09-16",
     "last": "2026-07-11"
    },
@@ -7960,10 +7960,10 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 221666
+    "bytes": 221282
    },
    "activity": {
-    "commits": 110,
+    "commits": 74,
     "first": "2025-09-16",
     "last": "2026-06-09"
    },
@@ -7993,10 +7993,10 @@
     "gen_servers": 1,
     "test_files": 5,
     "mix_tasks": 0,
-    "bytes": 113322
+    "bytes": 112938
    },
    "activity": {
-    "commits": 76,
+    "commits": 67,
     "first": "2025-09-16",
     "last": "2026-07-11"
    },
@@ -8004,7 +8004,7 @@
     "prismatic",
     "prismatic_osint_core"
    ],
-   "size": "111 KB",
+   "size": "110 KB",
    "search": "prismatic_storage_redis redis cache backend integration for distributed caching, sessions, and high-performance data structures.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_redis"
   },
@@ -8025,10 +8025,10 @@
     "gen_servers": 4,
     "test_files": 10,
     "mix_tasks": 1,
-    "bytes": 204181
+    "bytes": 203459
    },
    "activity": {
-    "commits": 34,
+    "commits": 33,
     "first": "2026-02-09",
     "last": "2026-06-07"
    },
@@ -8056,10 +8056,10 @@
     "gen_servers": 5,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 285018
+    "bytes": 283957
    },
    "activity": {
-    "commits": 47,
+    "commits": 45,
     "first": "2026-02-23",
     "last": "2026-10-20"
    },
@@ -8067,7 +8067,7 @@
     "prismatic_health",
     "prismatic_web"
    ],
-   "size": "278 KB",
+   "size": "277 KB",
    "search": "prismatic_system prismatic system is the platform-wide system intelligence and self-healing engine for the prismatic platform. it provides crash intelligence analysis, structured event routing, automatic healing of degraded services, persistent event storage, real-time stream…",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_system"
   },
@@ -8086,10 +8086,10 @@
     "gen_servers": 14,
     "test_files": 14,
     "mix_tasks": 1,
-    "bytes": 573681
+    "bytes": 573297
    },
    "activity": {
-    "commits": 84,
+    "commits": 82,
     "first": "2025-12-17",
     "last": "2026-10-20"
    },
@@ -8181,10 +8181,10 @@
     "gen_servers": 18,
     "test_files": 13,
     "mix_tasks": 3,
-    "bytes": 709510
+    "bytes": 709126
    },
    "activity": {
-    "commits": 73,
+    "commits": 60,
     "first": "2025-12-23",
     "last": "2026-07-12"
    },
@@ -8214,10 +8214,10 @@
     "gen_servers": 8,
     "test_files": 38,
     "mix_tasks": 1,
-    "bytes": 1385282
+    "bytes": 1384897
    },
    "activity": {
-    "commits": 120,
+    "commits": 119,
     "first": "2025-12-14",
     "last": "2026-10-21"
    },
@@ -8276,10 +8276,10 @@
     "gen_servers": 93,
     "test_files": 1365,
     "mix_tasks": 44,
-    "bytes": 113669323
+    "bytes": 112942147
    },
    "activity": {
-    "commits": 1918,
+    "commits": 1900,
     "first": "2025-09-16",
     "last": "2026-10-22"
    },
@@ -8287,7 +8287,7 @@
     "prismatic_api",
     "prismatic_crawler"
    ],
-   "size": "108.4 MB",
+   "size": "107.7 MB",
    "search": "prismatic_web prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_web"
   }
@@ -8309,10 +8309,10 @@
      "gen_servers": 4,
      "test_files": 19,
      "mix_tasks": 1,
-     "bytes": 232322
+     "bytes": 231938
     },
     "activity": {
-     "commits": 125,
+     "commits": 85,
      "first": "2025-10-01",
      "last": "2026-10-20"
     },
@@ -8407,10 +8407,10 @@
      "gen_servers": 1,
      "test_files": 15,
      "mix_tasks": 0,
-     "bytes": 183323
+     "bytes": 182939
     },
     "activity": {
-     "commits": 54,
+     "commits": 48,
      "first": "2025-11-16",
      "last": "2026-06-09"
     },
@@ -8499,10 +8499,10 @@
      "gen_servers": 0,
      "test_files": 5,
      "mix_tasks": 0,
-     "bytes": 98699
+     "bytes": 98315
     },
     "activity": {
-     "commits": 15,
+     "commits": 14,
      "first": "2026-03-07",
      "last": "2026-06-07"
     },
@@ -8531,17 +8531,17 @@
      "gen_servers": 0,
      "test_files": 10,
      "mix_tasks": 0,
-     "bytes": 169029
+     "bytes": 168307
     },
     "activity": {
-     "commits": 44,
+     "commits": 41,
      "first": "2025-11-16",
      "last": "2026-10-08"
     },
     "dependents": [
      "prismatic_detection_engine"
     ],
-    "size": "165 KB",
+    "size": "164 KB",
     "search": "prismatic_osint_business_financial domain aggregation layer for business and financial intelligence, unifying data from 8 international osint sources.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_business_financial"
    },
@@ -8563,10 +8563,10 @@
      "gen_servers": 12,
      "test_files": 65,
      "mix_tasks": 6,
-     "bytes": 1836219
+     "bytes": 1835835
     },
     "activity": {
-     "commits": 221,
+     "commits": 146,
      "first": "2025-11-16",
      "last": "2026-10-21"
     },
@@ -8610,10 +8610,10 @@
      "gen_servers": 0,
      "test_files": 16,
      "mix_tasks": 0,
-     "bytes": 212531
+     "bytes": 211809
     },
     "activity": {
-     "commits": 52,
+     "commits": 51,
      "first": "2025-11-16",
      "last": "2026-10-22"
     },
@@ -8621,7 +8621,7 @@
      "prismatic_cer",
      "prismatic_detection_engine"
     ],
-    "size": "208 KB",
+    "size": "207 KB",
     "search": "prismatic_osint_czech_legal domain aggregation layer for czech legal intelligence, correlating data from 4 production czech legal osint sources.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_czech_legal"
    },
@@ -8708,17 +8708,17 @@
      "gen_servers": 1,
      "test_files": 23,
      "mix_tasks": 0,
-     "bytes": 499500
+     "bytes": 498778
     },
     "activity": {
-     "commits": 33,
+     "commits": 30,
      "first": "2025-11-16",
      "last": "2026-10-09"
     },
     "dependents": [
      "prismatic_detection_engine"
     ],
-    "size": "488 KB",
+    "size": "487 KB",
     "search": "prismatic_osint_social_media domain aggregation layer for social media intelligence (socmint), unifying data from 8 social media osint sources.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_social_media"
    },
@@ -8745,10 +8745,10 @@
      "gen_servers": 6,
      "test_files": 382,
      "mix_tasks": 8,
-     "bytes": 6095482
+     "bytes": 5965682
     },
     "activity": {
-     "commits": 260,
+     "commits": 254,
      "first": "2025-11-16",
      "last": "2026-10-22"
     },
@@ -8767,7 +8767,7 @@
      "prismatic_perimeter_web",
      "prismatic_web"
     ],
-    "size": "5.8 MB",
+    "size": "5.7 MB",
     "search": "prismatic_osint_sources source adapter implementations and registry for prismatic osint ecosystem with 27,000+ intelligence source definitions.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_osint_sources"
    },
@@ -8853,10 +8853,10 @@
      "gen_servers": 8,
      "test_files": 38,
      "mix_tasks": 1,
-     "bytes": 1385282
+     "bytes": 1384897
     },
     "activity": {
-     "commits": 120,
+     "commits": 119,
      "first": "2025-12-14",
      "last": "2026-10-21"
     },
@@ -8892,17 +8892,17 @@
      "gen_servers": 6,
      "test_files": 68,
      "mix_tasks": 12,
-     "bytes": 2719947
+     "bytes": 2654628
     },
     "activity": {
-     "commits": 195,
+     "commits": 194,
      "first": "2025-12-01",
      "last": "2026-10-22"
     },
     "dependents": [
      "prismatic_web"
     ],
-    "size": "2.6 MB",
+    "size": "2.5 MB",
     "search": "prismatic_cer prismatic_cer is a specialized, production-grade compliance platform enabling critical infrastructure operators (cios) in the czech republic to achieve and maintain adherence to national legislation, specifically law 266/2025 sb.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_cer"
    },
@@ -8924,10 +8924,10 @@
      "gen_servers": 6,
      "test_files": 51,
      "mix_tasks": 0,
-     "bytes": 1026893
+     "bytes": 1026171
     },
     "activity": {
-     "commits": 64,
+     "commits": 61,
      "first": "2025-12-13",
      "last": "2026-06-09"
     },
@@ -8936,7 +8936,7 @@
      "prismatic_perimeter",
      "prismatic_perimeter_web"
     ],
-    "size": "1003 KB",
+    "size": "1002 KB",
     "search": "prismatic_compliance prismatic_compliance is an automated, declarative compliance assessment and reporting framework within the prismatic platform.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_compliance"
    },
@@ -8964,10 +8964,10 @@
      "gen_servers": 8,
      "test_files": 182,
      "mix_tasks": 7,
-     "bytes": 3113595
+     "bytes": 3110686
     },
     "activity": {
-     "commits": 196,
+     "commits": 159,
      "first": "2026-02-06",
      "last": "2026-10-20"
     },
@@ -8999,10 +8999,10 @@
      "gen_servers": 2,
      "test_files": 16,
      "mix_tasks": 5,
-     "bytes": 240495
+     "bytes": 240110
     },
     "activity": {
-     "commits": 68,
+     "commits": 66,
      "first": "2025-12-28",
      "last": "2026-08-30"
     },
@@ -9010,7 +9010,7 @@
      "prismatic_hawkeye_web",
      "prismatic_web"
     ],
-    "size": "235 KB",
+    "size": "234 KB",
     "search": "prismatic_hawkeye prismatic_hawkeye is designed as the dedicated domain application for the prismatic platform's advanced visitor intelligence and probabilistic decision-maker inference capabilities.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_hawkeye"
    },
@@ -9031,15 +9031,15 @@
      "gen_servers": 0,
      "test_files": 13,
      "mix_tasks": 0,
-     "bytes": 93877
+     "bytes": 93492
     },
     "activity": {
-     "commits": 40,
+     "commits": 39,
      "first": "2025-12-28",
      "last": "2026-08-29"
     },
     "dependents": [],
-    "size": "92 KB",
+    "size": "91 KB",
     "search": "prismatic_hawkeye_web prismatic_hawkeye_web is designed as the dedicated web application within the prismatic platform, serving as the primary user interface and api gateway for hawkeye's visitor intelligence domain.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_hawkeye_web"
    },
@@ -9062,10 +9062,10 @@
      "gen_servers": 5,
      "test_files": 5,
      "mix_tasks": 0,
-     "bytes": 259642
+     "bytes": 259257
     },
     "activity": {
-     "commits": 36,
+     "commits": 34,
      "first": "2026-02-17",
      "last": "2026-06-07"
     },
@@ -9074,7 +9074,7 @@
      "prismatic_dd",
      "prismatic_web"
     ],
-    "size": "254 KB",
+    "size": "253 KB",
     "search": "prismatic_power_graph prismatic powergraph is a high-performance, versioned graph storage engine designed to bridge the gap between in-memory transactional speed and persistent graph analytical capabilities.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_power_graph"
    },
@@ -9097,10 +9097,10 @@
      "gen_servers": 4,
      "test_files": 12,
      "mix_tasks": 0,
-     "bytes": 156855
+     "bytes": 156797
     },
     "activity": {
-     "commits": 35,
+     "commits": 34,
      "first": "2025-12-13",
      "last": "2026-06-09"
     },
@@ -9159,15 +9159,15 @@
      "gen_servers": 1,
      "test_files": 10,
      "mix_tasks": 0,
-     "bytes": 109206
+     "bytes": 108484
     },
     "activity": {
-     "commits": 39,
+     "commits": 38,
      "first": "2025-12-15",
      "last": "2026-06-09"
     },
     "dependents": [],
-    "size": "107 KB",
+    "size": "106 KB",
     "search": "prismatic_auth prismatic_auth serves as the native, multi-model authorization system for the prismatic platform, implementing sophisticated access control lists (acl), role-based access control (rbac), and attribute-based access control (abac) patterns.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_auth"
    },
@@ -9193,10 +9193,10 @@
      "gen_servers": 32,
      "test_files": 82,
      "mix_tasks": 0,
-     "bytes": 2710770
+     "bytes": 2710386
     },
     "activity": {
-     "commits": 148,
+     "commits": 143,
      "first": "2025-12-28",
      "last": "2026-10-22"
     },
@@ -9227,10 +9227,10 @@
      "gen_servers": 5,
      "test_files": 17,
      "mix_tasks": 0,
-     "bytes": 347542
+     "bytes": 346820
     },
     "activity": {
-     "commits": 53,
+     "commits": 50,
      "first": "2025-12-26",
      "last": "2026-07-14"
     },
@@ -9264,10 +9264,10 @@
      "gen_servers": 30,
      "test_files": 89,
      "mix_tasks": 0,
-     "bytes": 2901235
+     "bytes": 2900851
     },
     "activity": {
-     "commits": 77,
+     "commits": 76,
      "first": "2026-01-31",
      "last": "2026-10-21"
     },
@@ -9327,10 +9327,10 @@
      "gen_servers": 4,
      "test_files": 7,
      "mix_tasks": 0,
-     "bytes": 1550616
+     "bytes": 1549894
     },
     "activity": {
-     "commits": 55,
+     "commits": 54,
      "first": "2026-01-27",
      "last": "2026-08-30"
     },
@@ -9361,10 +9361,10 @@
      "gen_servers": 10,
      "test_files": 147,
      "mix_tasks": 1,
-     "bytes": 4461329
+     "bytes": 4460944
     },
     "activity": {
-     "commits": 97,
+     "commits": 96,
      "first": "2025-12-20",
      "last": "2026-06-09"
     },
@@ -9392,10 +9392,10 @@
      "gen_servers": 2,
      "test_files": 29,
      "mix_tasks": 0,
-     "bytes": 701744
+     "bytes": 701360
     },
     "activity": {
-     "commits": 70,
+     "commits": 63,
      "first": "2026-01-27",
      "last": "2026-07-26"
     },
@@ -9427,15 +9427,15 @@
      "gen_servers": 0,
      "test_files": 15,
      "mix_tasks": 0,
-     "bytes": 641748
+     "bytes": 627138
     },
     "activity": {
-     "commits": 79,
+     "commits": 76,
      "first": "2025-11-16",
      "last": "2026-10-08"
     },
     "dependents": [],
-    "size": "627 KB",
+    "size": "612 KB",
     "search": "prismatic_detection_engine prismatic_detection_engine is a universal, multi-vector detection and comparison platform engineered for advanced white-hat intelligence operations within the prismatic platform.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_detection_engine"
    },
@@ -9454,10 +9454,10 @@
      "gen_servers": 4,
      "test_files": 12,
      "mix_tasks": 0,
-     "bytes": 212984
+     "bytes": 212600
     },
     "activity": {
-     "commits": 18,
+     "commits": 15,
      "first": "2026-03-28",
      "last": "2026-07-26"
     },
@@ -9547,15 +9547,15 @@
      "gen_servers": 0,
      "test_files": 6,
      "mix_tasks": 0,
-     "bytes": 89642
+     "bytes": 89258
     },
     "activity": {
-     "commits": 103,
+     "commits": 58,
      "first": "2025-12-20",
      "last": "2026-06-07"
     },
     "dependents": [],
-    "size": "88 KB",
+    "size": "87 KB",
     "search": "prismatic_lean ",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_lean"
    },
@@ -9576,10 +9576,10 @@
      "gen_servers": 1,
      "test_files": 25,
      "mix_tasks": 0,
-     "bytes": 1036492
+     "bytes": 1036108
     },
     "activity": {
-     "commits": 78,
+     "commits": 67,
      "first": "2025-11-17",
      "last": "2026-06-09"
     },
@@ -9641,10 +9641,10 @@
      "gen_servers": 1,
      "test_files": 498,
      "mix_tasks": 1,
-     "bytes": 5765155
+     "bytes": 5764770
     },
     "activity": {
-     "commits": 68,
+     "commits": 67,
      "first": "2025-12-18",
      "last": "2026-06-09"
     },
@@ -9673,10 +9673,10 @@
      "gen_servers": 16,
      "test_files": 34,
      "mix_tasks": 2,
-     "bytes": 7425333
+     "bytes": 7411896
     },
     "activity": {
-     "commits": 58,
+     "commits": 55,
      "first": "2026-01-26",
      "last": "2026-06-09"
     },
@@ -9702,10 +9702,10 @@
      "gen_servers": 3,
      "test_files": 51,
      "mix_tasks": 0,
-     "bytes": 1847116
+     "bytes": 1842822
     },
     "activity": {
-     "commits": 91,
+     "commits": 72,
      "first": "2025-12-17",
      "last": "2026-07-26"
     },
@@ -9733,10 +9733,10 @@
      "gen_servers": 4,
      "test_files": 12,
      "mix_tasks": 0,
-     "bytes": 201112
+     "bytes": 200728
     },
     "activity": {
-     "commits": 28,
+     "commits": 25,
      "first": "2026-02-18",
      "last": "2026-06-07"
     },
@@ -9764,17 +9764,17 @@
      "gen_servers": 2,
      "test_files": 4,
      "mix_tasks": 0,
-     "bytes": 105337
+     "bytes": 104952
     },
     "activity": {
-     "commits": 24,
+     "commits": 23,
      "first": "2026-02-26",
      "last": "2026-06-07"
     },
     "dependents": [
      "prismatic_web"
     ],
-    "size": "103 KB",
+    "size": "102 KB",
     "search": "prismatic_patterns prismatic patterns is the platform's shared otp pattern library, providing reusable, battle-tested patterns for common distributed systems challenges.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_patterns"
    },
@@ -9890,10 +9890,10 @@
      "gen_servers": 33,
      "test_files": 41,
      "mix_tasks": 5,
-     "bytes": 1852796
+     "bytes": 1852412
     },
     "activity": {
-     "commits": 192,
+     "commits": 191,
      "first": "2025-10-01",
      "last": "2026-10-20"
     },
@@ -9924,10 +9924,10 @@
      "gen_servers": 3,
      "test_files": 17,
      "mix_tasks": 0,
-     "bytes": 196941
+     "bytes": 196557
     },
     "activity": {
-     "commits": 61,
+     "commits": 60,
      "first": "2025-10-12",
      "last": "2026-06-09"
     },
@@ -9956,10 +9956,10 @@
      "gen_servers": 6,
      "test_files": 27,
      "mix_tasks": 0,
-     "bytes": 703348
+     "bytes": 702964
     },
     "activity": {
-     "commits": 98,
+     "commits": 93,
      "first": "2025-11-16",
      "last": "2026-07-26"
     },
@@ -9970,7 +9970,7 @@
      "prismatic_osint_sources",
      "prismatic_prisc"
     ],
-    "size": "687 KB",
+    "size": "686 KB",
     "search": "prismatic_blackboard prismatic_blackboard implements the classic blackboard architecture pattern, serving as a central, shared knowledge repository for multi-agent collaboration and loosely-coupled component coordination within the prismatic platform.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_blackboard"
    },
@@ -9993,10 +9993,10 @@
      "gen_servers": 38,
      "test_files": 232,
      "mix_tasks": 16,
-     "bytes": 4638287
+     "bytes": 4631951
     },
     "activity": {
-     "commits": 289,
+     "commits": 286,
      "first": "2025-10-31",
      "last": "2026-07-14"
     },
@@ -10057,7 +10057,7 @@
      "bytes": 46614
     },
     "activity": {
-     "commits": 27,
+     "commits": 26,
      "first": "2026-01-30",
      "last": "2026-08-29"
     },
@@ -10083,10 +10083,10 @@
      "gen_servers": 4,
      "test_files": 11,
      "mix_tasks": 0,
-     "bytes": 168888
+     "bytes": 168504
     },
     "activity": {
-     "commits": 35,
+     "commits": 23,
      "first": "2026-02-18",
      "last": "2026-06-07"
     },
@@ -10113,10 +10113,10 @@
      "gen_servers": 38,
      "test_files": 106,
      "mix_tasks": 8,
-     "bytes": 3154861
+     "bytes": 3154477
     },
     "activity": {
-     "commits": 252,
+     "commits": 251,
      "first": "2025-10-08",
      "last": "2026-10-21"
     },
@@ -10146,10 +10146,10 @@
      "gen_servers": 3,
      "test_files": 12,
      "mix_tasks": 0,
-     "bytes": 178841
+     "bytes": 178457
     },
     "activity": {
-     "commits": 43,
+     "commits": 30,
      "first": "2026-02-01",
      "last": "2026-10-09"
     },
@@ -10157,7 +10157,7 @@
      "prismatic_dd",
      "prismatic_labs"
     ],
-    "size": "175 KB",
+    "size": "174 KB",
     "search": "prismatic_ollama prismatic_ollama is a standalone otp application providing a clean, fully typed interface to local ollama ai models. it wraps the ollama http api behind a facade pattern with 10 public functions, all introspectable by the prismatic api auto-discovery system.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_ollama"
    },
@@ -10178,10 +10178,10 @@
      "gen_servers": 18,
      "test_files": 13,
      "mix_tasks": 3,
-     "bytes": 709510
+     "bytes": 709126
     },
     "activity": {
-     "commits": 73,
+     "commits": 60,
      "first": "2025-12-23",
      "last": "2026-07-12"
     },
@@ -10220,7 +10220,7 @@
      "gen_servers": 0,
      "test_files": 7,
      "mix_tasks": 0,
-     "bytes": 291856
+     "bytes": 291472
     },
     "activity": {
      "commits": 24,
@@ -10249,7 +10249,7 @@
      "gen_servers": 0,
      "test_files": 9,
      "mix_tasks": 0,
-     "bytes": 149694
+     "bytes": 149310
     },
     "activity": {
      "commits": 18,
@@ -10281,10 +10281,10 @@
      "gen_servers": 0,
      "test_files": 8,
      "mix_tasks": 0,
-     "bytes": 94521
+     "bytes": 94137
     },
     "activity": {
-     "commits": 19,
+     "commits": 18,
      "first": "2026-02-07",
      "last": "2026-08-30"
     },
@@ -10310,10 +10310,10 @@
      "gen_servers": 0,
      "test_files": 8,
      "mix_tasks": 0,
-     "bytes": 138147
+     "bytes": 137762
     },
     "activity": {
-     "commits": 22,
+     "commits": 21,
      "first": "2026-02-07",
      "last": "2026-08-30"
     },
@@ -10339,10 +10339,10 @@
      "gen_servers": 0,
      "test_files": 9,
      "mix_tasks": 0,
-     "bytes": 104416
+     "bytes": 104032
     },
     "activity": {
-     "commits": 22,
+     "commits": 19,
      "first": "2026-02-07",
      "last": "2026-08-30"
     },
@@ -10370,10 +10370,10 @@
      "gen_servers": 0,
      "test_files": 8,
      "mix_tasks": 0,
-     "bytes": 120192
+     "bytes": 119808
     },
     "activity": {
-     "commits": 25,
+     "commits": 21,
      "first": "2026-02-07",
      "last": "2026-08-30"
     },
@@ -10401,17 +10401,17 @@
      "gen_servers": 0,
      "test_files": 5,
      "mix_tasks": 0,
-     "bytes": 72522
+     "bytes": 72139
     },
     "activity": {
-     "commits": 20,
+     "commits": 19,
      "first": "2026-02-07",
      "last": "2026-08-30"
     },
     "dependents": [
      "ai_compliance_audit"
     ],
-    "size": "71 KB",
+    "size": "70 KB",
     "search": "app_ai_value_align value elicitation, assessment, and integration engine for ai systems within the prismatic platform.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/app_ai_value_align"
    },
@@ -10430,10 +10430,10 @@
      "gen_servers": 6,
      "test_files": 2,
      "mix_tasks": 0,
-     "bytes": 283799
+     "bytes": 283415
     },
     "activity": {
-     "commits": 27,
+     "commits": 26,
      "first": "2026-02-07",
      "last": "2026-08-30"
     },
@@ -10496,10 +10496,10 @@
      "gen_servers": 41,
      "test_files": 68,
      "mix_tasks": 3,
-     "bytes": 2631624
+     "bytes": 2630902
     },
     "activity": {
-     "commits": 165,
+     "commits": 150,
      "first": "2025-12-23",
      "last": "2026-10-21"
     },
@@ -10536,10 +10536,10 @@
      "gen_servers": 48,
      "test_files": 277,
      "mix_tasks": 9,
-     "bytes": 5784602
+     "bytes": 5427066
     },
     "activity": {
-     "commits": 248,
+     "commits": 246,
      "first": "2025-11-14",
      "last": "2026-10-20"
     },
@@ -10549,7 +10549,7 @@
      "prismatic_compliance",
      "prismatic_ir_pvm_web"
     ],
-    "size": "5.5 MB",
+    "size": "5.2 MB",
     "search": "prismatic_ir_pvm prismatic_ir_pvm is a revolutionary workflow engine within the prismatic platform, designed to bridge the gap between human intent and machine execution for complex, dynamic processes.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_ir_pvm"
    },
@@ -10571,10 +10571,10 @@
      "gen_servers": 0,
      "test_files": 15,
      "mix_tasks": 0,
-     "bytes": 218402
+     "bytes": 218018
     },
     "activity": {
-     "commits": 59,
+     "commits": 57,
      "first": "2025-11-14",
      "last": "2026-08-29"
     },
@@ -10603,10 +10603,10 @@
      "gen_servers": 10,
      "test_files": 40,
      "mix_tasks": 2,
-     "bytes": 1396371
+     "bytes": 1386093
     },
     "activity": {
-     "commits": 161,
+     "commits": 160,
      "first": "2025-09-16",
      "last": "2026-07-14"
     },
@@ -10639,10 +10639,10 @@
      "gen_servers": 1,
      "test_files": 29,
      "mix_tasks": 0,
-     "bytes": 926103
+     "bytes": 925719
     },
     "activity": {
-     "commits": 144,
+     "commits": 117,
      "first": "2025-09-16",
      "last": "2026-10-08"
     },
@@ -10692,10 +10692,10 @@
      "gen_servers": 1,
      "test_files": 15,
      "mix_tasks": 4,
-     "bytes": 268976
+     "bytes": 259408
     },
     "activity": {
-     "commits": 85,
+     "commits": 72,
      "first": "2025-11-23",
      "last": "2026-10-21"
     },
@@ -10703,7 +10703,7 @@
      "prismatic",
      "prismatic_web"
     ],
-    "size": "263 KB",
+    "size": "253 KB",
     "search": "prismatic_storage_duckdb duckdb storage backend integration for analytical queries, columnar storage, and in-process data warehousing.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_duckdb"
    },
@@ -10724,10 +10724,10 @@
      "gen_servers": 0,
      "test_files": 5,
      "mix_tasks": 0,
-     "bytes": 89708
+     "bytes": 82943
     },
     "activity": {
-     "commits": 86,
+     "commits": 69,
      "first": "2025-09-16",
      "last": "2026-07-26"
     },
@@ -10738,7 +10738,7 @@
      "prismatic_tracking",
      "prismatic_web"
     ],
-    "size": "88 KB",
+    "size": "81 KB",
     "search": "prismatic_storage_ecto ecto storage abstraction layer providing sql database integration, migrations, and relational data management.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_ecto"
    },
@@ -10759,10 +10759,10 @@
      "gen_servers": 0,
      "test_files": 6,
      "mix_tasks": 0,
-     "bytes": 212697
+     "bytes": 201182
     },
     "activity": {
-     "commits": 56,
+     "commits": 54,
      "first": "2025-09-16",
      "last": "2026-06-09"
     },
@@ -10772,7 +10772,7 @@
      "prismatic_cer",
      "prismatic_tracking"
     ],
-    "size": "208 KB",
+    "size": "196 KB",
     "search": "prismatic_storage_ets ets (erlang term storage) in-memory key-value storage backend for distributed caching and real-time data access.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_ets"
    },
@@ -10793,10 +10793,10 @@
      "gen_servers": 1,
      "test_files": 11,
      "mix_tasks": 3,
-     "bytes": 8275641
+     "bytes": 8275257
     },
     "activity": {
-     "commits": 196,
+     "commits": 173,
      "first": "2025-09-16",
      "last": "2026-07-11"
     },
@@ -10826,10 +10826,10 @@
      "gen_servers": 0,
      "test_files": 8,
      "mix_tasks": 0,
-     "bytes": 221666
+     "bytes": 221282
     },
     "activity": {
-     "commits": 110,
+     "commits": 74,
      "first": "2025-09-16",
      "last": "2026-06-09"
     },
@@ -10859,10 +10859,10 @@
      "gen_servers": 1,
      "test_files": 5,
      "mix_tasks": 0,
-     "bytes": 113322
+     "bytes": 112938
     },
     "activity": {
-     "commits": 76,
+     "commits": 67,
      "first": "2025-09-16",
      "last": "2026-07-11"
     },
@@ -10870,7 +10870,7 @@
      "prismatic",
      "prismatic_osint_core"
     ],
-    "size": "111 KB",
+    "size": "110 KB",
     "search": "prismatic_storage_redis redis cache backend integration for distributed caching, sessions, and high-performance data structures.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_storage_redis"
    }
@@ -10913,10 +10913,10 @@
      "gen_servers": 491,
      "test_files": 1388,
      "mix_tasks": 348,
-     "bytes": 129814865
+     "bytes": 129533511
     },
     "activity": {
-     "commits": 1616,
+     "commits": 1605,
      "first": "2025-09-16",
      "last": "2026-10-22"
     },
@@ -10939,7 +10939,7 @@
      "prismatic_visitor_intelligence",
      "prismatic_web"
     ],
-    "size": "123.8 MB",
+    "size": "123.5 MB",
     "search": "prismatic supervision strategy: :one_for_one - independent failure isolation. each child can crash and restart without affecting siblings.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic"
    },
@@ -10967,10 +10967,10 @@
      "gen_servers": 29,
      "test_files": 135,
      "mix_tasks": 2,
-     "bytes": 3085491
+     "bytes": 3084430
     },
     "activity": {
-     "commits": 167,
+     "commits": 155,
      "first": "2026-01-31",
      "last": "2026-10-21"
     },
@@ -10994,10 +10994,10 @@
      "gen_servers": 27,
      "test_files": 220,
      "mix_tasks": 6,
-     "bytes": 4716557
+     "bytes": 4372168
     },
     "activity": {
-     "commits": 251,
+     "commits": 248,
      "first": "2025-10-03",
      "last": "2026-10-21"
     },
@@ -11039,7 +11039,7 @@
      "prismatic_visitor_intelligence",
      "prismatic_web"
     ],
-    "size": "4.5 MB",
+    "size": "4.2 MB",
     "search": "prismatic_core prismatic_core serves as the architectural backbone of the prismatic platform, a sophisticated intelligence and analytics ecosystem.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_core"
    },
@@ -11093,10 +11093,10 @@
      "gen_servers": 14,
      "test_files": 27,
      "mix_tasks": 6,
-     "bytes": 512127
+     "bytes": 511405
     },
     "activity": {
-     "commits": 109,
+     "commits": 106,
      "first": "2025-10-06",
      "last": "2026-10-21"
     },
@@ -11106,7 +11106,7 @@
      "prismatic_mcp",
      "prismatic_web"
     ],
-    "size": "500 KB",
+    "size": "499 KB",
     "search": "prismatic_kernel prismatic_kernel serves as the autonomous, self-healing core component of the prismatic platform, embodying principles of autonomic computing for robust system health management.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_kernel"
    },
@@ -11160,10 +11160,10 @@
      "gen_servers": 4,
      "test_files": 10,
      "mix_tasks": 1,
-     "bytes": 204181
+     "bytes": 203459
     },
     "activity": {
-     "commits": 34,
+     "commits": 33,
      "first": "2026-02-09",
      "last": "2026-06-07"
     },
@@ -11191,10 +11191,10 @@
      "gen_servers": 5,
      "test_files": 10,
      "mix_tasks": 0,
-     "bytes": 285018
+     "bytes": 283957
     },
     "activity": {
-     "commits": 47,
+     "commits": 45,
      "first": "2026-02-23",
      "last": "2026-10-20"
     },
@@ -11202,7 +11202,7 @@
      "prismatic_health",
      "prismatic_web"
     ],
-    "size": "278 KB",
+    "size": "277 KB",
     "search": "prismatic_system prismatic system is the platform-wide system intelligence and self-healing engine for the prismatic platform. it provides crash intelligence analysis, structured event routing, automatic healing of degraded services, persistent event storage, real-time stream…",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_system"
    },
@@ -11221,10 +11221,10 @@
      "gen_servers": 14,
      "test_files": 14,
      "mix_tasks": 1,
-     "bytes": 573681
+     "bytes": 573297
     },
     "activity": {
-     "commits": 84,
+     "commits": 82,
      "first": "2025-12-17",
      "last": "2026-10-20"
     },
@@ -11324,7 +11324,7 @@
      "gen_servers": 2,
      "test_files": 17,
      "mix_tasks": 2,
-     "bytes": 127983
+     "bytes": 127599
     },
     "activity": {
      "commits": 9,
@@ -11354,10 +11354,10 @@
      "gen_servers": 4,
      "test_files": 17,
      "mix_tasks": 0,
-     "bytes": 352294
+     "bytes": 351910
     },
     "activity": {
-     "commits": 61,
+     "commits": 60,
      "first": "2026-01-27",
      "last": "2026-06-07"
     },
@@ -11418,10 +11418,10 @@
      "gen_servers": 93,
      "test_files": 1365,
      "mix_tasks": 44,
-     "bytes": 113669323
+     "bytes": 112942147
     },
     "activity": {
-     "commits": 1918,
+     "commits": 1900,
      "first": "2025-09-16",
      "last": "2026-10-22"
     },
@@ -11429,7 +11429,7 @@
      "prismatic_api",
      "prismatic_crawler"
     ],
-    "size": "108.4 MB",
+    "size": "107.7 MB",
     "search": "prismatic_web prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire prismatic platform.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_web"
    }
@@ -11454,10 +11454,10 @@
      "gen_servers": 10,
      "test_files": 25,
      "mix_tasks": 0,
-     "bytes": 517365
+     "bytes": 516980
     },
     "activity": {
-     "commits": 47,
+     "commits": 46,
      "first": "2026-02-11",
      "last": "2026-08-29"
     },
@@ -11516,15 +11516,15 @@
      "gen_servers": 8,
      "test_files": 40,
      "mix_tasks": 0,
-     "bytes": 593517
+     "bytes": 579063
     },
     "activity": {
-     "commits": 109,
+     "commits": 96,
      "first": "2025-11-24",
      "last": "2026-07-26"
     },
     "dependents": [],
-    "size": "580 KB",
+    "size": "565 KB",
     "search": "prismatic_credo prismatic_credo is a specialized static analysis module within the prismatic platform, providing a suite of custom credo checks.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_credo"
    },
