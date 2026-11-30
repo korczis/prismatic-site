@@ -25,7 +25,16 @@ const git = (...a) => execFileSync('git', a, { encoding: 'utf8' }).trim();
 const source = git('-C', platform, 'rev-parse', 'origin/main');
 const rewritten = new Map(readFileSync(map, 'utf8').split('\n').slice(1).filter(Boolean).map((l) => l.split(' ')));
 const expected = rewritten.get(source);
-const remote = git('ls-remote', 'https://github.com/korczis/prismatic-platform.git', 'refs/heads/main').split(/\s/)[0] || null;
+// The network fails now and then (a DNS miss, a timeout): three tries, then a plain verdict.
+function remoteMain() {
+  for (let i = 0; i < 3; i += 1) {
+    try { return git('ls-remote', 'https://github.com/korczis/prismatic-platform.git', 'refs/heads/main').split(/\s/)[0] || null; } catch { /* retried below */ }
+    execFileSync('sleep', ['5']);
+  }
+  console.error('✗ mirror: github.com did not answer three times; the mirror could not be read');
+  process.exit(1);
+}
+const remote = remoteMain();
 if (!expected) {
   console.error(`✗ mirror: origin/main ${source.slice(0, 10)} was never rewritten; run ops/publish-platform.sh --push`);
   process.exit(1);
