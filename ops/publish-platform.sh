@@ -118,21 +118,14 @@ chmod 600 replace.txt
   --invert-paths --paths-from-file paths.txt \
   --strip-blobs-bigger-than 2M \
   --mailmap "$CONF/mailmap" >filter.log 2>&1
-cp pub/.git/filter-repo/commit-map commit-map.pass1
 git -C pub reflog expire --expire=now --all
 git -C pub gc -q --prune=now
 "$FR" --source pub --target pub --force --refs main \
   --replace-text replace.txt \
   --replace-message replace.txt >>filter.log 2>&1
-# The commit map ops/check-mirror.mjs reads: original origin/main commit -> public commit, composed
-# from the two passes.
-node -e '
-const fs = require("fs");
-const read = (f) => new Map(fs.readFileSync(f, "utf8").split("\n").slice(1).filter(Boolean).map((l) => l.split(" ")));
-const one = read("commit-map.pass1"), two = read("pub/.git/filter-repo/commit-map");
-const out = ["old new"];
-for (const [a, b] of one) out.push(`${a} ${two.get(b) || b}`);
-fs.writeFileSync("pub/.git/filter-repo/commit-map", out.join("\n") + "\n");'
+# filter-repo composes its own commit map across the two passes (it records that it already
+# ran), so pub/.git/filter-repo/commit-map maps the original commits to the public ones, which
+# ops/check-mirror.mjs reads.
 rm -f replace.txt
 git -C pub reflog expire --expire=now --all
 git -C pub gc -q --prune=now --aggressive
