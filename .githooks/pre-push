@@ -1,7 +1,8 @@
 #!/bin/sh
-# pre-push: the gates from derive on (the full list in data/gates.toml; unit and cli run in CI and
-# in `npm run verify`), then Majordomus's own close check for the current task.
+# pre-push: every gate (data/gates.toml), unit and cli included, because the coverage gate judges
+# what this run executed and a partial run would judge stale readings; then Majordomus's own close
+# check for the current task.
 set -e
 cd "$(git rev-parse --show-toplevel)"
-node scripts/gates.mjs run --from derive
+node scripts/gates.mjs run
 majordomus finish --check || exit $?
