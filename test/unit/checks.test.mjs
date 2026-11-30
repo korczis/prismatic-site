@@ -144,8 +144,8 @@ test('gates: list, refusals, skips, a failing gate and an unknown one', () => {
   assert.equal(run(S('gates.mjs'), ['run', 'extra']).code, 2);
   assert.equal(run(S('gates.mjs'), ['run', '--only', 'nope']).code, 2);
   const home = tmp();
-  const skips = run(S('gates.mjs'), ['run', '--only', 'mine'], { env: { PRISMATIC_ROOT: join(home.dir, 'none') } });
-  assert.match(skips.out, /no platform checkout/);
+  const skips = run(S('gates.mjs'), ['run', '--only', 'mine'], { env: { PRISMATIC_PUBLISHED: join(home.dir, 'none') } });
+  assert.match(skips.out, /no published mirror/);
   assert.match(run(S('gates.mjs'), ['run', '--only', 'flowbite'], { env: { HOME: home.dir } }).out, /no Flowbite Pro checker/);
   assert.match(run(S('gates.mjs'), ['run', '--ci', '--only', 'mine']).out, /local only/);
   assert.equal(run(S('gates.mjs'), ['run', '--only', 'viz']).code, 0);
