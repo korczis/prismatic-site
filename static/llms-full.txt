@@ -2,7 +2,7 @@
 
 > Prismatic is a decision-support and OSINT workspace for due diligence, investigation and M&A analysis: an Elixir/Phoenix umbrella of applications, governed by a written engineering doctrine and supervised by Majordomus. This site is generated from the platform's private repository; every number is measured at one commit.
 
-Source commit: b6df70205d (2026-10-22). 97 applications, 7,597 modules, 2,967,664 lines of library code, 7,455 test files, 104 architecture decisions, 23 doctrine pillars, 66 governance rules.
+Source commit: 1cb6fe4007 (2026-10-22). 97 applications, 7,597 modules, 2,967,664 lines of library code, 7,452 test files, 104 architecture decisions, 23 doctrine pillars, 66 governance rules.
 
 ## Pages
 
@@ -151,7 +151,7 @@ Domain: Perimeter and security. 10 modules, 2,029 lines, 10 test files. Depends 
 
 prismatic_bifurcation is a production-grade, pure functional engine for the real-time detection and rigorous analysis of bifurcation points in complex dynamic systems within the Prismatic Platform.
 
-Domain: Intelligence and reasoning. 71 modules, 49,533 lines, 148 test files. Depends on: prismatic_blackboard, prismatic_core, prismatic_logic_prolog, prismatic_monte_carlo. Used by: prismatic, prismatic_algorithms, prismatic_manipulation. https://korczis.github.io/prismatic-site/apps/prismatic_bifurcation/
+Domain: Intelligence and reasoning. 71 modules, 49,533 lines, 147 test files. Depends on: prismatic_blackboard, prismatic_core, prismatic_logic_prolog, prismatic_monte_carlo. Used by: prismatic, prismatic_algorithms, prismatic_manipulation. https://korczis.github.io/prismatic-site/apps/prismatic_bifurcation/
 
 ### prismatic_blackboard
 
@@ -199,7 +199,7 @@ Domain: Agents and models. 15 modules, 1,122 lines, 15 test files. Depends on: n
 
 prismatic_core serves as the architectural backbone of the Prismatic Platform, a sophisticated intelligence and analytics ecosystem.
 
-Domain: Platform core. 204 modules, 72,520 lines, 222 test files. Depends on: no other application. Used by: ai_compliance_audit, app_ide, prismatic, prismatic_3nl, prismatic_agents, prismatic_api, prismatic_audio, prismatic_audit, prismatic_auth, prismatic_bifurcation, prismatic_browser_orchestrator, prismatic_claude, prismatic_crawler, prismatic_health, prismatic_intelligence_fusion, prismatic_ir_pvm, prismatic_issue_intel, prismatic_kernel, prismatic_mcp, prismatic_mycelial_nx, prismatic_osint_core, prismatic_osint_sources, prismatic_patterns, prismatic_perimeter, prismatic_perimeter_core, prismatic_prisc, prismatic_property_intelligence, prismatic_quality_intelligence, prismatic_quantum_security, prismatic_resilience, prismatic_safety, prismatic_storage, prismatic_supervisor, prismatic_tooling, prismatic_visitor_intelligence, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_core/
+Domain: Platform core. 204 modules, 72,520 lines, 220 test files. Depends on: no other application. Used by: ai_compliance_audit, app_ide, prismatic, prismatic_3nl, prismatic_agents, prismatic_api, prismatic_audio, prismatic_audit, prismatic_auth, prismatic_bifurcation, prismatic_browser_orchestrator, prismatic_claude, prismatic_crawler, prismatic_health, prismatic_intelligence_fusion, prismatic_ir_pvm, prismatic_issue_intel, prismatic_kernel, prismatic_mcp, prismatic_mycelial_nx, prismatic_osint_core, prismatic_osint_sources, prismatic_patterns, prismatic_perimeter, prismatic_perimeter_core, prismatic_prisc, prismatic_property_intelligence, prismatic_quality_intelligence, prismatic_quantum_security, prismatic_resilience, prismatic_safety, prismatic_storage, prismatic_supervisor, prismatic_tooling, prismatic_visitor_intelligence, prismatic_web. https://korczis.github.io/prismatic-site/apps/prismatic_core/
 
 ### prismatic_crawler
 

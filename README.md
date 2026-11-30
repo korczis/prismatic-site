@@ -25,7 +25,8 @@ Refreshing the facts needs a checkout of the private platform next to this repos
 `PRISMATIC_ROOT`) and the denylist outside it:
 
 ```sh
-npm run mine -- --fetch   # data/platform.json from the platform's origin/main
+ops/publish-platform.sh --push   # scrub and publish the platform's origin/main (ADR 0002)
+npm run mine -- --root ~/dev/prismatic-public-work/pub --ref main   # mine what is public
 npm run derive            # every page, view, index, site.json and llms.txt from it
 npm run og                # the Open Graph cards whose page changed
 ```

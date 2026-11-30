@@ -9,5 +9,5 @@ key = "prismatic_core"
 eyebrow = "Platform core"
 schema = "SoftwareSourceCode"
 og_kicker = "Application"
-og_stat = "204 modules · 72,520 lines · 222 test files"
+og_stat = "204 modules · 72,520 lines · 220 test files"
 +++

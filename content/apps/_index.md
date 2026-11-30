@@ -1,6 +1,6 @@
 +++
 title = "Applications"
-description = "All 97 applications of the Prismatic umbrella: what each does, its domain, size, tests, dependencies and activity, measured at commit b6df70205d."
+description = "All 97 applications of the Prismatic umbrella: what each does, its domain, size, tests, dependencies and activity, measured at commit 1cb6fe4007."
 template = "apps.html"
 sort_by = "title"
 

@@ -38,7 +38,7 @@
    "apps": 18,
    "modules": 592,
    "lines": 250519,
-   "tests": 946,
+   "tests": 945,
    "live_views": 2
   },
   "agents": {
@@ -73,7 +73,7 @@
    "apps": 10,
    "modules": 2855,
    "lines": 1149064,
-   "tests": 1837,
+   "tests": 1835,
    "live_views": 7
   },
   "experience": {
@@ -2038,7 +2038,7 @@
     "gen_servers": 491,
     "test_files": 1388,
     "mix_tasks": 348,
-    "bytes": 129814794
+    "bytes": 129814865
    },
    "activity": {
     "commits": 1616,
@@ -2123,7 +2123,7 @@
     "gen_servers": 10,
     "test_files": 33,
     "mix_tasks": 0,
-    "bytes": 2390007
+    "bytes": 2390009
    },
    "activity": {
     "commits": 81,
@@ -2230,7 +2230,7 @@
     "gen_servers": 4,
     "test_files": 7,
     "mix_tasks": 0,
-    "bytes": 1550613
+    "bytes": 1550616
    },
    "activity": {
     "commits": 55,
@@ -2268,7 +2268,7 @@
     "gen_servers": 29,
     "test_files": 135,
     "mix_tasks": 2,
-    "bytes": 3085553
+    "bytes": 3085491
    },
    "activity": {
     "commits": 167,
@@ -2390,12 +2390,12 @@
     "modules": 71,
     "live_views": 0,
     "gen_servers": 10,
-    "test_files": 148,
+    "test_files": 147,
     "mix_tasks": 1,
-    "bytes": 4487019
+    "bytes": 4461329
    },
    "activity": {
-    "commits": 124,
+    "commits": 97,
     "first": "2025-12-20",
     "last": "2026-06-09"
    },
@@ -2528,7 +2528,7 @@
     "gen_servers": 6,
     "test_files": 68,
     "mix_tasks": 12,
-    "bytes": 2719951
+    "bytes": 2719947
    },
    "activity": {
     "commits": 195,
@@ -2649,12 +2649,12 @@
     "modules": 204,
     "live_views": 0,
     "gen_servers": 27,
-    "test_files": 222,
+    "test_files": 220,
     "mix_tasks": 6,
-    "bytes": 4770355
+    "bytes": 4716557
    },
    "activity": {
-    "commits": 252,
+    "commits": 251,
     "first": "2025-10-03",
     "last": "2026-10-21"
    },
@@ -2778,7 +2778,7 @@
     "gen_servers": 8,
     "test_files": 40,
     "mix_tasks": 0,
-    "bytes": 593827
+    "bytes": 593517
    },
    "activity": {
     "commits": 109,
@@ -2879,7 +2879,7 @@
     "gen_servers": 8,
     "test_files": 182,
     "mix_tasks": 7,
-    "bytes": 3113696
+    "bytes": 3113601
    },
    "activity": {
     "commits": 196,
@@ -3033,7 +3033,7 @@
     "gen_servers": 2,
     "test_files": 17,
     "mix_tasks": 2,
-    "bytes": 127981
+    "bytes": 127983
    },
    "activity": {
     "commits": 9,
@@ -3125,7 +3125,7 @@
     "gen_servers": 4,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 437370
+    "bytes": 437344
    },
    "activity": {
     "commits": 49,
@@ -3251,7 +3251,7 @@
     "gen_servers": 48,
     "test_files": 277,
     "mix_tasks": 9,
-    "bytes": 5784614
+    "bytes": 5784602
    },
    "activity": {
     "commits": 248,
@@ -3344,7 +3344,7 @@
     "gen_servers": 1,
     "test_files": 32,
     "mix_tasks": 1,
-    "bytes": 503816
+    "bytes": 503818
    },
    "activity": {
     "commits": 6,
@@ -3536,7 +3536,7 @@
     "gen_servers": 38,
     "test_files": 106,
     "mix_tasks": 8,
-    "bytes": 3154885
+    "bytes": 3154861
    },
    "activity": {
     "commits": 252,
@@ -3634,7 +3634,7 @@
     "gen_servers": 16,
     "test_files": 34,
     "mix_tasks": 2,
-    "bytes": 7425339
+    "bytes": 7425333
    },
    "activity": {
     "commits": 58,
@@ -3788,7 +3788,7 @@
     "gen_servers": 12,
     "test_files": 65,
     "mix_tasks": 6,
-    "bytes": 1836229
+    "bytes": 1836219
    },
    "activity": {
     "commits": 221,
@@ -3835,7 +3835,7 @@
     "gen_servers": 0,
     "test_files": 16,
     "mix_tasks": 0,
-    "bytes": 212533
+    "bytes": 212531
    },
    "activity": {
     "commits": 52,
@@ -3970,7 +3970,7 @@
     "gen_servers": 6,
     "test_files": 382,
     "mix_tasks": 8,
-    "bytes": 6095378
+    "bytes": 6095482
    },
    "activity": {
     "commits": 260,
@@ -4013,7 +4013,7 @@
     "gen_servers": 2,
     "test_files": 4,
     "mix_tasks": 0,
-    "bytes": 105388
+    "bytes": 105337
    },
    "activity": {
     "commits": 24,
@@ -4049,7 +4049,7 @@
     "gen_servers": 32,
     "test_files": 82,
     "mix_tasks": 0,
-    "bytes": 2710815
+    "bytes": 2710770
    },
    "activity": {
     "commits": 148,
@@ -4120,7 +4120,7 @@
     "gen_servers": 30,
     "test_files": 89,
     "mix_tasks": 0,
-    "bytes": 2901280
+    "bytes": 2901235
    },
    "activity": {
     "commits": 77,
@@ -4341,7 +4341,7 @@
     "gen_servers": 0,
     "test_files": 3,
     "mix_tasks": 0,
-    "bytes": 48633
+    "bytes": 48632
    },
    "activity": {
     "commits": 1,
@@ -4401,7 +4401,7 @@
     "gen_servers": 41,
     "test_files": 68,
     "mix_tasks": 3,
-    "bytes": 2631630
+    "bytes": 2631624
    },
    "activity": {
     "commits": 165,
@@ -4501,7 +4501,7 @@
     "gen_servers": 1,
     "test_files": 29,
     "mix_tasks": 0,
-    "bytes": 926111
+    "bytes": 926103
    },
    "activity": {
     "commits": 144,
@@ -4655,7 +4655,7 @@
     "gen_servers": 1,
     "test_files": 11,
     "mix_tasks": 3,
-    "bytes": 8275751
+    "bytes": 8275641
    },
    "activity": {
     "commits": 196,
@@ -4688,7 +4688,7 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 221686
+    "bytes": 221666
    },
    "activity": {
     "commits": 110,
@@ -5004,7 +5004,7 @@
     "gen_servers": 93,
     "test_files": 1365,
     "mix_tasks": 44,
-    "bytes": 113674513
+    "bytes": 113673766
    },
    "activity": {
     "commits": 1921,
@@ -5310,7 +5310,7 @@
     "gen_servers": 491,
     "test_files": 1388,
     "mix_tasks": 348,
-    "bytes": 129814794
+    "bytes": 129814865
    },
    "activity": {
     "commits": 1616,
@@ -5395,7 +5395,7 @@
     "gen_servers": 10,
     "test_files": 33,
     "mix_tasks": 0,
-    "bytes": 2390007
+    "bytes": 2390009
    },
    "activity": {
     "commits": 81,
@@ -5502,7 +5502,7 @@
     "gen_servers": 4,
     "test_files": 7,
     "mix_tasks": 0,
-    "bytes": 1550613
+    "bytes": 1550616
    },
    "activity": {
     "commits": 55,
@@ -5540,7 +5540,7 @@
     "gen_servers": 29,
     "test_files": 135,
     "mix_tasks": 2,
-    "bytes": 3085553
+    "bytes": 3085491
    },
    "activity": {
     "commits": 167,
@@ -5662,12 +5662,12 @@
     "modules": 71,
     "live_views": 0,
     "gen_servers": 10,
-    "test_files": 148,
+    "test_files": 147,
     "mix_tasks": 1,
-    "bytes": 4487019
+    "bytes": 4461329
    },
    "activity": {
-    "commits": 124,
+    "commits": 97,
     "first": "2025-12-20",
     "last": "2026-06-09"
    },
@@ -5800,7 +5800,7 @@
     "gen_servers": 6,
     "test_files": 68,
     "mix_tasks": 12,
-    "bytes": 2719951
+    "bytes": 2719947
    },
    "activity": {
     "commits": 195,
@@ -5921,12 +5921,12 @@
     "modules": 204,
     "live_views": 0,
     "gen_servers": 27,
-    "test_files": 222,
+    "test_files": 220,
     "mix_tasks": 6,
-    "bytes": 4770355
+    "bytes": 4716557
    },
    "activity": {
-    "commits": 252,
+    "commits": 251,
     "first": "2025-10-03",
     "last": "2026-10-21"
    },
@@ -6050,7 +6050,7 @@
     "gen_servers": 8,
     "test_files": 40,
     "mix_tasks": 0,
-    "bytes": 593827
+    "bytes": 593517
    },
    "activity": {
     "commits": 109,
@@ -6151,7 +6151,7 @@
     "gen_servers": 8,
     "test_files": 182,
     "mix_tasks": 7,
-    "bytes": 3113696
+    "bytes": 3113601
    },
    "activity": {
     "commits": 196,
@@ -6305,7 +6305,7 @@
     "gen_servers": 2,
     "test_files": 17,
     "mix_tasks": 2,
-    "bytes": 127981
+    "bytes": 127983
    },
    "activity": {
     "commits": 9,
@@ -6397,7 +6397,7 @@
     "gen_servers": 4,
     "test_files": 10,
     "mix_tasks": 0,
-    "bytes": 437370
+    "bytes": 437344
    },
    "activity": {
     "commits": 49,
@@ -6523,7 +6523,7 @@
     "gen_servers": 48,
     "test_files": 277,
     "mix_tasks": 9,
-    "bytes": 5784614
+    "bytes": 5784602
    },
    "activity": {
     "commits": 248,
@@ -6616,7 +6616,7 @@
     "gen_servers": 1,
     "test_files": 32,
     "mix_tasks": 1,
-    "bytes": 503816
+    "bytes": 503818
    },
    "activity": {
     "commits": 6,
@@ -6808,7 +6808,7 @@
     "gen_servers": 38,
     "test_files": 106,
     "mix_tasks": 8,
-    "bytes": 3154885
+    "bytes": 3154861
    },
    "activity": {
     "commits": 252,
@@ -6906,7 +6906,7 @@
     "gen_servers": 16,
     "test_files": 34,
     "mix_tasks": 2,
-    "bytes": 7425339
+    "bytes": 7425333
    },
    "activity": {
     "commits": 58,
@@ -7060,7 +7060,7 @@
     "gen_servers": 12,
     "test_files": 65,
     "mix_tasks": 6,
-    "bytes": 1836229
+    "bytes": 1836219
    },
    "activity": {
     "commits": 221,
@@ -7107,7 +7107,7 @@
     "gen_servers": 0,
     "test_files": 16,
     "mix_tasks": 0,
-    "bytes": 212533
+    "bytes": 212531
    },
    "activity": {
     "commits": 52,
@@ -7242,7 +7242,7 @@
     "gen_servers": 6,
     "test_files": 382,
     "mix_tasks": 8,
-    "bytes": 6095378
+    "bytes": 6095482
    },
    "activity": {
     "commits": 260,
@@ -7285,7 +7285,7 @@
     "gen_servers": 2,
     "test_files": 4,
     "mix_tasks": 0,
-    "bytes": 105388
+    "bytes": 105337
    },
    "activity": {
     "commits": 24,
@@ -7321,7 +7321,7 @@
     "gen_servers": 32,
     "test_files": 82,
     "mix_tasks": 0,
-    "bytes": 2710815
+    "bytes": 2710770
    },
    "activity": {
     "commits": 148,
@@ -7392,7 +7392,7 @@
     "gen_servers": 30,
     "test_files": 89,
     "mix_tasks": 0,
-    "bytes": 2901280
+    "bytes": 2901235
    },
    "activity": {
     "commits": 77,
@@ -7613,7 +7613,7 @@
     "gen_servers": 0,
     "test_files": 3,
     "mix_tasks": 0,
-    "bytes": 48633
+    "bytes": 48632
    },
    "activity": {
     "commits": 1,
@@ -7673,7 +7673,7 @@
     "gen_servers": 41,
     "test_files": 68,
     "mix_tasks": 3,
-    "bytes": 2631630
+    "bytes": 2631624
    },
    "activity": {
     "commits": 165,
@@ -7773,7 +7773,7 @@
     "gen_servers": 1,
     "test_files": 29,
     "mix_tasks": 0,
-    "bytes": 926111
+    "bytes": 926103
    },
    "activity": {
     "commits": 144,
@@ -7927,7 +7927,7 @@
     "gen_servers": 1,
     "test_files": 11,
     "mix_tasks": 3,
-    "bytes": 8275751
+    "bytes": 8275641
    },
    "activity": {
     "commits": 196,
@@ -7960,7 +7960,7 @@
     "gen_servers": 0,
     "test_files": 8,
     "mix_tasks": 0,
-    "bytes": 221686
+    "bytes": 221666
    },
    "activity": {
     "commits": 110,
@@ -8276,7 +8276,7 @@
     "gen_servers": 93,
     "test_files": 1365,
     "mix_tasks": 44,
-    "bytes": 113674513
+    "bytes": 113673766
    },
    "activity": {
     "commits": 1921,
@@ -8563,7 +8563,7 @@
      "gen_servers": 12,
      "test_files": 65,
      "mix_tasks": 6,
-     "bytes": 1836229
+     "bytes": 1836219
     },
     "activity": {
      "commits": 221,
@@ -8610,7 +8610,7 @@
      "gen_servers": 0,
      "test_files": 16,
      "mix_tasks": 0,
-     "bytes": 212533
+     "bytes": 212531
     },
     "activity": {
      "commits": 52,
@@ -8745,7 +8745,7 @@
      "gen_servers": 6,
      "test_files": 382,
      "mix_tasks": 8,
-     "bytes": 6095378
+     "bytes": 6095482
     },
     "activity": {
      "commits": 260,
@@ -8820,7 +8820,7 @@
      "gen_servers": 0,
      "test_files": 3,
      "mix_tasks": 0,
-     "bytes": 48633
+     "bytes": 48632
     },
     "activity": {
      "commits": 1,
@@ -8892,7 +8892,7 @@
      "gen_servers": 6,
      "test_files": 68,
      "mix_tasks": 12,
-     "bytes": 2719951
+     "bytes": 2719947
     },
     "activity": {
      "commits": 195,
@@ -8964,7 +8964,7 @@
      "gen_servers": 8,
      "test_files": 182,
      "mix_tasks": 7,
-     "bytes": 3113696
+     "bytes": 3113601
     },
     "activity": {
      "commits": 196,
@@ -9193,7 +9193,7 @@
      "gen_servers": 32,
      "test_files": 82,
      "mix_tasks": 0,
-     "bytes": 2710815
+     "bytes": 2710770
     },
     "activity": {
      "commits": 148,
@@ -9264,7 +9264,7 @@
      "gen_servers": 30,
      "test_files": 89,
      "mix_tasks": 0,
-     "bytes": 2901280
+     "bytes": 2901235
     },
     "activity": {
      "commits": 77,
@@ -9327,7 +9327,7 @@
      "gen_servers": 4,
      "test_files": 7,
      "mix_tasks": 0,
-     "bytes": 1550613
+     "bytes": 1550616
     },
     "activity": {
      "commits": 55,
@@ -9359,12 +9359,12 @@
      "modules": 71,
      "live_views": 0,
      "gen_servers": 10,
-     "test_files": 148,
+     "test_files": 147,
      "mix_tasks": 1,
-     "bytes": 4487019
+     "bytes": 4461329
     },
     "activity": {
-     "commits": 124,
+     "commits": 97,
      "first": "2025-12-20",
      "last": "2026-06-09"
     },
@@ -9520,7 +9520,7 @@
      "gen_servers": 1,
      "test_files": 32,
      "mix_tasks": 1,
-     "bytes": 503816
+     "bytes": 503818
     },
     "activity": {
      "commits": 6,
@@ -9673,7 +9673,7 @@
      "gen_servers": 16,
      "test_files": 34,
      "mix_tasks": 2,
-     "bytes": 7425339
+     "bytes": 7425333
     },
     "activity": {
      "commits": 58,
@@ -9764,7 +9764,7 @@
      "gen_servers": 2,
      "test_files": 4,
      "mix_tasks": 0,
-     "bytes": 105388
+     "bytes": 105337
     },
     "activity": {
      "commits": 24,
@@ -10113,7 +10113,7 @@
      "gen_servers": 38,
      "test_files": 106,
      "mix_tasks": 8,
-     "bytes": 3154885
+     "bytes": 3154861
     },
     "activity": {
      "commits": 252,
@@ -10496,7 +10496,7 @@
      "gen_servers": 41,
      "test_files": 68,
      "mix_tasks": 3,
-     "bytes": 2631630
+     "bytes": 2631624
     },
     "activity": {
      "commits": 165,
@@ -10536,7 +10536,7 @@
      "gen_servers": 48,
      "test_files": 277,
      "mix_tasks": 9,
-     "bytes": 5784614
+     "bytes": 5784602
     },
     "activity": {
      "commits": 248,
@@ -10639,7 +10639,7 @@
      "gen_servers": 1,
      "test_files": 29,
      "mix_tasks": 0,
-     "bytes": 926111
+     "bytes": 926103
     },
     "activity": {
      "commits": 144,
@@ -10793,7 +10793,7 @@
      "gen_servers": 1,
      "test_files": 11,
      "mix_tasks": 3,
-     "bytes": 8275751
+     "bytes": 8275641
     },
     "activity": {
      "commits": 196,
@@ -10826,7 +10826,7 @@
      "gen_servers": 0,
      "test_files": 8,
      "mix_tasks": 0,
-     "bytes": 221686
+     "bytes": 221666
     },
     "activity": {
      "commits": 110,
@@ -10913,7 +10913,7 @@
      "gen_servers": 491,
      "test_files": 1388,
      "mix_tasks": 348,
-     "bytes": 129814794
+     "bytes": 129814865
     },
     "activity": {
      "commits": 1616,
@@ -10967,7 +10967,7 @@
      "gen_servers": 29,
      "test_files": 135,
      "mix_tasks": 2,
-     "bytes": 3085553
+     "bytes": 3085491
     },
     "activity": {
      "commits": 167,
@@ -10992,12 +10992,12 @@
      "modules": 204,
      "live_views": 0,
      "gen_servers": 27,
-     "test_files": 222,
+     "test_files": 220,
      "mix_tasks": 6,
-     "bytes": 4770355
+     "bytes": 4716557
     },
     "activity": {
-     "commits": 252,
+     "commits": 251,
      "first": "2025-10-03",
      "last": "2026-10-21"
     },
@@ -11062,7 +11062,7 @@
      "gen_servers": 4,
      "test_files": 10,
      "mix_tasks": 0,
-     "bytes": 437370
+     "bytes": 437344
     },
     "activity": {
      "commits": 49,
@@ -11292,7 +11292,7 @@
      "gen_servers": 10,
      "test_files": 33,
      "mix_tasks": 0,
-     "bytes": 2390007
+     "bytes": 2390009
     },
     "activity": {
      "commits": 81,
@@ -11324,7 +11324,7 @@
      "gen_servers": 2,
      "test_files": 17,
      "mix_tasks": 2,
-     "bytes": 127981
+     "bytes": 127983
     },
     "activity": {
      "commits": 9,
@@ -11418,7 +11418,7 @@
      "gen_servers": 93,
      "test_files": 1365,
      "mix_tasks": 44,
-     "bytes": 113674513
+     "bytes": 113673766
     },
     "activity": {
      "commits": 1921,
@@ -11516,7 +11516,7 @@
      "gen_servers": 8,
      "test_files": 40,
      "mix_tasks": 0,
-     "bytes": 593827
+     "bytes": 593517
     },
     "activity": {
      "commits": 109,

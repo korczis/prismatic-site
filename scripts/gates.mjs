@@ -41,13 +41,16 @@ const env = { ...process.env, NODE_V8_COVERAGE: join(COVERAGE, 'v8') };
 const node = (script, ...args) => ({ cmd: process.execPath, args: [join(ROOT, script), ...args] });
 const PLATFORM = process.env.PRISMATIC_ROOT || join(ROOT, '../prismatic-platform');
 const FLOWBITE = join(homedir(), '.claude/skills/flowbite-pro/verify.mjs');
+const PUBLISHED = process.env.PRISMATIC_PUBLISHED || join(homedir(), 'dev/prismatic-public-work/pub');
 
 // id -> what to run, or a reason it cannot run here.
 const RUN = {
   cli: () => ({ fn: cliGate }),
   unit: () => ({ cmd: process.execPath, args: ['--test', '--test-reporter=dot', 'test/unit/*.test.mjs'] }),
   mirror: () => (existsSync(join(PLATFORM, '.git')) ? { cmd: process.execPath, args: [join(ROOT, 'ops/check-mirror.mjs')] } : { skip: `no platform checkout at ${PLATFORM}` }),
-  mine: () => (existsSync(join(PLATFORM, '.git')) ? node('scripts/mine.mjs', '--check') : { skip: `no platform checkout at ${PLATFORM}` }),
+  // The site shows what is public: it is mined from the published mirror (ops/publish-platform.sh),
+  // the same history the daily refresh in CI checks out.
+  mine: () => (existsSync(join(PUBLISHED, '.git')) ? node('scripts/mine.mjs', '--check', '--root', PUBLISHED, '--ref', 'main') : { skip: `no published mirror at ${PUBLISHED}` }),
   derive: () => node('scripts/derive.mjs', '--check'),
   build: () => node('scripts/build.mjs'),
   og: () => (existsSync(join(ROOT, 'scripts/build-og.mjs')) ? node('scripts/build-og.mjs', '--check') : { skip: 'build-og.mjs missing' }),
