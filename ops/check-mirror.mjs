@@ -25,7 +25,7 @@ const git = (...a) => execFileSync('git', a, { encoding: 'utf8' }).trim();
 const source = git('-C', platform, 'rev-parse', 'origin/main');
 const rewritten = new Map(readFileSync(map, 'utf8').split('\n').slice(1).filter(Boolean).map((l) => l.split(' ')));
 const expected = rewritten.get(source);
-const remote = git('ls-remote', 'git@github.com:korczis/prismatic-platform.git', 'refs/heads/main').split(/\s/)[0] || null;
+const remote = git('ls-remote', 'https://github.com/korczis/prismatic-platform.git', 'refs/heads/main').split(/\s/)[0] || null;
 if (!expected) {
   console.error(`✗ mirror: origin/main ${source.slice(0, 10)} was never rewritten; run ops/publish-platform.sh --push`);
   process.exit(1);
