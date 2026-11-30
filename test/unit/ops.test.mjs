@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { serve } from '../../scripts/serve.mjs';
+import { freePort, serve } from '../../scripts/serve.mjs';
 import { ROOT, git, repo, run, tmp, write } from '../helpers/sandbox.mjs';
 
 const NAMES = { NDA_DENYLIST: 'Zebracorp Holding\nQuixote' };
@@ -77,14 +77,15 @@ test('check-mirror passes a current mirror, refuses a stale or diverged one, and
 test('live audit refuses a broken site and needs --base', async () => {
   assert.equal(run(join(ROOT, 'scripts/live.mjs'), []).code, 2);
   const t = tmp();
-  const base = 'http://127.0.0.1:8149/prismatic-site';
+  const port = await freePort();
+  const base = `http://127.0.0.1:${port}/prismatic-site`;
   write(t.dir, {
     'sitemap.xml': `<urlset><url><loc>${base}/a/</loc></url><url><loc>${base}/gone/</loc></url></urlset>`,
     'a/index.html': `<!doctype html><title>a</title><meta property="og:image" content="${base}/og/missing.png"><figure data-viz="x"></figure><script>console.error('broken')</script>`,
     'index.html': '<!doctype html><title>home</title>',
     '404.html': 'not found',
   });
-  const server = await serve({ dir: t.dir, port: 8149 });
+  const server = await serve({ dir: t.dir, port });
   const r = await new Promise((resolve) => {
     import('node:child_process').then(({ spawn }) => {
       const child = spawn(process.execPath, [join(ROOT, 'scripts/live.mjs'), '--base', base], { env: process.env });

@@ -11,6 +11,15 @@ import { cliArgs } from './lib/cli.mjs';
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8', '.webmanifest': 'application/manifest+json' };
 
+// A port nothing listens on now, chosen by the system.
+export function freePort() {
+  return new Promise((ok, fail) => {
+    const probe = createServer();
+    probe.once('error', fail);
+    probe.listen(0, '127.0.0.1', () => { const { port } = probe.address(); probe.close(() => ok(port)); });
+  });
+}
+
 export function serve({ dir = 'public', port = 8137, prefix = '/prismatic-site' } = {}) {
   const rootDir = resolve(dir);
   const server = createServer((req, res) => {

@@ -27,13 +27,14 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
 import { cliArgs } from './lib/cli.mjs';
-import { serve } from './serve.mjs';
+import { freePort, serve } from './serve.mjs';
 import { lines, merge, paint } from './lib/v8lines.mjs';
 
 const opts = cliArgs({ '--port': '<n>', '--no-build': true, '--quick': true });
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(import.meta.url);
-const PORT = Number(opts.port || 8199);
+// A free port unless one is named: another worktree's audit may hold any fixed one.
+const PORT = Number(opts.port) || await freePort();
 const PREFIX = '/prismatic-site';
 const ORIGIN = `http://127.0.0.1:${PORT}`;
 const BASE = `${ORIGIN}${PREFIX}`;
