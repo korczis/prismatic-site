@@ -25,10 +25,12 @@ const git = (...a) => execFileSync('git', a, { encoding: 'utf8' }).trim();
 const source = git('-C', platform, 'rev-parse', 'origin/main');
 const rewritten = new Map(readFileSync(map, 'utf8').split('\n').slice(1).filter(Boolean).map((l) => l.split(' ')));
 const expected = rewritten.get(source);
+// The public mirror; a test points it at a local bare repository.
+const MIRROR = process.env.PRISMATIC_MIRROR_URL || 'https://github.com/korczis/prismatic-platform.git';
 // The network fails now and then (a DNS miss, a timeout): three tries, then a plain verdict.
 function remoteMain() {
   for (let i = 0; i < 3; i += 1) {
-    try { return git('ls-remote', 'https://github.com/korczis/prismatic-platform.git', 'refs/heads/main').split(/\s/)[0] || null; } catch { /* retried below */ }
+    try { return git('ls-remote', MIRROR, 'refs/heads/main').split(/\s/)[0] || null; } catch { /* retried below */ }
     execFileSync('sleep', ['5']);
   }
   console.error('✗ mirror: github.com did not answer three times; the mirror could not be read');

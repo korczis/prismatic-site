@@ -40,13 +40,17 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
-      - name: Smoke
+      # The live audit (scripts/live.mjs) against the address just deployed: every page of the sitemap
+      # 200 with no console error and a PNG og:image, every visual drawn, palette and 404 working.
+      # Pages can take a minute to serve a new deployment, so it waits for the home page first.
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          zola: 'false'
+          browser: 'true'
+      - name: Live audit
         env:
           URL: ${{ steps.deployment.outputs.page_url }}
         run: |
-          for i in 1 2 3 4 5 6; do
-            if curl -fsSL "$URL" | grep -q '<title>Prismatic'; then echo "live: $URL"; exit 0; fi
-            sleep 20
-          done
-          echo "the deployed home page does not answer with its title: $URL" >&2
-          exit 1
+          for i in $(seq 1 12); do curl -fsSL "$URL" | grep -q '<title>Prismatic' && break; sleep 10; done
+          node scripts/live.mjs --base "${URL%/}"

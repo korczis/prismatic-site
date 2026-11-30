@@ -394,6 +394,13 @@ const coverage = Object.fromEntries([...painted].map(([file, { source, state }])
 mkdirSync(join(ROOT, 'coverage'), { recursive: true });
 writeFileSync(join(ROOT, 'coverage/browser.json'), `${JSON.stringify(coverage, null, 1)}\n`);
 
+// The live audit (scripts/live.mjs), the one pages.yml runs after each deployment, here against
+// this local build, so it is proven before it ever judges production.
+step('live audit of the local build');
+const live = spawnSync(process.execPath, [join(ROOT, 'scripts/live.mjs'), '--base', BASE, '--limit', '25'], { encoding: 'utf8', env: process.env });
+if (live.status !== 0) fail('live.mjs', (live.stderr || live.stdout).trim().split('\n').slice(-3).join(' | ')); // untested: runs only when the live audit finds a defect, which is the finding itself
+else console.log(live.stdout.trim());
+
 await browser.close();
 server.close();
 if (findings.length) {

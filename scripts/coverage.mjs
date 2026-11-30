@@ -68,9 +68,9 @@ function nodeCoverage(dir) {
       const path = fileURLToPath(entry.url);
       // A test runs a script in a copy of the repository (test/helpers/sandbox.mjs, site-copy-*);
       // it counts for the repository's file when the source is the same, byte for byte.
-      const copy = path.match(/\/site-copy-[^/]+\/(scripts\/.+\.mjs)$/);
+      const copy = path.match(/\/site-copy-[^/]+\/((?:scripts|ops)\/.+\.mjs)$/);
       const file = copy ? copy[1] : relative(ROOT, path);
-      if (!/^scripts\/.+\.mjs$/.test(file) || !existsSync(join(ROOT, file))) continue;
+      if (!/^(scripts|ops)\/.+\.mjs$/.test(file) || !existsSync(join(ROOT, file))) continue;
       const source = readFileSync(join(ROOT, file), 'utf8');
       if (copy && (!existsSync(path) || readFileSync(path, 'utf8') !== source)) continue;
       const state = paint(source, entry.functions);
@@ -89,6 +89,7 @@ function main() {
   const browser = existsSync(BROWSER) ? JSON.parse(readFileSync(BROWSER, 'utf8')) : null;
   const files = [
     ...walk(join(ROOT, 'scripts')).filter((f) => f.endsWith('.mjs')),
+    ...(existsSync(join(ROOT, 'ops')) ? walk(join(ROOT, 'ops')) : []).filter((f) => f.endsWith('.mjs')),
     ...(existsSync(join(ROOT, 'static/js')) ? walk(join(ROOT, 'static/js')) : []).filter((f) => f.endsWith('.js') && !f.includes('/vendor/')),
   ].map((f) => relative(ROOT, f)).sort();
   const missing = [];

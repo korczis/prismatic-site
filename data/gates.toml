@@ -64,10 +64,10 @@ where = "local"
 
 [[gate]]
 id = "e2e"
-what = "Every page in a real browser: no console error, axe WCAG AA clean, no horizontal overflow on a phone, every visual drawn, maximized and its parameters round-tripped through the address."
+what = "Every page in a real browser: no console error, axe WCAG AA clean, no horizontal overflow on a phone, every visual drawn, maximized and its parameters round-tripped through the address; then the live audit (scripts/live.mjs) of the local build, the one every deployment runs against production."
 where = "all"
 
 [[gate]]
 id = "coverage"
-what = "Every line of the site's scripts and of scripts/ ran in some test; exemptions are listed with their reason in every run."
+what = "Every line of the site's scripts, of scripts/ and of ops/ ran in some test; exemptions are listed with their reason in every run."
 where = "all"
