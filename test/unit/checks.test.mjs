@@ -1,7 +1,7 @@
 // The gates themselves, against fixtures built to fail them: a gate that cannot fail proves nothing.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { join } from 'node:path';
 import { git, repo, ROOT, run, siteCopy, tmp, write } from '../helpers/sandbox.mjs';
@@ -174,6 +174,9 @@ test('coverage: markers need reasons, blocks close, readings are required', () =
   assert.match(r.err, /no Node coverage/);
   assert.match(r.err, /no browser coverage/);
   const copy = siteCopy();
+  // Only what the judgement needs, so its report stays short: coverage.mjs and its libraries,
+  // a mine.mjs that no longer holds the line its exemption names, and a marker without a reason.
+  for (const f of readdirSync(join(copy.dir, 'scripts'))) if (f.endsWith('.mjs') && f !== 'coverage.mjs') rmSync(join(copy.dir, 'scripts', f));
   write(copy.dir, { 'scripts/mine.mjs': '// nothing\n', 'scripts/bad.mjs': 'x(); // untested\n' });
   write(t.dir, { 'v8/c.json': JSON.stringify({ result: [{ url: `file://${join(copy.dir, 'scripts/bad.mjs')}`, functions: [{ ranges: [{ startOffset: 0, endOffset: 4, count: 0 }] }] }, { url: 'node:fs', functions: [] }] }), 'v8/broken.json': '{', 'browser.json': JSON.stringify({ 'static/js/site.js': { covered: [], uncovered: [1] } }) });
   const c = run(join(copy.dir, 'scripts/coverage.mjs'), ['--node', join(t.dir, 'v8'), '--browser', join(t.dir, 'browser.json')]);

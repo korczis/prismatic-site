@@ -115,14 +115,16 @@ function main() {
       missing.push(`${file}:${n}: never ran under the tests: ${line.trim().slice(0, 100)}`);
     }
   }
+  // A stale exemption is named first: it is short, and it must never drown under a long list.
   for (const e of EXEMPT) {
     const src = existsSync(join(ROOT, e.file)) ? readFileSync(join(ROOT, e.file), 'utf8') : '';
-    if (!src.includes(e.match)) missing.push(`${e.file}: an EXEMPT entry matches no line (${e.match.slice(0, 60)}…); remove it`);
+    if (!src.includes(e.match)) missing.unshift(`${e.file}: an EXEMPT entry matches no line (${e.match.slice(0, 60)}…); remove it`);
   }
   for (const l of listed) console.log(`exempt  ${l}`);
   for (const m of missing) console.error(`missing ${m}`);
   console.log(`coverage: ${files.length} files, ${judged} executable line(s) not run by the tests: ${listed.length} exempt with a reason, ${missing.length} problem(s)`);
-  process.exit(missing.length ? 1 : 0);
+  // exitCode, not exit(): a long report written to a pipe is flushed before the process ends.
+  process.exitCode = missing.length ? 1 : 0;
 }
 
 // Run as a script (also from a symlinked temporary directory), not when a test imports it.
