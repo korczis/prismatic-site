@@ -52,6 +52,9 @@ priv/promo/
 sites/promo/content/cases/
 sites/promo/static/cases/
 .claude/dd-cases/
+regex:(^|/)dd[-_]cases/
+docs/dd/CASE_INVENTORY.md
+docs/dd/CASE_MIGRATION_REPORT.md
 .emergency_backups/
 .claude/session-context/
 .claude/memory/
@@ -105,7 +108,11 @@ for line in sys.stdin:
         names.add(name)
 # One alternation, longest first, one pass over every blob (one regex per name took hours).
 # Identifier-safe: REDACTED keeps an Elixir atom, a module name or a string valid.
-alt = "|".join("".join(letter(c) for c in n) for n in sorted(names, key=len, reverse=True))
+# Words of one name are joined by whatever separates them: a space, a hyphen in a URL slug, an
+# underscore or a dot in an identifier.
+def pattern(n):
+    return "[\\s_.-]+".join("".join(letter(c) for c in w) for w in n.split())
+alt = "|".join(pattern(n) for n in sorted(names, key=len, reverse=True))
 print("regex:(?i)(?<![A-Za-z0-9])(?:" + alt + ")(?![A-Za-z0-9])==>REDACTED")
 '
 } > replace.txt

@@ -34,3 +34,9 @@ test('the denylist comes from the environment first, else the owner files', () =
   assert.ok(Array.isArray(loadDenylist().names));
   t.done();
 });
+
+test('a name of several words matches across hyphens, underscores and dots too', () => {
+  const test2 = compileDenylist(['Jan Novák']);
+  for (const t of ['/cases/2026-01-01-jan-novak/', 'jan_novak_report', 'Jan.Novak', 'JAN   NOVÁK']) assert.ok(test2(t), t);
+  assert.ok(!test2('jannovak'));
+});

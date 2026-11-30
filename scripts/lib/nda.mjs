@@ -40,7 +40,9 @@ const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // underscore counts as a word boundary, so an identifier that embeds a name still matches.
 export function compileDenylist(names) {
   if (!names.length) return () => false;
-  const alternation = names.map((n) => escapeRe(strip(n))).sort((a, b) => b.length - a.length).join('|');
+  // A name of several words matches whatever joins them: a space in prose, a hyphen in a URL slug
+  // (jan-novak), an underscore or a dot in an identifier. Matching only the space let slugs through.
+  const alternation = names.map((n) => escapeRe(strip(n)).replace(/ +/g, '[\\s_.-]+')).sort((a, b) => b.length - a.length).join('|');
   const re = new RegExp(`(?<![\\p{L}\\p{N}])(?:${alternation})(?![\\p{L}\\p{N}])`, 'iu');
   return (text) => re.test(text) || re.test(strip(text));
 }
