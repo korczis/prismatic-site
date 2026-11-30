@@ -58,6 +58,7 @@ const RUN = {
   nda: () => node('scripts/check-nda.mjs', '--site', 'public'),
   seo: () => node('scripts/check-seo.mjs'),
   links: () => node('scripts/check-links.mjs'),
+  detail: () => node('scripts/check-detail.mjs'),
   viz: () => node('scripts/check-viz.mjs'),
   flowbite: () => (existsSync(FLOWBITE) ? { cmd: process.execPath, args: [FLOWBITE, ROOT] } : { skip: `no Flowbite Pro checker at ${FLOWBITE}` }),
   e2e: () => node('scripts/e2e.mjs'),

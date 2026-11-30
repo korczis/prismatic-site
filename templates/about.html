@@ -28,6 +28,24 @@
       <tbody>{% for x in g.gate %}<tr class="border-b border-gray-200 dark:border-gray-700"><th scope="row" class="px-4 py-2 font-mono font-medium text-gray-900 dark:text-white">{{ x.id }}</th><td class="px-4 py-2">{{ x.what }}</td><td class="px-4 py-2">{% if x.where == "all" %}{{ <badge label="Local and CI" tone="green" /> }}{% else %}{{ <badge label="Local" tone="yellow" /> }}{% endif %}</td></tr>{% endfor %}</tbody>
     </table></div>
   {% </card> %}
+  {%- for x in g.gate %}{% if x.id == "detail" %}
+  {% <card labelledby="detail-title"> %}
+    {{ <card_head title="What a detail page holds" id="detail-title" lead="Every domain and application page is a detail page with these sections, in this order; each section is an anchor, so a link can open the page at it. The list is the detail gate's own (data/gates.toml): the gate refuses a page that lacks one, leaves one empty, draws fewer visuals than its kind owes, or names an application without linking it." /> }}
+    <div class="grid gap-6 lg:grid-cols-2">
+      {%- for k in x.page %}
+      <div class="min-w-0">
+        <h3 class="mb-1 text-lg font-semibold text-gray-900 dark:text-white">{% if k.kind == "domain" %}<a class="hover:underline" href="{{ config.base_url }}/domains/">Domain pages</a>{% else %}<a class="hover:underline" href="{{ config.base_url }}/apps/">Application pages</a>{% endif %}</h3>
+        <p class="mb-3 text-sm text-gray-600 dark:text-gray-400">At <span class="font-mono">{{ k.path }}</span>, with at least {{ k.visuals }} visuals, each a simulator whose parameters live in the address.</p>
+        <ol class="space-y-2">
+          {%- for s in x.section %}{% if s.page == k.kind %}
+          <li class="rounded-lg border border-gray-200 p-3 dark:border-gray-700"><span class="font-medium text-gray-900 dark:text-white">{{ s.title }}</span> <span class="font-mono text-xs text-gray-500 dark:text-gray-400">#{{ s.id }}</span><p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ s.holds }}</p></li>
+          {%- endif %}{% endfor %}
+        </ol>
+      </div>
+      {%- endfor %}
+    </div>
+  {% </card> %}
+  {%- endif %}{% endfor %}
   <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
     {{ <link_card href={get_url(path="site.json")} eyebrow="Data" title="site.json" note="Every fact on the site and every page's address, as JSON." /> }}
     {{ <link_card href={get_url(path="llms.txt")} eyebrow="For language models" title="llms.txt" note="The site in the llms.txt format; llms-full.txt carries every page." /> }}

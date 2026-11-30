@@ -58,6 +58,115 @@ what = "Every internal link and asset resolves, every page is reached from anoth
 where = "all"
 
 [[gate]]
+id = "detail"
+what = "Every domain and application page is a full detail page: every section below, in order, filled, linked from the page's own navigation, its visuals drawn, and no application named without its link."
+where = "all"
+
+# The kinds of detail page the detail gate judges (scripts/check-detail.mjs) and the about page
+# documents: the address of each page (<key> is the domain id or application name) and how many
+# visuals it owes.
+[[gate.page]]
+kind = "domain"
+path = "/domains/<key>/"
+visuals = 4
+
+[[gate.page]]
+kind = "app"
+path = "/apps/<key>/"
+visuals = 3
+
+# The sections of each kind, in page order: id (data-detail and #anchor), title, and what it holds.
+[[gate.section]]
+page = "domain"
+id = "what"
+title = "What it is"
+holds = "The domain's summary, with every application it names linked, and its measured share and rank on the platform: applications, lines, modules, test files, commits, test files per module."
+
+[[gate.section]]
+page = "domain"
+id = "numbers"
+title = "Numbers"
+holds = "Applications, modules, lines and test files with their share and rank, and the summed LiveViews, GenServers, Mix tasks, library files and other dependencies."
+
+[[gate.section]]
+page = "domain"
+id = "size"
+title = "Size"
+holds = "A treemap of its applications and a ranked bar chart, both by the measure the reader chooses and kept in the address."
+
+[[gate.section]]
+page = "domain"
+id = "apps"
+title = "Applications"
+holds = "Every application of the domain in a searchable, sortable table."
+
+[[gate.section]]
+page = "domain"
+id = "dependencies"
+title = "Dependencies"
+holds = "A sankey of the dependencies that cross into and out of the domain, its applications in the layered dependency graph, and the domains it depends on and that depend on it, each with the applications involved."
+
+[[gate.section]]
+page = "domain"
+id = "structure"
+title = "Structure"
+holds = "Its most used, largest, most active and newest applications, its foundations and the applications nothing else uses."
+
+[[gate.section]]
+page = "domain"
+id = "decisions"
+title = "Decisions"
+holds = "The architecture decision records that name its applications, with the applications they name, and the platform-wide doctrine and governance."
+
+[[gate.section]]
+page = "domain"
+id = "related"
+title = "Related"
+holds = "The other domains ranked by the dependencies that cross between them and this one, and the previous and next domain."
+
+[[gate.section]]
+page = "app"
+id = "what"
+title = "What it is"
+holds = "The application's own description, with every application it names linked, and where it stands: its domain, its share and rank, its architecture layer and how far its dependencies reach."
+
+[[gate.section]]
+page = "app"
+id = "numbers"
+title = "Numbers"
+holds = "Modules, lines, test files, commits, LiveViews, GenServers, Mix tasks and other dependencies, its rank on the platform and in its domain, test files per module and lines per module."
+
+[[gate.section]]
+page = "app"
+id = "dependencies"
+title = "Dependencies"
+holds = "Its neighbourhood in the dependency graph, a sankey of the domains on either side, and what it depends on and what depends on it, grouped by domain."
+
+[[gate.section]]
+page = "app"
+id = "domain"
+title = "In its domain"
+holds = "A ranked bar chart of its domain with the application marked, and every peer in the domain."
+
+[[gate.section]]
+page = "app"
+id = "related"
+title = "Related"
+holds = "The applications built on the same foundations: those sharing at least two of its dependencies, with the shared ones."
+
+[[gate.section]]
+page = "app"
+id = "decisions"
+title = "Decisions"
+holds = "The architecture decision records that name it, with their status."
+
+[[gate.section]]
+page = "app"
+id = "navigation"
+title = "Next"
+holds = "The previous and next application of its domain."
+
+[[gate]]
 id = "viz"
 what = "One chart layer: echarts.init once, every renderer declares its parameters, Ctrl-wheel zoom, reduced motion honoured, no other chart library."
 where = "all"

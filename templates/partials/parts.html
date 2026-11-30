@@ -1,0 +1,3 @@
+{#- A text cut into parts by scripts/lib/detail.mjs linkify(): every application it names is a
+    link to that application's page. `parts` is the list. -#}
+{%- for x in parts %}{% if x.app %}<a href="{{ config.base_url }}/apps/{{ x.app }}/" class="font-mono font-medium text-primary-700 hover:underline dark:text-primary-400">{{ x.app }}</a>{% else %}{{ x.text }}{% endif %}{% endfor -%}

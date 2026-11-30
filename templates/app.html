@@ -1,56 +1,125 @@
 {% extends "base.html" %}
-{% block viz %}{% set kinds = ["graph"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
+{#- An application's detail page. Every number and list comes from data/views.json (apps and
+    app_detail, made by scripts/lib/detail.mjs); each section carries data-detail="<id>" and the
+    detail gate (scripts/check-detail.mjs, sections listed in data/gates.toml) refuses a page
+    without one. -#}
+{% block viz %}{% set kinds = ["graph", "flows", "bars"] %}{% include "partials/viz-scripts.html" %}{% endblock viz %}
 {% block content %}
 {%- set p = load_data(path="data/platform.json") %}
 {%- set v = load_data(path="data/views.json") %}
 {%- set a = v.apps[page.extra.key] %}
 {%- set m = a.metrics %}
+{%- set x = v.app_detail[a.name] %}
+{%- set base = config.base_url %}
+{%- set dname = v.domain_name[a.domain] %}
 {% include "partials/header.html" %}
 <div class="space-y-4 px-4 pt-4">
-  <div class="grid gap-4 xl:grid-cols-3">
-    {% <card cls="xl:col-span-2"> %}
+  <nav aria-label="On this page" class="flex flex-wrap gap-2 text-sm">
+    {%- for s in [["what", "What it is"], ["numbers", "Numbers"], ["dependencies", "Dependencies"], ["domain", "In its domain"], ["related", "Related"], ["decisions", "Decisions"], ["navigation", "Next"]] %}
+    <a href="#{{ s[0] }}" class="rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ s[1] }}</a>
+    {%- endfor %}
+  </nav>
+
+  <div id="what" data-detail="what" class="grid scroll-mt-4 gap-4 xl:grid-cols-3">
+    {% <card cls="xl:col-span-2" labelledby="what-title"> %}
       {{ <card_head title="What it is" id="what-title" /> }}
       {%- if a.description %}
-      <p class="text-base text-gray-700 dark:text-gray-300">{{ a.description }}</p>
+      <p class="text-base text-gray-700 dark:text-gray-300">{% set parts = a.description_parts %}{% include "partials/parts.html" %}</p>
       <p class="mt-2 text-xs text-gray-600 dark:text-gray-400">From the application's {{ a.description_from }} at commit <span class="font-mono">{{ p.source.short }}</span>; the README's own claims are quoted, not verified.</p>
       {%- else %}
       <p class="text-base text-gray-700 dark:text-gray-300">The repository holds no English description of {{ a.name }} at commit <span class="font-mono">{{ p.source.short }}</span>; what follows is measured.</p>
       {%- endif %}
-      <dl class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4">
-        {%- for kv in [["Modules", m.modules], ["Lines in lib/", m.lib_lines], ["Test files", m.test_files], ["Commits", a.activity.commits], ["LiveViews", m.live_views], ["GenServers", m.gen_servers], ["Mix tasks", m.mix_tasks], ["Other dependencies", a.external_deps]] %}
-        <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700"><dt class="text-xs text-gray-600 dark:text-gray-400">{{ kv[0] }}</dt><dd class="text-xl font-bold tabular-nums text-gray-900 dark:text-white">{{ kv[1] | num_format }}</dd></div>
-        {%- endfor %}
-      </dl>
+      <p class="mt-4 text-base text-gray-700 dark:text-gray-300">One of {{ x.of.domain }} applications in <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/domains/{{ a.domain }}/">{{ dname }}</a>, where it holds {{ x.share_of_domain }} % of the lines. By lines it ranks {{ x.rank.lines.platform }} of {{ x.of.platform }} on the platform and {{ x.rank.lines.domain }} in its domain. It sits in layer {{ x.layer }} of {{ x.layers }} of the <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/architecture/">architecture</a>, depends on {{ a.umbrella_deps | length }} applications directly and {{ x.reach.down }} in all, and {{ a.dependents | length }} depend on it directly, {{ x.reach.up }} in all.</p>
     {% </card> %}
-    {% <card> %}
+    {% <card labelledby="facts-title"> %}
       {{ <card_head title="Facts" id="facts-title" /> }}
       <dl class="space-y-3 text-sm">
-        <div><dt class="text-gray-600 dark:text-gray-400">Domain</dt><dd><a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ config.base_url }}/domains/{{ a.domain }}/">{{ v.domain_name[a.domain] }}</a></dd></div>
-        <div><dt class="text-gray-600 dark:text-gray-400">First and last change</dt><dd class="font-medium text-gray-900 dark:text-white">{% if a.activity.first %}{{ a.activity.first | date(format="%-d %b %Y") }} – {{ a.activity.last | date(format="%-d %b %Y") }}{% else %}none recorded{% endif %}</dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">Domain</dt><dd><a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/domains/{{ a.domain }}/">{{ dname }}</a></dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">First and last change</dt><dd class="font-medium text-gray-900 dark:text-white">{% if a.activity.first %}{{ a.activity.first | date(format="%-d %b %Y") }} – {{ a.activity.last | date(format="%-d %b %Y") }} ({{ x.months }} months, {{ x.commits_per_month }} commits a month){% else %}none recorded{% endif %}</dd></div>
         <div><dt class="text-gray-600 dark:text-gray-400">Library files</dt><dd class="font-medium tabular-nums text-gray-900 dark:text-white">{{ m.lib_files | num_format }}</dd></div>
         <div><dt class="text-gray-600 dark:text-gray-400">Size in the tree</dt><dd class="font-medium tabular-nums text-gray-900 dark:text-white">{{ a.size }}</dd></div>
       </dl>
       <a href="{{ a.source }}" class="mt-5 inline-flex items-center rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ <icon name="github" class="me-2 h-4 w-4" /> }}Source on GitHub</a>
     {% </card> %}
   </div>
-  {{ <viz id="ego" kind="graph" label="Its neighbourhood" caption="What it depends on (below) and what depends on it (above), two steps out; click a neighbour to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '","depth":2}'} /> }}
-  <div class="grid gap-4 lg:grid-cols-3">
-    {% <card> %}
-      {{ <card_head title={"Depends on (" ~ (a.umbrella_deps | length) ~ ")"} id="deps-title" lead="Applications its mix.exs declares with in_umbrella: true." /> }}
-      {%- if a.umbrella_deps | length > 0 %}<ul class="flex flex-wrap gap-2">{% for d in a.umbrella_deps %}<li><a href="{{ config.base_url }}/apps/{{ d }}/" class="inline-flex rounded-lg border border-gray-200 bg-gray-50 px-2.5 py-1 font-mono text-xs font-medium text-gray-900 hover:border-primary-300 hover:bg-primary-50 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600">{{ d }}</a></li>{% endfor %}</ul>
-      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No other application: it is a foundation.</p>{% endif %}
+
+  <div id="numbers" data-detail="numbers" class="grid scroll-mt-4 gap-4 xl:grid-cols-3">
+    {% <card cls="xl:col-span-2" labelledby="measures-title"> %}
+      {{ <card_head title="Measures" id="measures-title" lead="Counted in the application's directory at the source commit." /> }}
+      <dl class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        {%- for kv in [["Modules", m.modules], ["Lines in lib/", m.lib_lines], ["Test files", m.test_files], ["Commits", a.activity.commits], ["LiveViews", m.live_views], ["GenServers", m.gen_servers], ["Mix tasks", m.mix_tasks], ["Other dependencies", a.external_deps]] %}
+        <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700"><dt class="text-xs text-gray-600 dark:text-gray-400">{{ kv[0] }}</dt><dd class="text-xl font-bold tabular-nums text-gray-900 dark:text-white">{{ kv[1] | num_format }}</dd></div>
+        {%- endfor %}
+      </dl>
     {% </card> %}
-    {% <card> %}
-      {{ <card_head title={"Used by (" ~ (a.dependents | length) ~ ")"} id="dependents-title" lead="Applications that declare it as a dependency." /> }}
-      {%- if a.dependents | length > 0 %}<ul class="flex flex-wrap gap-2">{% for d in a.dependents %}<li><a href="{{ config.base_url }}/apps/{{ d }}/" class="inline-flex rounded-lg border border-gray-200 bg-gray-50 px-2.5 py-1 font-mono text-xs font-medium text-gray-900 hover:border-primary-300 hover:bg-primary-50 dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:hover:bg-gray-600">{{ d }}</a></li>{% endfor %}</ul>
-      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No other application depends on it.</p>{% endif %}
-    {% </card> %}
-    {% <card> %}
-      {%- set ids = v.app_adrs[a.name] %}
-      {{ <card_head title={"Decisions that name it (" ~ (ids | length) ~ ")"} id="adrs-title" lead="Architecture decision records whose text mentions it." /> }}
-      {%- if ids | length > 0 %}<ul class="space-y-2 text-sm">{% for id in ids %}{% set d = v.adr[id] %}<li><a href="{{ config.base_url }}/adrs/{{ id }}/" class="font-medium text-gray-900 hover:text-primary-700 dark:text-white dark:hover:text-primary-400">ADR {{ d.number }}: {{ d.title }}</a></li>{% endfor %}</ul>
-      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No decision record mentions it by name.</p>{% endif %}
+    {% <card labelledby="ranks-title"> %}
+      {{ <card_head title="Where it ranks" id="ranks-title" lead={"1 is the largest; on the platform of " ~ x.of.platform ~ ", in its domain of " ~ x.of.domain ~ "."} /> }}
+      <div class="overflow-x-auto"><table class="w-full text-left text-sm text-gray-600 dark:text-gray-400">
+        <thead class="text-xs uppercase text-gray-700 dark:text-gray-300"><tr><th scope="col" class="py-2 pe-2">By</th><th scope="col" class="px-2 py-2 text-right">Platform</th><th scope="col" class="ps-2 py-2 text-right">Domain</th></tr></thead>
+        <tbody>{% for r in [["lines", "Lines"], ["modules", "Modules"], ["tests", "Test files"], ["commits", "Commits"]] %}<tr class="border-t border-gray-200 dark:border-gray-700"><th scope="row" class="py-2 pe-2 font-medium text-gray-900 dark:text-white">{{ r[1] }}</th><td class="px-2 py-2 text-right tabular-nums">{{ x.rank[r[0]].platform }}</td><td class="ps-2 py-2 text-right tabular-nums">{{ x.rank[r[0]].domain }}</td></tr>{% endfor %}</tbody>
+      </table></div>
+      <p class="mt-3 text-sm text-gray-600 dark:text-gray-400">{{ x.test_density }} test files per module (its domain: {{ x.domain_test_density }}); {{ x.lines_per_module | num_format }} lines per module.</p>
     {% </card> %}
   </div>
+
+  <div id="dependencies" data-detail="dependencies" class="scroll-mt-4 space-y-4">
+    <div class="grid gap-4 xl:grid-cols-2">
+      {{ <viz id="ego" kind="graph" label="Its neighbourhood" caption="What it depends on (below) and what depends on it (above), two steps out; click a neighbour to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '","depth":2}'} /> }}
+      {{ <viz id="app-flows" kind="flows" label="Across domains" caption="Left, the domains whose applications depend on it; right, the domains of what it depends on; a band is as wide as its dependencies. Click a domain to open it." height="460" src="data/graph.json" defaults={'{"focus":"' ~ a.name ~ '"}'} /> }}
+    </div>
+    <div class="grid gap-4 lg:grid-cols-2">
+      {%- for side in [["depends_on", "Depends on", a.umbrella_deps | length, "Applications its mix.exs declares with in_umbrella: true, by domain; " ~ x.reach.down ~ " in all, counting what those depend on."], ["used_by", "Used by", a.dependents | length, "Applications that declare it as a dependency, by domain; " ~ x.reach.up ~ " in all, counting what depends on those."]] %}
+      {% <card labelledby={side[0] ~ "-title"}> %}
+        {{ <card_head title={side[1] ~ " (" ~ side[2] ~ ")"} id={side[0] ~ "-title"} lead={side[3]} /> }}
+        {%- set groups = x[side[0]] %}
+        {%- if groups | length > 0 %}
+        <ul class="space-y-3">{% for g in groups %}<li><a href="{{ base }}/domains/{{ g.id }}/" class="text-sm font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400">{{ g.name }}</a><div class="mt-1.5 flex flex-wrap gap-1.5">{% for d in g.apps %}{{ <chip href={base ~ "/apps/" ~ d ~ "/"} label={d} /> }}{% endfor %}</div></li>{% endfor %}</ul>
+        {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">{% if side[0] == "depends_on" %}No other application: it is a foundation.{% else %}No other application depends on it.{% endif %}</p>{% endif %}
+      {% </card> %}
+      {%- endfor %}
+    </div>
+  </div>
+
+  <div id="domain" data-detail="domain" class="grid scroll-mt-4 gap-4 xl:grid-cols-3">
+    <div class="min-w-0 xl:col-span-2">
+      {{ <viz id="app-rank" kind="bars" label={"Among " ~ dname} caption="Its domain's applications by the measure you choose, this one marked; widen to the whole platform with Among. Click a bar to open it." height="420" src="data/graph.json" defaults={'{"domain":"' ~ a.domain ~ '","focus":"' ~ a.name ~ '"}'} /> }}
+    </div>
+    {% <card labelledby="peers-title"> %}
+      {{ <card_head title={"Its peers (" ~ (x.peers | length) ~ ")"} id="peers-title" lead={"The other applications of " ~ dname ~ ", largest first."} action="Domain" href={base ~ "/domains/" ~ a.domain ~ "/"} /> }}
+      {%- if x.peers | length > 0 %}<div class="flex flex-wrap gap-1.5">{% for d in x.peers %}{{ <chip href={base ~ "/apps/" ~ d ~ "/"} label={d} /> }}{% endfor %}</div>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">It is the only application of its domain.</p>{% endif %}
+    {% </card> %}
+  </div>
+
+  <div id="related" data-detail="related" class="scroll-mt-4">
+    {% <card labelledby="similar-title"> %}
+      {{ <card_head title="Built on the same foundations" id="similar-title" lead="Applications that share at least two of its dependencies, by the share of dependencies they have in common (Jaccard)." /> }}
+      {%- if x.similar | length > 0 %}
+      <ul class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+        {%- for s in x.similar %}
+        <li class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
+          <div class="mb-1 flex items-center justify-between gap-2"><a href="{{ base }}/apps/{{ s.name }}/" class="min-w-0 font-mono text-sm font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400 [overflow-wrap:anywhere]">{{ s.name }}</a>{{ <badge label={s.score ~ " %"} tone="blue" /> }}</div>
+          <a href="{{ base }}/domains/{{ s.domain }}/" class="text-xs text-gray-600 hover:underline dark:text-gray-400">{{ v.domain_name[s.domain] }}</a>
+          <div class="mt-2 flex flex-wrap gap-1">{% for d in s.shared %}{{ <chip href={base ~ "/apps/" ~ d ~ "/"} label={d} /> }}{% endfor %}</div>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No other application shares two or more of its dependencies.</p>{% endif %}
+    {% </card> %}
+  </div>
+
+  <div id="decisions" data-detail="decisions" class="scroll-mt-4">
+    {% <card labelledby="adrs-title"> %}
+      {%- set ids = v.app_adrs[a.name] %}
+      {{ <card_head title={"Decisions that name it (" ~ (ids | length) ~ ")"} id="adrs-title" lead="Architecture decision records whose text mentions it." /> }}
+      {%- if ids | length > 0 %}<ul class="space-y-2 text-sm">{% for id in ids %}{% set d = v.adr[id] %}<li class="flex flex-wrap items-center gap-2"><a href="{{ base }}/adrs/{{ id }}/" class="font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400">ADR {{ d.number }}: {{ d.title }}</a>{{ <status value={d.status} /> }}</li>{% endfor %}</ul>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No decision record mentions it by name. The platform-wide <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/doctrine/">doctrine</a> and <a class="font-medium text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/governance/">governance rules</a> still state what applies to it.</p>{% endif %}
+    {% </card> %}
+  </div>
+
+  <nav id="navigation" data-detail="navigation" class="grid scroll-mt-4 gap-4 sm:grid-cols-2" aria-label="Neighbouring applications">
+    {%- if x.prev %}{{ <link_card href={base ~ "/apps/" ~ x.prev ~ "/"} eyebrow={"Previous in " ~ dname} title={x.prev} /> }}{% else %}{{ <link_card href={base ~ "/domains/" ~ a.domain ~ "/"} eyebrow="Its domain" title={dname} /> }}{% endif %}
+    {%- if x.next %}{{ <link_card href={base ~ "/apps/" ~ x.next ~ "/"} eyebrow={"Next in " ~ dname} title={x.next} cls="sm:text-right" /> }}{% else %}{{ <link_card href={base ~ "/apps/"} eyebrow="All applications" title="Applications" cls="sm:text-right" /> }}{% endif %}
+  </nav>
 </div>
 {% endblock content %}

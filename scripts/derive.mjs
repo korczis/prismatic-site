@@ -17,6 +17,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { cliArgs } from './lib/cli.mjs';
+import { appDetail, domainDetail, linkify } from './lib/detail.mjs';
 import { layers } from './lib/layout.mjs';
 import { clip, slug } from './lib/text.mjs';
 
@@ -201,6 +202,8 @@ emit('static/data/graph.json', JSON.stringify({
     modules: a.metrics.modules,
     tests: a.metrics.test_files,
     commits: a.activity.commits,
+    first: a.activity.first,
+    last: a.activity.last,
     deps: a.umbrella_deps.length,
     dependents: a.dependents.length,
     layer: lay.positions[a.name].layer,
@@ -222,7 +225,9 @@ const domainTotals = Object.fromEntries(data.domains.map((d) => {
 }));
 const byDate = data.adrs.filter((a) => a.date).sort((a, b) => b.date.localeCompare(a.date) || b.number - a.number);
 const SOURCE = data.source.public;
-const view = (a) => ({ ...a, size: human(a.metrics.bytes), search: `${a.name} ${a.description || ''}`.toLowerCase(), source: `${SOURCE}/tree/main/apps/${a.name}` });
+const appNames = data.apps.map((a) => a.name);
+// description_parts: the description with every application it names as a link (linkify).
+const view = (a) => ({ ...a, description_parts: linkify(a.description, appNames), size: human(a.metrics.bytes), search: `${a.name} ${a.description || ''}`.toLowerCase(), source: `${SOURCE}/tree/main/apps/${a.name}` });
 const human = (b) => (b >= 1048576 ? `${(b / 1048576).toFixed(1)} MB` : `${Math.round(b / 1024)} KB`);
 const neighbours = (list, key) => Object.fromEntries(list.map((x, i) => [x[key], { prev: list[i - 1]?.[key] ?? null, next: list[i + 1]?.[key] ?? null }]));
 emit('data/views.json', JSON.stringify({
@@ -245,7 +250,7 @@ emit('data/views.json', JSON.stringify({
   apps: Object.fromEntries(data.apps.map((a) => [a.name, view(a)])),
   apps_list: data.apps.map(view),
   apps_by_domain: Object.fromEntries(data.domains.map((d) => [d.id, data.apps.filter((a) => a.domain === d.id).map(view)])),
-  domains: Object.fromEntries(data.domains.map((d) => [d.id, d])),
+  domains: Object.fromEntries(data.domains.map((d) => [d.id, { ...d, summary_parts: linkify(d.summary, appNames) }])),
   adrs: Object.fromEntries(data.adrs.map((a) => [a.id, { ...a, source: `${SOURCE}/blob/main/${a.path}` }])),
   recent: byDate.slice(0, 5),
   pillars: Object.fromEntries(data.pillars.map((p) => [p.id, { ...p, label: p.expansion ? `${p.code}: ${p.expansion}` : p.code }])),
@@ -253,6 +258,9 @@ emit('data/views.json', JSON.stringify({
   rules_by_origin: Object.fromEntries(Object.keys(data.rules.reduce((acc, r) => ({ ...acc, [r.origin]: 1 }), {})).map((o) => [o, data.rules.filter((r) => r.origin === o)])),
   workflows: Object.fromEntries(data.workflows.map((w) => [w.id, w])),
   blocking: data.rules.filter((r) => r.class === 'blocking').length,
+  // The detail model of every domain and application page (scripts/lib/detail.mjs).
+  domain_detail: domainDetail(data, lay),
+  app_detail: appDetail(data, lay),
   label: Object.fromEntries([...new Set([...data.adrs.map((a) => a.status), ...data.rules.map((r) => r.class || 'unclassified'), 'unclassified'])].map((k) => [k, k.charAt(0).toUpperCase() + k.slice(1)])),
 }, null, 1));
 

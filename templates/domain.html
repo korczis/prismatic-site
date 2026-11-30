@@ -1,26 +1,153 @@
 {% extends "base.html" %}
-{% block viz %}{% set kinds = ["treemap"] %}{% include "partials/viz-scripts.html" %}<script src="{{ get_url(path='js/components/apps-table.js', cachebust=true) }}" defer></script>{% endblock viz %}
+{#- A domain's detail page. Every number and list comes from data/views.json (domain_detail, made
+    by scripts/lib/detail.mjs); each section carries data-detail="<id>" and the detail gate
+    (scripts/check-detail.mjs, sections listed in data/gates.toml) refuses a page without one. -#}
+{% block viz %}{% set kinds = ["treemap", "bars", "flows", "graph"] %}{% include "partials/viz-scripts.html" %}<script src="{{ get_url(path='js/components/apps-table.js', cachebust=true) }}" defer></script>{% endblock viz %}
 {% block content %}
 {%- set p = load_data(path="data/platform.json") %}
 {%- set v = load_data(path="data/views.json") %}
 {%- set d = v.domains[page.extra.key] %}
 {%- set dt = v.domain_totals[d.id] %}
+{%- set x = v.domain_detail[d.id] %}
+{%- set base = config.base_url %}
 {% include "partials/header.html" %}
 <div class="space-y-4 px-4 pt-4">
-  <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
-    {{ <stat value={(dt.apps) ~ ""} label="Applications" icon={d.icon} /> }}
-    {{ <stat value={dt.modules | num_format} label="Modules" icon="cube" /> }}
-    {{ <stat value={dt.lines | num_format} label="Lines in lib/" icon="code" /> }}
-    {{ <stat value={dt.tests | num_format} label="Test files" icon="check" /> }}
-  </div>
-  {{ <viz id="domain-size" kind="treemap" label={"Inside " ~ d.name} caption="This domain's applications sized by the measure you choose; click one to open it." height="420" src="data/graph.json" defaults={'{"domain":"' ~ d.id ~ '"}'} /> }}
-  {% <card> %}
-    {{ <card_head title="Applications" id="apps-title" lead={"Every application whose name the domain's patterns in data/domains.toml match."} /> }}
-    {%- set rows = v.apps_by_domain[d.id] %}{% set show_domain = false %}
-    {% include "partials/apps-table.html" %}
-  {% </card> %}
-  <nav aria-label="Other domains" class="flex flex-wrap gap-2">
-    {%- for o in p.domains %}{% if o.id != d.id %}<a href="{{ config.base_url }}/domains/{{ o.id }}/" class="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-sm font-medium text-gray-900 hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700">{{ <icon name={o.icon} class="h-4 w-4" /> }}{{ o.name }}</a>{% endif %}{% endfor %}
+  <nav aria-label="On this page" class="flex flex-wrap gap-2 text-sm">
+    {%- for s in [["what", "What it is"], ["numbers", "Numbers"], ["size", "Size"], ["apps", "Applications"], ["dependencies", "Dependencies"], ["structure", "Structure"], ["decisions", "Decisions"], ["related", "Related"]] %}
+    <a href="#{{ s[0] }}" class="rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-medium text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:focus:ring-gray-700">{{ s[1] }}</a>
+    {%- endfor %}
   </nav>
+
+  <div id="what" data-detail="what" class="grid scroll-mt-4 gap-4 xl:grid-cols-3">
+    {% <card cls="xl:col-span-2" labelledby="what-title"> %}
+      {{ <card_head title="What it is" id="what-title" /> }}
+      <p class="text-base text-gray-700 dark:text-gray-300">{% set parts = d.summary_parts %}{% include "partials/parts.html" %}</p>
+      <p class="mt-3 text-base text-gray-700 dark:text-gray-300">{{ dt.apps }} of the platform's {{ p.totals.apps }} applications ({{ x.share.apps }} %) fall into it: {{ x.share.lines }} % of its library lines, {{ x.share.modules }} % of its modules, {{ x.share.tests }} % of its test files and {{ x.share.commits }} % of its commits. By lines it ranks {{ x.rank.lines }} of {{ x.of }} domains, by commits {{ x.rank.commits }}. It carries {{ x.test_density }} test files per module, against {{ x.platform_test_density }} across the platform, and {{ x.lines_per_module | num_format }} lines per module.</p>
+      <p class="mt-2 text-xs text-gray-600 dark:text-gray-400">The summary is the only hand-written text (data/domains.toml); every number is measured at commit <span class="font-mono">{{ p.source.short }}</span>.</p>
+    {% </card> %}
+    {% <card labelledby="facts-title"> %}
+      {{ <card_head title="Facts" id="facts-title" /> }}
+      <dl class="space-y-3 text-sm">
+        <div><dt class="text-gray-600 dark:text-gray-400">First and last change</dt><dd class="font-medium text-gray-900 dark:text-white">{% if x.first %}{{ x.first | date(format="%-d %b %Y") }} – {{ x.last | date(format="%-d %b %Y") }} ({{ x.months }} months){% else %}none recorded{% endif %}</dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">Architecture layers</dt><dd class="font-medium text-gray-900 dark:text-white">{% if x.layers %}<a class="text-primary-700 hover:underline dark:text-primary-400" href="{{ base }}/architecture/">{{ x.layers.low }} to {{ x.layers.high }} of {{ x.layers.of }}</a>{% else %}none{% endif %}</dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">Dependencies</dt><dd class="font-medium tabular-nums text-gray-900 dark:text-white">{{ x.edges.inside }} inside, {{ x.edges.out }} out to other domains, {{ x.edges["in"] }} in from them</dd></div>
+        <div><dt class="text-gray-600 dark:text-gray-400">Rank by modules and test files</dt><dd class="font-medium tabular-nums text-gray-900 dark:text-white">{{ x.rank.modules }} and {{ x.rank.tests }} of {{ x.of }}</dd></div>
+      </dl>
+    {% </card> %}
+  </div>
+
+  <div id="numbers" data-detail="numbers" class="scroll-mt-4 space-y-4">
+    <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+      {{ <stat value={(dt.apps) ~ ""} label="Applications" icon={d.icon} href="#apps" note={x.share.apps ~ " % of the platform"} /> }}
+      {{ <stat value={dt.modules | num_format} label="Modules" icon="cube" note={x.share.modules ~ " % · rank " ~ x.rank.modules ~ " of " ~ x.of} /> }}
+      {{ <stat value={dt.lines | num_format} label="Lines in lib/" icon="code" note={x.share.lines ~ " % · rank " ~ x.rank.lines ~ " of " ~ x.of} /> }}
+      {{ <stat value={dt.tests | num_format} label="Test files" icon="check" note={x.share.tests ~ " % · rank " ~ x.rank.tests ~ " of " ~ x.of} /> }}
+    </div>
+    {% <card labelledby="more-title"> %}
+      {{ <card_head title="More measures" id="more-title" lead="Summed over the domain's applications." /> }}
+      <dl class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+        {%- for kv in x.numbers %}
+        <div class="rounded-lg border border-gray-200 p-3 dark:border-gray-700"><dt class="text-xs text-gray-600 dark:text-gray-400">{{ kv.label }}</dt><dd class="text-xl font-bold tabular-nums text-gray-900 dark:text-white">{{ kv.value | num_format }}</dd></div>
+        {%- endfor %}
+      </dl>
+    {% </card> %}
+  </div>
+
+  <div id="size" data-detail="size" class="grid scroll-mt-4 gap-4 xl:grid-cols-2">
+    {{ <viz id="domain-size" kind="treemap" label={"Inside " ~ d.name} caption="This domain's applications sized by the measure you choose; click one to open it." height="420" src="data/graph.json" defaults={'{"domain":"' ~ d.id ~ '"}'} /> }}
+    {{ <viz id="domain-rank" kind="bars" label={"Ranked: " ~ d.name} caption="Its applications by the measure you choose; widen to the whole platform with Among. Click a bar to open it." height="420" src="data/graph.json" defaults={'{"domain":"' ~ d.id ~ '"}'} /> }}
+  </div>
+
+  <div id="apps" data-detail="apps" class="scroll-mt-4">
+    {% <card labelledby="apps-title"> %}
+      {{ <card_head title={"Applications (" ~ dt.apps ~ ")"} id="apps-title" lead={"Every application whose name the domain's patterns in data/domains.toml match."} /> }}
+      {%- set rows = v.apps_by_domain[d.id] %}{% set show_domain = false %}
+      {% include "partials/apps-table.html" %}
+    {% </card> %}
+  </div>
+
+  <div id="dependencies" data-detail="dependencies" class="scroll-mt-4 space-y-4">
+    <div class="grid gap-4 xl:grid-cols-2">
+      {{ <viz id="domain-flows" kind="flows" label={"Dependencies across domains: " ~ d.name} caption="Left, the domains whose applications depend on this one; right, the domains it depends on; a band is as wide as its application-to-application dependencies." height="420" src="data/graph.json" defaults={'{"domain":"' ~ d.id ~ '"}'} /> }}
+      {{ <viz id="domain-graph" kind="graph" label={"Dependency graph: " ~ d.name} caption="Its applications in the platform's layers, foundations at the bottom; arrows point to what an application depends on. Click one to open it." height="420" src="data/graph.json" defaults={'{"domain":"' ~ d.id ~ '","labels":"all"}'} /> }}
+    </div>
+    <div class="grid gap-4 lg:grid-cols-2">
+      {%- for side in [["depends_on", "Depends on", "Domains its applications depend on, with the applications reached there."], ["used_by", "Used by", "Domains whose applications depend on it, with the applications that do."]] %}
+      {% <card labelledby={side[0] ~ "-title"}> %}
+        {%- set list = x[side[0]] %}
+        {{ <card_head title={side[1] ~ " (" ~ (list | length) ~ " domains)"} id={side[0] ~ "-title"} lead={side[2]} /> }}
+        {%- if list | length > 0 %}
+        <ul class="space-y-3">
+          {%- for o in list %}
+          <li class="rounded-lg border border-gray-200 p-3 dark:border-gray-700">
+            <div class="mb-2 flex items-center justify-between gap-2"><a href="{{ base }}/domains/{{ o.id }}/" class="font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400">{{ o.name }}</a>{{ <badge label={o.edges ~ " dependencies"} tone="blue" /> }}</div>
+            <div class="flex flex-wrap gap-1.5">{% for a in o.apps %}{{ <chip href={base ~ "/apps/" ~ a ~ "/"} label={a} /> }}{% endfor %}</div>
+          </li>
+          {%- endfor %}
+        </ul>
+        {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">{% if side[0] == "depends_on" %}No other domain: its applications depend only on each other.{% else %}No other domain depends on it.{% endif %}</p>{% endif %}
+      {% </card> %}
+      {%- endfor %}
+    </div>
+  </div>
+
+  <div id="structure" data-detail="structure" class="grid scroll-mt-4 gap-4 md:grid-cols-2 xl:grid-cols-3">
+    {%- for block in [["hubs", "Most used", "Applications other applications depend on most.", "dependents"], ["largest", "Largest", "By lines in lib/.", "lines"], ["active", "Most active", "By commits.", "commits"]] %}
+    {% <card labelledby={"s-" ~ block[0] ~ "-title"}> %}
+      {{ <card_head title={block[1]} id={"s-" ~ block[0] ~ "-title"} lead={block[2]} /> }}
+      {%- set list = x[block[0]] %}
+      {%- if list | length > 0 %}<ol class="space-y-2">{% for a in list %}<li class="flex items-center justify-between gap-2 text-sm"><a href="{{ base }}/apps/{{ a.name }}/" class="min-w-0 font-mono font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400 [overflow-wrap:anywhere]">{{ a.name }}</a><span class="shrink-0 tabular-nums text-gray-600 dark:text-gray-400">{{ a.value | num_format }} {{ block[3] }}</span></li>{% endfor %}</ol>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">None of its applications has any.</p>{% endif %}
+    {% </card> %}
+    {%- endfor %}
+    {%- for block in [["foundations", "Foundations", "Applications that depend on no other application."], ["unused", "Not used by any other", "Applications no other application declares as a dependency: entry points, tools or leaves."]] %}
+    {% <card labelledby={"s-" ~ block[0] ~ "-title"}> %}
+      {{ <card_head title={block[1] ~ " (" ~ (x[block[0]] | length) ~ ")"} id={"s-" ~ block[0] ~ "-title"} lead={block[2]} /> }}
+      {%- if x[block[0]] | length > 0 %}<div class="flex flex-wrap gap-1.5">{% for a in x[block[0]] %}{{ <chip href={base ~ "/apps/" ~ a ~ "/"} label={a} /> }}{% endfor %}</div>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">None.</p>{% endif %}
+    {% </card> %}
+    {%- endfor %}
+    {% <card labelledby="s-newest-title"> %}
+      {{ <card_head title="Newest" id="s-newest-title" lead="By the date of an application's first change." /> }}
+      {%- if x.newest | length > 0 %}<ol class="space-y-2">{% for a in x.newest %}<li class="flex items-center justify-between gap-2 text-sm"><a href="{{ base }}/apps/{{ a.name }}/" class="min-w-0 font-mono font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400 [overflow-wrap:anywhere]">{{ a.name }}</a><span class="shrink-0 tabular-nums text-gray-600 dark:text-gray-400">{{ a.value | date(format="%-d %b %Y") }}</span></li>{% endfor %}</ol>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No change recorded.</p>{% endif %}
+    {% </card> %}
+  </div>
+
+  <div id="decisions" data-detail="decisions" class="grid scroll-mt-4 gap-4 xl:grid-cols-3">
+    {% <card cls="xl:col-span-2" labelledby="adrs-title"> %}
+      {{ <card_head title={"Decisions that name its applications (" ~ (x.adrs | length) ~ ")"} id="adrs-title" lead="Architecture decision records whose text mentions one of its applications, newest first." /> }}
+      {%- if x.adrs | length > 0 %}
+      <ul class="divide-y divide-gray-200 dark:divide-gray-700">
+        {%- for r in x.adrs %}
+        <li class="py-3 first:pt-0 last:pb-0">
+          <div class="flex flex-wrap items-center gap-2"><a href="{{ base }}/adrs/{{ r.id }}/" class="font-medium text-gray-900 hover:text-primary-700 hover:underline dark:text-white dark:hover:text-primary-400">ADR {{ r.number }}: {{ r.title }}</a>{{ <status value={r.status} /> }}</div>
+          <div class="mt-1.5 flex flex-wrap gap-1.5">{% for a in r.apps %}{{ <chip href={base ~ "/apps/" ~ a ~ "/"} label={a} /> }}{% endfor %}</div>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No decision record mentions any of its applications by name.</p>{% endif %}
+    {% </card> %}
+    {% <card labelledby="gov-title"> %}
+      {{ <card_head title="Doctrine and governance" id="gov-title" lead="What the platform states for every application, this domain's included." /> }}
+      <ul class="space-y-3 text-sm">
+        <li><a href="{{ base }}/doctrine/" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ p.totals.pillars }} doctrine pillars</a><span class="block text-gray-600 dark:text-gray-400">The engineering doctrine, quoted; stated, not proven.</span></li>
+        <li><a href="{{ base }}/governance/" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ p.totals.rules }} governance rules</a><span class="block text-gray-600 dark:text-gray-400">{{ v.blocking }} of them blocking, in the platform's Majordomus layer.</span></li>
+        <li><a href="{{ base }}/adrs/" class="font-medium text-primary-700 hover:underline dark:text-primary-400">{{ p.totals.adrs }} decision records</a><span class="block text-gray-600 dark:text-gray-400">{{ x.adrs | length }} of them name an application of this domain.</span></li>
+      </ul>
+    {% </card> %}
+  </div>
+
+  <div id="related" data-detail="related" class="scroll-mt-4 space-y-4">
+    {% <card labelledby="coupled-title"> %}
+      {{ <card_head title="Most coupled domains" id="coupled-title" lead="Other domains by the dependencies that cross between them and this one, both directions." /> }}
+      {%- if x.coupled | length > 0 %}<div class="flex flex-wrap gap-2">{% for o in x.coupled %}{{ <chip href={base ~ "/domains/" ~ o.id ~ "/"} label={o.name} note={o.edges ~ ""} /> }}{% endfor %}</div>
+      {%- else %}<p class="text-sm text-gray-600 dark:text-gray-400">No dependency crosses between this domain and another.</p>{% endif %}
+    {% </card> %}
+    <nav class="grid gap-4 sm:grid-cols-2" aria-label="Neighbouring domains">
+      {%- if x.prev %}{% set y = v.domains[x.prev] %}{{ <link_card href={base ~ "/domains/" ~ y.id ~ "/"} eyebrow="Previous domain" title={y.name} note={y.summary} /> }}{% else %}{{ <link_card href={base ~ "/domains/"} eyebrow="All domains" title="Domains" note="Every domain of the platform." /> }}{% endif %}
+      {%- if x.next %}{% set y = v.domains[x.next] %}{{ <link_card href={base ~ "/domains/" ~ y.id ~ "/"} eyebrow="Next domain" title={y.name} note={y.summary} cls="sm:text-right" /> }}{% else %}{{ <link_card href={base ~ "/domains/"} eyebrow="All domains" title="Domains" note="Every domain of the platform." cls="sm:text-right" /> }}{% endif %}
+    </nav>
+  </div>
 </div>
 {% endblock content %}
