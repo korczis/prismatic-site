@@ -4,8 +4,8 @@
  "$schema": "./platform.schema.json",
  "source": {
   "ref": "main",
-  "commit": "1cb6fe4007dea2e6df737de1771c3ac679c0748e",
-  "short": "1cb6fe4007",
+  "commit": "87dd401a4d03bb3ad5f7b28c0d6a6cb0e16c4a05",
+  "short": "87dd401a4d",
   "date": "2026-10-22T09:32:40+02:00",
   "repository": "prismatic-platform",
   "public": "https://github.com/korczis/prismatic-platform"
@@ -26,10 +26,10 @@
   "workflows": 7,
   "claude_skills": 64,
   "claude_agents": 21,
-  "commits": 6268,
+  "commits": 6267,
   "merges": 276,
   "umbrella_edges": 251,
-  "files": 47742
+  "files": 47737
  },
  "domains": [
   {
@@ -1253,7 +1253,7 @@
     "gen_servers": 8,
     "test_files": 182,
     "mix_tasks": 7,
-    "bytes": 3113601
+    "bytes": 3113595
    },
    "activity": {
     "commits": 196,
@@ -1785,7 +1785,7 @@
     "gen_servers": 1,
     "test_files": 25,
     "mix_tasks": 0,
-    "bytes": 1036494
+    "bytes": 1036492
    },
    "activity": {
     "commits": 78,
@@ -3186,10 +3186,10 @@
     "gen_servers": 93,
     "test_files": 1365,
     "mix_tasks": 44,
-    "bytes": 113673766
+    "bytes": 113669323
    },
    "activity": {
-    "commits": 1921,
+    "commits": 1918,
     "first": "2025-09-16",
     "last": "2026-10-22"
    },
@@ -6205,8 +6205,8 @@
  "languages": [
   {
    "name": "Markdown",
-   "files": 19431,
-   "bytes": 211399412,
+   "files": 19427,
+   "bytes": 211384806,
    "extensions": [
     "md"
    ]
@@ -6222,15 +6222,15 @@
   {
    "name": "Elixir script",
    "files": 8537,
-   "bytes": 67667260,
+   "bytes": 67667246,
    "extensions": [
     "exs"
    ]
   },
   {
    "name": "JSON",
-   "files": 712,
-   "bytes": 30363105,
+   "files": 711,
+   "bytes": 30362603,
    "extensions": [
     "json"
    ]
@@ -6443,7 +6443,7 @@
    ],
    [
     "2026-02-09",
-    261,
+    260,
     0
    ],
    [
@@ -6705,7 +6705,7 @@
    },
    {
     "month": "2026-02",
-    "feat": 335,
+    "feat": 334,
     "fix": 385,
     "refactor": 35,
     "chore": 118,

@@ -2,7 +2,7 @@
 
 > Prismatic is a decision-support and OSINT workspace for due diligence, investigation and M&A analysis: an Elixir/Phoenix umbrella of applications, governed by a written engineering doctrine and supervised by Majordomus. This site is generated from the platform's private repository; every number is measured at one commit.
 
-Source commit: 1cb6fe4007 (2026-10-22). 97 applications, 7,597 modules, 2,967,664 lines of library code, 7,452 test files, 104 architecture decisions, 23 doctrine pillars, 66 governance rules.
+Source commit: 87dd401a4d (2026-10-22). 97 applications, 7,597 modules, 2,967,664 lines of library code, 7,452 test files, 104 architecture decisions, 23 doctrine pillars, 66 governance rules.
 
 ## Pages
 
