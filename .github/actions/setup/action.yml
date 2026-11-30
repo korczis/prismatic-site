@@ -1,6 +1,6 @@
 name: Toolchain
 description: >-
-  Node.js 22 with npm ci, Zola pinned by .zola-version and a SHA-256 digest, and on request the
+  Node.js pinned by .node-version with npm ci, Zola pinned by .zola-version and a SHA-256 digest, and on request the
   Chromium headless shell of the locked playwright-core, cached. Every workflow sets up through
   here, so there is one setup-node version and one Node version to keep current.
 
@@ -17,7 +17,7 @@ runs:
   steps:
     - uses: actions/setup-node@v7
       with:
-        node-version: '22'
+        node-version-file: .node-version
         cache: npm
 
     - name: npm ci

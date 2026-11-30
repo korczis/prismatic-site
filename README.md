@@ -31,7 +31,8 @@ npm run derive            # every page, view, index, site.json and llms.txt from
 npm run og                # the Open Graph cards whose page changed
 ```
 
-Prerequisites: Node.js 22+, Zola 0.23.4 (`.zola-version`), and for the cards `rsvg-convert` and
+Prerequisites: Node.js and Zola at the pinned versions (`.node-version`, `.zola-version`; the
+pre-commit hook and the `toolchain` gate refuse others, and CI installs exactly these), and for the cards `rsvg-convert` and
 `pngquant`; the browser audit needs `npx playwright-core install chromium-headless-shell`.
 
 ## How it is made

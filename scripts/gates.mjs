@@ -46,6 +46,7 @@ const PUBLISHED = process.env.PRISMATIC_PUBLISHED || join(homedir(), 'dev/prisma
 // id -> what to run, or a reason it cannot run here.
 const RUN = {
   cli: () => ({ fn: cliGate }),
+  toolchain: () => node('scripts/check-toolchain.mjs'),
   unit: () => ({ cmd: process.execPath, args: ['--test', '--test-reporter=dot', 'test/unit/*.test.mjs'] }),
   mirror: () => (existsSync(join(PLATFORM, '.git')) ? { cmd: process.execPath, args: [join(ROOT, 'ops/check-mirror.mjs')] } : { skip: `no platform checkout at ${PLATFORM}` }),
   // The site shows what is public: it is mined from the published mirror (ops/publish-platform.sh),

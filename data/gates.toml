@@ -8,6 +8,11 @@ what = "Every script answers --help with its own header and refuses an unknown f
 where = "all"
 
 [[gate]]
+id = "toolchain"
+what = "The tools here are the pinned ones (.zola-version, .node-version), the same every CI job and deploy installs: the tested build is the deployed build."
+where = "all"
+
+[[gate]]
 id = "unit"
 what = "Unit tests of the miner, the guard, the text extraction, the layout and the gates, under V8 coverage."
 where = "all"
