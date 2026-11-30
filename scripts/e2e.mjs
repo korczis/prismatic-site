@@ -20,7 +20,7 @@
 //   --no-build  reuse coverage/e2e-site from an earlier run
 //   --quick     the sample only, not every page of the sitemap
 //   exit 0 clean, 1 on any finding
-import { spawnSync } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
@@ -397,7 +397,15 @@ writeFileSync(join(ROOT, 'coverage/browser.json'), `${JSON.stringify(coverage, n
 // The live audit (scripts/live.mjs), the one pages.yml runs after each deployment, here against
 // this local build, so it is proven before it ever judges production.
 step('live audit of the local build');
-const live = spawnSync(process.execPath, [join(ROOT, 'scripts/live.mjs'), '--base', BASE, '--limit', '25'], { encoding: 'utf8', env: process.env });
+// Asynchronously: the server it reads runs in this very process, and spawnSync would block it.
+const live = await new Promise((resolve) => {
+  const child = spawn(process.execPath, [join(ROOT, 'scripts/live.mjs'), '--base', BASE, '--limit', '25'], { env: process.env });
+  let stdout = '';
+  let stderr = '';
+  child.stdout.on('data', (d) => { stdout += d; });
+  child.stderr.on('data', (d) => { stderr += d; });
+  child.on('close', (status) => resolve({ status, stdout, stderr }));
+});
 if (live.status !== 0) fail('live.mjs', (live.stderr || live.stdout).trim().split('\n').slice(-3).join(' | ')); // untested: runs only when the live audit finds a defect, which is the finding itself
 else console.log(live.stdout.trim());
 
