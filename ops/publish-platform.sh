@@ -169,6 +169,20 @@ process.exit(real.length ? 1 : 0);' || fail=1
 [ "$fail" = 0 ] || { echo "publish-platform: NOT CLEAN, nothing pushed" >&2; exit 1; }
 
 if [ "$PUSH" = 1 ]; then
-  git -C pub push --force git@github.com:korczis/prismatic-platform.git main:main
+  # In fast-forward steps of 200 first-parent commits from what the mirror already has, each tried
+  # three times over HTTPS: one push of the whole history (360k objects) was cut off by the server,
+  # and a long ssh push died idle. The push is proven by the remote ref, never by an exit status.
+  REMOTE=https://github.com/korczis/prismatic-platform.git
+  push() { git -C pub -c credential.helper= -c credential.helper='!gh auth git-credential' -c http.postBuffer=524288000 push --force "$REMOTE" "${1}:refs/heads/main"; }
+  have=$(git ls-remote "$REMOTE" refs/heads/main | cut -f1)
+  if [ -n "$have" ] && git -C pub merge-base --is-ancestor "$have" main 2>/dev/null; then range="$have..main"; else range=main; fi
+  { git -C pub rev-list --reverse --first-parent "$range" | awk 'NR%200==0'; git -C pub rev-parse main; } > steps.txt
+  while read -r step; do
+    ok=0
+    for try in 1 2 3; do push "$step" && { ok=1; break; }; sleep 10; done
+    [ "$ok" = 1 ] || { echo "publish-platform: push of ${step} failed three times" >&2; exit 1; }
+  done < steps.txt
+  [ "$(git ls-remote "$REMOTE" refs/heads/main | cut -f1)" = "$(git -C pub rev-parse main)" ] \
+    || { echo "publish-platform: the mirror's main is not $PUBLIC after the push" >&2; exit 1; }
   echo "publish-platform: pushed $PUBLIC to github.com/korczis/prismatic-platform"
 fi
