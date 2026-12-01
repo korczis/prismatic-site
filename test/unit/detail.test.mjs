@@ -343,6 +343,9 @@ test('check-detail refuses a missing page, an unknown kind, a gate without its l
   assert.match(missing.err, /\/apps\/core_db\/: missing: the app page of core_db/);
   const noLanding = gateRun(site({ page: { '/': null } }));
   assert.match(noLanding.err, /^✗ \/: missing: the landing page$/m);
+  // A contract that is never closed is read to the end of the page, not lost.
+  const open = gateRun(site({ page: { '/apps/core_db/': pageHtml('/apps/core_db/', { main: detailHtml({ kind: 'app', self: 'core_db', card: 'apps--core_db' }).body, og: '/og/apps--core_db.png', links: ['/'] }).replace('</section></main>', '</main>') } }));
+  assert.equal(open.code, 0, open.err);
   const real = readFileSync(join(ROOT, 'data/gates.toml'), 'utf8');
   const odd = gateRun(site(), { gates: real.replace('kind = "app"', 'kind = "widget"') });
   assert.match(odd.err, /unknown kind of detail page "widget"/);

@@ -114,14 +114,16 @@ async function open(contextOptions = {}, { clipboard = true, mirror = 'ok' } = {
 }
 const go = async (page, path, { wait = 'load' } = {}) => page.goto(`${BASE}${path}`, { waitUntil: wait });
 // A visual in a closed tab is drawn when its tab opens (static/js/site.js): open the tab first.
+// Behind a maximized visual nothing can be clicked, and a closed tab's visual stays undrawn.
 const reveal = async (page, sel) => {
-  const tab = await page.$eval(sel, (f) => { const panel = f.closest('[role="tabpanel"]'); return panel && panel.classList.contains('hidden') ? panel.getAttribute('aria-labelledby') : null; }); // untested: runs inside the page (page.$eval), never in Node
+  const tab = await page.$eval(sel, (f) => { const panel = f.closest('[role="tabpanel"]'); return panel && panel.classList.contains('hidden') && !document.documentElement.dataset.vizMax ? panel.getAttribute('aria-labelledby') : null; }); // untested: runs inside the page (page.$eval), never in Node
   if (tab) await page.click(`#${tab}`);
+  return page.$eval(sel, (f) => !f.closest('[role="tabpanel"].hidden')); // untested: runs inside the page (page.$eval), never in Node
 };
 const drawn = async (page) => {
   const ids = await page.$$eval('figure[data-viz]', (fs) => fs.map((f) => f.dataset.viz));
   for (const id of ids) {
-    await reveal(page, `figure[data-viz="${id}"]`);
+    if (!(await reveal(page, `figure[data-viz="${id}"]`))) continue;
     try {
       await page.waitForSelector(`figure[data-viz="${id}"][data-drawn="true"]`, { timeout: 8000 });
       const w = await page.$eval(`figure[data-viz="${id}"] canvas`, (c) => c.width);
@@ -217,6 +219,7 @@ for (const path of SAMPLE) {
       if (!vizPage.url().includes(want)) fail(path, `${id}.${first.key} is not kept in the address`);
       await vizPage.reload({ waitUntil: 'networkidle' });
       await drawn(vizPage);
+      await reveal(vizPage, sel);
       const got = await vizPage.$eval(`${sel} [data-param="${first.key}"]`, (e) => e.value);
       if (got !== first.options[1]) fail(path, `${id}.${first.key} did not survive a reload (${got})`);
       const open = await vizPage.$eval(`${sel} [data-viz-controls]`, (p) => !p.classList.contains('hidden'));
@@ -443,13 +446,14 @@ await tabs.waitForTimeout(1900);
 const previewed = '#page-contract [data-connected="out"] a[href*="/domains/"]';
 await tabs.hover(previewed);
 await tabs.waitForTimeout(600);
-if (!(await tabs.$eval('#link-preview', (c) => !c.classList.contains('hidden') && c.textContent.length > 20))) fail(appPath, 'hovering a domain link shows no preview card');
+const card = (page) => page.evaluate(() => { const c = document.getElementById('link-preview'); return Boolean(c && !c.classList.contains('hidden') && c.textContent.length > 20); }); // untested: runs inside the page (page.evaluate), never in Node
+if (!(await card(tabs))) fail(appPath, 'hovering a domain link shows no preview card');
 await tabs.mouse.move(2, 2);
 await tabs.waitForTimeout(100);
 await tabs.focus(previewed);
 await tabs.waitForTimeout(300);
 await tabs.keyboard.press('Escape');
-if (await tabs.$eval('#link-preview', (c) => !c.classList.contains('hidden'))) fail(appPath, 'Escape does not close the preview card');
+if (await card(tabs)) fail(appPath, 'Escape does not close the preview card');
 await tabs.focus('a[href="#what"]');
 // Without a clipboard the text is selected in place; a Markdown that cannot load says so.
 const bare = await open({}, { clipboard: false });
@@ -467,10 +471,10 @@ bare.expected404 = false;
 // A long press on a phone previews without following the link.
 await go(phone, '/', { wait: 'networkidle' });
 const pressedFrom = phone.url();
-await phone.evaluate(() => { const a = document.querySelector('#map a[href*="/domains/"]'); a.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [new Touch({ identifier: 1, target: a, clientX: 4, clientY: 4 })] })); document.body.dispatchEvent(new TouchEvent('touchstart', { bubbles: true })); a.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [new Touch({ identifier: 2, target: a, clientX: 4, clientY: 4 })] })); }); // untested: runs inside the page (page.evaluate), never in Node
+await phone.evaluate(() => { const a = [...document.querySelectorAll('#map a')].find((x) => /\/domains\/[^/]+\/$/.test(x.getAttribute('href'))); a.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [new Touch({ identifier: 1, target: a, clientX: 4, clientY: 4 })] })); document.body.dispatchEvent(new TouchEvent('touchstart', { bubbles: true })); a.dispatchEvent(new TouchEvent('touchstart', { bubbles: true, touches: [new Touch({ identifier: 2, target: a, clientX: 4, clientY: 4 })] })); }); // untested: runs inside the page (page.evaluate), never in Node
 await phone.waitForTimeout(700);
-if (!(await phone.$eval('#link-preview', (c) => !c.classList.contains('hidden')))) fail('/ (390px)', 'a long press shows no preview card');
-await phone.evaluate(() => { const a = document.querySelector('#map a[href*="/domains/"]'); a.dispatchEvent(new TouchEvent('touchend', { bubbles: true })); a.click(); }); // untested: runs inside the page (page.evaluate), never in Node
+if (!(await card(phone))) fail('/ (390px)', 'a long press shows no preview card');
+await phone.evaluate(() => { const a = [...document.querySelectorAll('#map a')].find((x) => /\/domains\/[^/]+\/$/.test(x.getAttribute('href'))); a.dispatchEvent(new TouchEvent('touchend', { bubbles: true })); a.click(); }); // untested: runs inside the page (page.evaluate), never in Node
 await phone.waitForTimeout(300);
 if (phone.url() !== pressedFrom) fail('/ (390px)', 'the click that ends a long press followed the link');
 

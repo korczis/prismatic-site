@@ -4,7 +4,9 @@
 // the link or a tap elsewhere closes it; a long press on a phone shows it without following the link.
 (function () {
   'use strict';
-  const base = (document.documentElement.dataset.base || '').replace(/\/$/, '');
+  // data-base is the site's full base address; links are matched on its path.
+  const base = (document.documentElement.dataset.base || '/').replace(/\/$/, '');
+  const basePath = new URL(`${base}/`, location.href).pathname.replace(/\/$/, '');
   const KINDS = /^\/(apps|domains|adrs|doctrine|governance)\/[^/]+\/$/;
   let data = null;
   let card = null;
@@ -14,8 +16,8 @@
   const load = () => (data ||= fetch(`${base}/data/previews.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
   const key = (a) => {
     const url = new URL(a.href, location.href);
-    if (url.origin !== location.origin || !url.pathname.startsWith(`${base}/`)) return null;
-    const path = url.pathname.slice(base.length);
+    if (url.origin !== location.origin || !url.pathname.startsWith(`${basePath}/`)) return null;
+    const path = url.pathname.slice(basePath.length);
     return KINDS.test(path) ? path : null;
   };
   function build() {

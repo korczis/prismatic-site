@@ -2,7 +2,9 @@
 // depend on it (left), through it, to the domains it depends on (right), each band as wide as the
 // number of application-to-application dependencies it carries. Parameters: the domain in the
 // middle (a domain page opens on its own; an application's page centres on the application) and
-// the direction. A click on a domain opens its page (the layer follows `url`).
+// the direction. A click on a domain opens its page (the layer follows `url`). Nodes carry names
+// only: ECharts matches a sankey's links by a node's id when it has one, and a domain can sit on
+// both sides.
 PrismaticSite.viz('flows', {
   controls(data, { defaults }) {
     // On an application's page the middle is the application, so there is no domain to choose.
@@ -26,7 +28,7 @@ PrismaticSite.viz('flows', {
       if (inside(s) && !inside(d) && (focus || node[d].domain !== p.domain)) out[node[d].domain] = (out[node[d].domain] || 0) + 1;
       if (inside(d) && !inside(s) && (focus || node[s].domain !== p.domain)) inn[node[s].domain] = (inn[node[s].domain] || 0) + 1;
     }
-    const side = (counts, suffix) => Object.entries(counts).map(([id, value]) => ({ id, name: `${domain[id].name} ${suffix}`, value, url: domain[id].url, itemStyle: { color: t.palette[domain[id].i % 8] } }));
+    const side = (counts, suffix) => Object.entries(counts).map(([id, value]) => ({ name: `${domain[id].name} ${suffix}`, value, url: domain[id].url, itemStyle: { color: t.palette[domain[id].i % 8] } }));
     const left = p.direction === 'out' ? [] : side(inn, '(uses it)');
     const right = p.direction === 'in' ? [] : side(out, '(it uses)');
     const total = (list) => list.reduce((s, x) => s + x.value, 0);
