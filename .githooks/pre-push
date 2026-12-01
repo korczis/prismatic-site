@@ -4,5 +4,8 @@
 # check for the current task.
 set -e
 cd "$(git rev-parse --show-toplevel)"
+# Git exports GIT_DIR, GIT_INDEX_FILE, ... to hooks; a fixture repository created under them
+# writes into this one (scripts/lib/git-env.mjs).
+unset $(git rev-parse --local-env-vars)
 node scripts/gates.mjs run
 majordomus finish --check || exit $?

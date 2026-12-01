@@ -19,6 +19,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'smol-toml';
 import { cliArgs } from './lib/cli.mjs';
+import { cleanGitEnv } from './lib/git-env.mjs';
 
 const opts = cliArgs({ '--ci': true, '--from': '<id>', '--only': '<id>' }, { positional: '<run|list>' });
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -37,7 +38,8 @@ for (const id of [opts.from, opts.only].filter(Boolean)) {
 }
 
 const COVERAGE = join(ROOT, 'coverage');
-const env = { ...process.env, NODE_V8_COVERAGE: join(COVERAGE, 'v8') };
+// Never the hook's GIT_DIR and friends: see scripts/lib/git-env.mjs.
+const env = { ...cleanGitEnv(process.env), NODE_V8_COVERAGE: join(COVERAGE, 'v8') };
 const node = (script, ...args) => ({ cmd: process.execPath, args: [join(ROOT, script), ...args] });
 const PLATFORM = process.env.PRISMATIC_ROOT || join(ROOT, '../prismatic-platform');
 const FLOWBITE = join(homedir(), '.claude/skills/flowbite-pro/verify.mjs');
