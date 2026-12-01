@@ -7,7 +7,8 @@
 //
 // usage: node scripts/live.mjs --base <url> [--limit <n>]
 //   --base   the site's root, e.g. https://korczis.github.io/prismatic-site
-//   --limit  check only the first n pages of the sitemap (all by default)
+//   --limit  check n pages sampled evenly across the sitemap, so every kind of page is in the
+//            sample (all by default)
 //   --github refuse: answer every GitHub API request with 403, as a spent rate limit does, to prove
 //            the live block falls back to the snapshot (scripts/e2e.mjs runs it once)
 //   exit 0 clean, 1 on any finding, 2 on bad arguments
@@ -45,7 +46,8 @@ const sitemap = await page.request.get(`${BASE}/sitemap.xml`);
 if (!sitemap.ok()) fail(`${BASE}/sitemap.xml`, `HTTP ${sitemap.status()}`);
 // The sitemap names production addresses; a local build is read at the same paths under --base.
 const paths = [...(await sitemap.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname.replace(/^\/[^/]+/, ''));
-const list = opts.limit ? paths.slice(0, Number(opts.limit)) : paths;
+const step = opts.limit ? Math.max(1, Math.floor(paths.length / Number(opts.limit))) : 1;
+const list = paths.filter((_, i) => i % step === 0).slice(0, opts.limit ? Number(opts.limit) : paths.length);
 const images = new Set();
 let frames = 0;
 let drawn = 0;
@@ -65,6 +67,10 @@ for (const path of list) {
   const n = await page.$$eval('figure[data-viz]', (f) => f.length);
   if (n) {
     frames += n;
+    // A figure in a closed tab draws when its tab opens (the app explorer): open each such tab.
+    const tabs = await page.$$eval('[role="tabpanel"].hidden', (ps) => ps
+      .filter((p) => p.querySelector('figure[data-viz]')).map((p) => p.getAttribute('aria-labelledby')).filter(Boolean));
+    for (const id of tabs) await page.click(`[id="${id}"]`, { timeout: 5000 }).catch(() => fail(path, `the tab ${id} does not open`)); // untested: the finding itself
     await page.waitForFunction((k) => document.querySelectorAll('figure[data-viz][data-drawn="true"]').length >= k, n, { timeout: 8000 }).catch(() => {});
     const d = await page.$$eval('figure[data-viz][data-drawn="true"]', (f) => f.length);
     drawn += d;
