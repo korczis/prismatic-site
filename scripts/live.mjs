@@ -8,11 +8,13 @@
 // usage: node scripts/live.mjs --base <url> [--limit <n>]
 //   --base   the site's root, e.g. https://korczis.github.io/prismatic-site
 //   --limit  check only the first n pages of the sitemap (all by default)
+//   --github refuse: answer every GitHub API request with 403, as a spent rate limit does, to prove
+//            the live block falls back to the snapshot (scripts/e2e.mjs runs it once)
 //   exit 0 clean, 1 on any finding, 2 on bad arguments
 import { chromium } from 'playwright-core';
 import { cliArgs } from './lib/cli.mjs';
 
-const opts = cliArgs({ '--base': '<url>', '--limit': '<n>' });
+const opts = cliArgs({ '--base': '<url>', '--limit': '<n>', '--github': '<refuse>' });
 if (!opts.base) {
   console.error('live.mjs: --base <url> is required');
   process.exit(2);
@@ -23,7 +25,20 @@ const fail = (where, what) => findings.push(`${where}: ${what}`);
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
-page.on('console', (m) => { if (m.type() === 'error') fail(page.url(), `console error: ${m.text().slice(0, 160)}`); });
+// The live block (static/js/components/live.js) reads GitHub's public API from the visitor's
+// browser; GitHub answers 403 when its unauthenticated rate limit is spent, which the site cannot
+// prevent. A refused GitHub request is not a page defect when the block falls back to the mined
+// snapshot (data-state="offline"); that fallback is checked below for every page that had one.
+const GITHUB = 'https://api.github.com/';
+const refused = new Set();
+if (opts.github === 'refuse') {
+  await page.route(`${GITHUB}**`, (route) => { refused.add(page.url()); return route.fulfill({ status: 403, body: '{}' }); });
+}
+page.on('console', (m) => {
+  if (m.type() !== 'error') return;
+  if (m.text().startsWith('Failed to load resource') && (m.location().url || '').startsWith(GITHUB)) { refused.add(page.url()); return; }
+  fail(page.url(), `console error: ${m.text().slice(0, 160)}`);
+});
 page.on('pageerror', (e) => fail(page.url(), `page error: ${e.message.slice(0, 160)}`));
 
 const sitemap = await page.request.get(`${BASE}/sitemap.xml`);
@@ -39,6 +54,14 @@ for (const path of list) {
   if (r.status() !== 200) { fail(path, `HTTP ${r.status()}`); continue; }
   const og = await page.$eval('meta[property="og:image"]', (m) => m.content).catch(() => null);
   if (og) images.add(new URL(og).pathname.replace(/^\/[^/]+/, '')); else fail(path, 'no og:image');
+  const live = await page.$('[data-live]');
+  if (live) {
+    // Settled: live, offline (GitHub refused or unreachable), never left loading.
+    const state = await page.waitForFunction(() => ['live', 'offline'].includes(document.querySelector('[data-live]').dataset.state), null, { timeout: 8000 })
+      .then(() => page.$eval('[data-live]', (b) => b.dataset.state), () => 'unsettled');
+    if (state === 'unsettled') fail(path, 'the live block never settles');
+    if (refused.has(page.url()) && state !== 'offline') fail(path, 'GitHub refused the live block, which did not fall back to the snapshot'); // untested: live.js sets offline on every refusal
+  }
   const n = await page.$$eval('figure[data-viz]', (f) => f.length);
   if (n) {
     frames += n;

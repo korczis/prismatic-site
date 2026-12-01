@@ -515,6 +515,19 @@ const live = await new Promise((resolve) => {
 if (live.status !== 0) fail('live.mjs', (live.stderr || live.stdout).trim().split('\n').slice(-3).join(' | ')); // untested: runs only when the live audit finds a defect, which is the finding itself
 else console.log(live.stdout.trim());
 
+// Again with GitHub refusing (a spent rate limit, as CI runners and busy visitors see): the live
+// block must fall back to the mined snapshot and the audit must stay clean.
+step('live audit with GitHub refusing');
+const refusedRun = await new Promise((resolve) => {
+  const child = spawn(process.execPath, [join(ROOT, 'scripts/live.mjs'), '--base', BASE, '--limit', '2', '--github', 'refuse'], { env: process.env });
+  let out = '';
+  child.stdout.on('data', (d) => { out += d; });
+  child.stderr.on('data', (d) => { out += d; });
+  child.on('close', (status) => resolve({ status, out }));
+});
+if (refusedRun.status !== 0) fail('live.mjs --github refuse', refusedRun.out.trim().split('\n').slice(-3).join(' | ')); // untested: the finding itself
+else console.log(refusedRun.out.trim());
+
 await browser.close();
 server.close();
 if (findings.length) {

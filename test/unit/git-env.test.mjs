@@ -35,14 +35,19 @@ test('a fixture init under a leaked GIT_DIR leaves the named repository alone on
   assert.doesNotMatch(before, /bare = true/);
 });
 
-test('without cleaning, the same init writes into the named repository (the failure guarded against)', () => {
+test('without cleaning, a fixture commit lands in the named repository (the failure guarded against)', () => {
   const base = mkdtempSync(join(tmpdir(), 'git-env-raw-'));
   const real = join(base, 'real');
+  const fixture = join(base, 'fixture');
   execFileSync('git', ['init', '-q', '-b', 'master', real]);
-  const before = readFileSync(join(real, '.git/config'), 'utf8');
+  execFileSync('mkdir', ['-p', fixture]);
+  const commit = (env) => execFileSync('git', ['-c', 'user.name=T', '-c', 'user.email=t@example.org',
+    '-c', 'commit.gpgsign=false', 'commit', '-q', '--allow-empty', '-m', 'fixture'], { cwd: fixture, env });
+  const count = () => execFileSync('git', ['-C', real, 'rev-list', '--all', '--count'], { encoding: 'utf8' }).trim();
   const leaked = { ...process.env, GIT_DIR: join(real, '.git') };
-  execFileSync('git', ['init', '-q', '-b', 'side', join(base, 'fixture')], { env: leaked });
-  const head = readFileSync(join(real, '.git/HEAD'), 'utf8');
-  const after = readFileSync(join(real, '.git/config'), 'utf8');
-  assert.ok(head.includes('side') || after !== before, 'a leaked GIT_DIR reaches the real repository');
+  execFileSync('git', ['init', '-q'], { cwd: fixture, env: cleanGitEnv(leaked) });
+  commit(cleanGitEnv(leaked));
+  assert.equal(count(), '0', 'cleaned: the real repository is untouched');
+  commit(leaked);
+  assert.equal(count(), '1', 'leaked: the fixture commit went into the real repository');
 });
