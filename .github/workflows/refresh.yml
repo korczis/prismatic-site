@@ -3,6 +3,10 @@
 # history already scrubbed by ops/publish-platform.sh), mines it (scripts/mine.mjs, guarded by the
 # NDA_DENYLIST secret), derives every page, renders the cards whose page changed, and commits the
 # result to master only when something changed; that push runs pages.yml, which gates and deploys.
+# The commit goes through the repository's hooks like anyone else's, never around them: pre-commit
+# checks the pinned toolchain (.zola-version), the NDA list, the derived files and majordomus
+# doctor; pre-push runs every gate. So the job installs what they need: the pinned Zola and the
+# browser (.github/actions/setup), the pinned Majordomus, and the secrets the gates fail closed on.
 name: Refresh
 
 on:
@@ -21,7 +25,10 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Mining takes about 10 minutes and every gate on push up to 30 more.
+    timeout-minutes: 60
+    env:
+      MAJORDOMUS_VERSION: v1.5.0
     steps:
       - uses: actions/checkout@v7
         with:
@@ -32,15 +39,24 @@ jobs:
           ref: main
           path: platform
           fetch-depth: 0
+      # Outside the work tree: an untracked nested checkout is a directory the NDA gate cannot read,
+      # and it would keep "nothing changed" from ever being true.
+      - name: Move the platform out of the work tree
+        run: mv platform "$RUNNER_TEMP/platform"
       - uses: ./.github/actions/setup
         with:
-          zola: 'false'
+          browser: 'true'
+      # The installer verifies the release's SHA-256.
+      - name: Install majordomus
+        run: |
+          curl -fsSL https://majordomus.dev/install.sh | sh -s -- --version "$MAJORDOMUS_VERSION"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
       - name: Renderers for the cards
         run: sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin pngquant fonts-inter
       - name: Mine, derive, render
         env:
           NDA_DENYLIST: ${{ secrets.NDA_DENYLIST }}
-          PRISMATIC_ROOT: ${{ github.workspace }}/platform
+          PRISMATIC_ROOT: ${{ runner.temp }}/platform
         run: |
           node scripts/mine.mjs
           node scripts/derive.mjs
@@ -58,3 +74,5 @@ jobs:
           gh workflow run pages.yml --ref master
         env:
           GH_TOKEN: ${{ github.token }}
+          MAJORDOMUS_KIT_EVIDENCE_FLOWBITE_PRO: ${{ secrets.MAJORDOMUS_KIT_EVIDENCE_FLOWBITE_PRO }}
+          NDA_DENYLIST: ${{ secrets.NDA_DENYLIST }}
