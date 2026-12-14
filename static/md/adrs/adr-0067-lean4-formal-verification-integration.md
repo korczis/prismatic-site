@@ -2,7 +2,7 @@
 
 > Architecture decision record 67, proposed, dated 2025-10-07: Lean4 Formal Verification Integration with NIF Fallback.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0067-lean4-formal-verification-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0067-lean4-formal-verification-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

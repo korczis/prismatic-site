@@ -2,7 +2,7 @@
 
 > majordomus.depth-is-not-verbosity, version 1: an advisory rule from vendor:majordomus. Think as hard as the task needs; report as briefly as the profile says. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-depth-is-not-verbosity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-depth-is-not-verbosity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

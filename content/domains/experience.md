@@ -10,5 +10,5 @@ key = "experience"
 eyebrow = "Domain"
 schema = "CollectionPage"
 og_kicker = "Domain"
-og_stat = "4 applications · 1,688 modules"
+og_stat = "4 applications · 1,686 modules"
 +++

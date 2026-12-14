@@ -2,7 +2,7 @@
 
 > Architecture decision record 114, proposed, dated 2026-09-13: Majordomus as the supervisory control layer (.ai/).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0114-majordomus-supervisory-control-layer/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0114-majordomus-supervisory-control-layer/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

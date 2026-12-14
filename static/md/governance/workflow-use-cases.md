@@ -2,7 +2,7 @@
 
 > The use cases workflow of the platform's Majordomus layer. A use case is an executable object of this repository, not documentation about it: one file under .ai/repo/use-cases/, the commands, rules, claims, responsibilities and applications it names, and a scenario the tool runs against itself.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-use-cases/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-use-cases/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

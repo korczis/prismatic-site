@@ -2,7 +2,7 @@
 
 > Architecture decision record 34, unknown, dated 2024-12-28: Complete UI Rebuild - TypeScript + Flowbite Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0034-ui-rebuild-typescript-flowbite/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0034-ui-rebuild-typescript-flowbite/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

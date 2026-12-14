@@ -2,7 +2,7 @@
 
 > prismatic_perimeter_web is one of 6 applications in Perimeter and security, with 123 modules in 39,629 lines and 89 test files. By lines it ranks 13 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_perimeter_web/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_perimeter_web/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

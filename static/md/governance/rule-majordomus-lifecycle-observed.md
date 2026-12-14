@@ -2,7 +2,7 @@
 
 > majordomus.lifecycle-observed, version 1: a blocking rule from vendor:majordomus. A store that can be read is not a store that is being written. While episodes go on opening, the records a future worker resumes from must go on advancing, every lifecycle event received must leave evidence it arrived, and an episode that outlives the staleness threshold must be named rather than left open. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-lifecycle-observed/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-lifecycle-observed/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

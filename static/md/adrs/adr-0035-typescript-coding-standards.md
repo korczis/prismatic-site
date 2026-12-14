@@ -2,7 +2,7 @@
 
 > Architecture decision record 35, unknown, dated 2024-12-28: TypeScript Coding Standards and Best Practices.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0035-typescript-coding-standards/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0035-typescript-coding-standards/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

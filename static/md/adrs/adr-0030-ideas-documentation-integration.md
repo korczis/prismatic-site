@@ -2,7 +2,7 @@
 
 > Architecture decision record 30, accepted, dated 2024-12-20: IDEAS Documentation Integration in ExDocs.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0030-ideas-documentation-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0030-ideas-documentation-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

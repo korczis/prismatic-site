@@ -2,7 +2,7 @@
  "/": {
   "kind": "landing",
   "title": "Home",
-  "what": "Prismatic is one Elixir umbrella of 97 applications in 11 domains: 7,597 modules in 2,967,664 lines, 7,449 test files and 5,995 commits, governed by 23 doctrine pillars, 104 decision records and 66 rules and 7 workflows.",
+  "what": "Prismatic is one Elixir umbrella of 97 applications in 11 domains: 7,592 modules in 2,963,630 lines, 7,447 test files and 6,000 commits, governed by 23 doctrine pillars, 104 decision records and 66 rules and 7 workflows.",
   "why": "This site lets anyone check that from the platform's own public repository: every number is measured at one commit, and every name leads to its page.",
   "learn": [
    {
@@ -150,7 +150,7 @@
   },
   "md": "/md/index.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/architecture/": {
   "kind": "architecture",
@@ -228,12 +228,12 @@
   },
   "md": "/md/architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/activity/": {
   "kind": "activity",
   "title": "Activity",
-  "what": "5,995 commits and 265 merges, week by week and by kind of change.",
+  "what": "6,000 commits and 271 merges, week by week and by kind of change.",
   "why": "It shows how the platform has been built over time: where the work went and what kind of work it was.",
   "learn": [
    {
@@ -300,7 +300,7 @@
   },
   "md": "/md/activity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/": {
   "kind": "apps",
@@ -369,7 +369,7 @@
   },
   "md": "/md/apps.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/": {
   "kind": "domains",
@@ -433,7 +433,7 @@
   },
   "md": "/md/domains.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/": {
   "kind": "adrs",
@@ -502,7 +502,7 @@
   },
   "md": "/md/adrs.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/": {
   "kind": "doctrine",
@@ -566,7 +566,7 @@
   },
   "md": "/md/doctrine.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/": {
   "kind": "governance",
@@ -645,7 +645,7 @@
   },
   "md": "/md/governance.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/about/": {
   "kind": "about",
@@ -713,7 +713,7 @@
   },
   "md": "/md/about.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/ai_compliance_audit/": {
   "kind": "app",
@@ -910,7 +910,7 @@
   },
   "md": "/md/apps/ai_compliance_audit.md",
   "json": "/data/apps/ai_compliance_audit.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ai_evo_monitor/": {
   "kind": "app",
@@ -1075,7 +1075,7 @@
   },
   "md": "/md/apps/app_ai_evo_monitor.md",
   "json": "/data/apps/app_ai_evo_monitor.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ai_interpretability/": {
   "kind": "app",
@@ -1236,7 +1236,7 @@
   },
   "md": "/md/apps/app_ai_interpretability.md",
   "json": "/data/apps/app_ai_interpretability.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ai_metacognitive/": {
   "kind": "app",
@@ -1397,7 +1397,7 @@
   },
   "md": "/md/apps/app_ai_metacognitive.md",
   "json": "/data/apps/app_ai_metacognitive.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ai_safety/": {
   "kind": "app",
@@ -1558,7 +1558,7 @@
   },
   "md": "/md/apps/app_ai_safety.md",
   "json": "/data/apps/app_ai_safety.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ai_transparency/": {
   "kind": "app",
@@ -1719,7 +1719,7 @@
   },
   "md": "/md/apps/app_ai_transparency.md",
   "json": "/data/apps/app_ai_transparency.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ai_value_align/": {
   "kind": "app",
@@ -1880,12 +1880,12 @@
   },
   "md": "/md/apps/app_ai_value_align.md",
   "json": "/data/apps/app_ai_value_align.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/app_ide/": {
   "kind": "app",
   "title": "app_ide",
-  "what": "app_ide is one of 5 applications in Developer tooling, with 38 modules in 10,734 lines and 25 test files. By lines it ranks 33 of 97 on the platform.",
+  "what": "app_ide is one of 5 applications in Developer tooling, with 38 modules in 10,734 lines and 26 test files. By lines it ranks 33 of 97 on the platform.",
   "why": "Nothing else depends on it, so it can change without breaking another application; it builds on 3 other applications.",
   "learn": [
    {
@@ -2021,7 +2021,7 @@
   },
   "md": "/md/apps/app_ide.md",
   "json": "/data/apps/app_ide.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic/": {
   "kind": "app",
@@ -2306,7 +2306,7 @@
   },
   "md": "/md/apps/prismatic.md",
   "json": "/data/apps/prismatic.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_3nl/": {
   "kind": "app",
@@ -2459,7 +2459,7 @@
   },
   "md": "/md/apps/prismatic_3nl.md",
   "json": "/data/apps/prismatic_3nl.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_academy/": {
   "kind": "app",
@@ -2620,7 +2620,7 @@
   },
   "md": "/md/apps/prismatic_academy.md",
   "json": "/data/apps/prismatic_academy.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_agents/": {
   "kind": "app",
@@ -2817,7 +2817,7 @@
   },
   "md": "/md/apps/prismatic_agents.md",
   "json": "/data/apps/prismatic_agents.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_ai_alignment_core/": {
   "kind": "app",
@@ -2978,7 +2978,7 @@
   },
   "md": "/md/apps/prismatic_ai_alignment_core.md",
   "json": "/data/apps/prismatic_ai_alignment_core.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_algorithms/": {
   "kind": "app",
@@ -3171,7 +3171,7 @@
   },
   "md": "/md/apps/prismatic_algorithms.md",
   "json": "/data/apps/prismatic_algorithms.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_api/": {
   "kind": "app",
@@ -3360,7 +3360,7 @@
   },
   "md": "/md/apps/prismatic_api.md",
   "json": "/data/apps/prismatic_api.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_audio/": {
   "kind": "app",
@@ -3517,7 +3517,7 @@
   },
   "md": "/md/apps/prismatic_audio.md",
   "json": "/data/apps/prismatic_audio.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_audit/": {
   "kind": "app",
@@ -3658,7 +3658,7 @@
   },
   "md": "/md/apps/prismatic_audit.md",
   "json": "/data/apps/prismatic_audit.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_auth/": {
   "kind": "app",
@@ -3795,7 +3795,7 @@
   },
   "md": "/md/apps/prismatic_auth.md",
   "json": "/data/apps/prismatic_auth.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_bifurcation/": {
   "kind": "app",
@@ -3996,7 +3996,7 @@
   },
   "md": "/md/apps/prismatic_bifurcation.md",
   "json": "/data/apps/prismatic_bifurcation.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_blackboard/": {
   "kind": "app",
@@ -4169,7 +4169,7 @@
   },
   "md": "/md/apps/prismatic_blackboard.md",
   "json": "/data/apps/prismatic_blackboard.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_browser/": {
   "kind": "app",
@@ -4362,7 +4362,7 @@
   },
   "md": "/md/apps/prismatic_browser.md",
   "json": "/data/apps/prismatic_browser.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_browser_orchestrator/": {
   "kind": "app",
@@ -4551,7 +4551,7 @@
   },
   "md": "/md/apps/prismatic_browser_orchestrator.md",
   "json": "/data/apps/prismatic_browser_orchestrator.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_cer/": {
   "kind": "app",
@@ -4720,7 +4720,7 @@
   },
   "md": "/md/apps/prismatic_cer.md",
   "json": "/data/apps/prismatic_cer.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_claude/": {
   "kind": "app",
@@ -4885,7 +4885,7 @@
   },
   "md": "/md/apps/prismatic_claude.md",
   "json": "/data/apps/prismatic_claude.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_compliance/": {
   "kind": "app",
@@ -5042,7 +5042,7 @@
   },
   "md": "/md/apps/prismatic_compliance.md",
   "json": "/data/apps/prismatic_compliance.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_conversations/": {
   "kind": "app",
@@ -5191,7 +5191,7 @@
   },
   "md": "/md/apps/prismatic_conversations.md",
   "json": "/data/apps/prismatic_conversations.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_core/": {
   "kind": "app",
@@ -5420,12 +5420,12 @@
   },
   "md": "/md/apps/prismatic_core.md",
   "json": "/data/apps/prismatic_core.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_crawler/": {
   "kind": "app",
   "title": "prismatic_crawler",
-  "what": "prismatic_crawler is one of 17 applications in OSINT and sources, with 39 modules in 15,418 lines and 46 test files. By lines it ranks 27 of 97 on the platform.",
+  "what": "prismatic_crawler is one of 17 applications in OSINT and sources, with 38 modules in 14,793 lines and 44 test files. By lines it ranks 27 of 97 on the platform.",
   "why": "A change here reaches 2 applications that depend on it, 1 of them directly; it relies on 57 others in turn.",
   "learn": [
    {
@@ -5621,7 +5621,7 @@
   },
   "md": "/md/apps/prismatic_crawler.md",
   "json": "/data/apps/prismatic_crawler.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_crawler_core/": {
   "kind": "app",
@@ -5806,7 +5806,7 @@
   },
   "md": "/md/apps/prismatic_crawler_core.md",
   "json": "/data/apps/prismatic_crawler_core.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_credo/": {
   "kind": "app",
@@ -5935,7 +5935,7 @@
   },
   "md": "/md/apps/prismatic_credo.md",
   "json": "/data/apps/prismatic_credo.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_czech_autocrawler/": {
   "kind": "app",
@@ -6128,7 +6128,7 @@
   },
   "md": "/md/apps/prismatic_czech_autocrawler.md",
   "json": "/data/apps/prismatic_czech_autocrawler.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_czech_courts/": {
   "kind": "app",
@@ -6321,12 +6321,12 @@
   },
   "md": "/md/apps/prismatic_czech_courts.md",
   "json": "/data/apps/prismatic_czech_courts.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_dd/": {
   "kind": "app",
   "title": "prismatic_dd",
-  "what": "prismatic_dd is one of 7 applications in Due diligence and compliance, with 169 modules in 48,126 lines and 182 test files. By lines it ranks 10 of 97 on the platform.",
+  "what": "prismatic_dd is one of 7 applications in Due diligence and compliance, with 167 modules in 47,217 lines and 181 test files. By lines it ranks 10 of 97 on the platform.",
   "why": "A change here reaches 26 applications that depend on it, 5 of them directly; it relies on 16 others in turn.",
   "learn": [
    {
@@ -6566,7 +6566,7 @@
   },
   "md": "/md/apps/prismatic_dd.md",
   "json": "/data/apps/prismatic_dd.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_deduction/": {
   "kind": "app",
@@ -6747,7 +6747,7 @@
   },
   "md": "/md/apps/prismatic_deduction.md",
   "json": "/data/apps/prismatic_deduction.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_detection_engine/": {
   "kind": "app",
@@ -6956,7 +6956,7 @@
   },
   "md": "/md/apps/prismatic_detection_engine.md",
   "json": "/data/apps/prismatic_detection_engine.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_dev/": {
   "kind": "app",
@@ -7085,7 +7085,7 @@
   },
   "md": "/md/apps/prismatic_dev.md",
   "json": "/data/apps/prismatic_dev.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_embodiment/": {
   "kind": "app",
@@ -7250,7 +7250,7 @@
   },
   "md": "/md/apps/prismatic_embodiment.md",
   "json": "/data/apps/prismatic_embodiment.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_flatzone/": {
   "kind": "app",
@@ -7375,7 +7375,7 @@
   },
   "md": "/md/apps/prismatic_flatzone.md",
   "json": "/data/apps/prismatic_flatzone.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_hawkeye/": {
   "kind": "app",
@@ -7528,7 +7528,7 @@
   },
   "md": "/md/apps/prismatic_hawkeye.md",
   "json": "/data/apps/prismatic_hawkeye.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_hawkeye_web/": {
   "kind": "app",
@@ -7677,7 +7677,7 @@
   },
   "md": "/md/apps/prismatic_hawkeye_web.md",
   "json": "/data/apps/prismatic_hawkeye_web.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_health/": {
   "kind": "app",
@@ -7858,7 +7858,7 @@
   },
   "md": "/md/apps/prismatic_health.md",
   "json": "/data/apps/prismatic_health.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_hydra/": {
   "kind": "app",
@@ -8011,7 +8011,7 @@
   },
   "md": "/md/apps/prismatic_hydra.md",
   "json": "/data/apps/prismatic_hydra.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_intelligence/": {
   "kind": "app",
@@ -8208,7 +8208,7 @@
   },
   "md": "/md/apps/prismatic_intelligence.md",
   "json": "/data/apps/prismatic_intelligence.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_intelligence_fusion/": {
   "kind": "app",
@@ -8421,7 +8421,7 @@
   },
   "md": "/md/apps/prismatic_intelligence_fusion.md",
   "json": "/data/apps/prismatic_intelligence_fusion.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_ir_pvm/": {
   "kind": "app",
@@ -8578,7 +8578,7 @@
   },
   "md": "/md/apps/prismatic_ir_pvm.md",
   "json": "/data/apps/prismatic_ir_pvm.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_ir_pvm_web/": {
   "kind": "app",
@@ -8703,7 +8703,7 @@
   },
   "md": "/md/apps/prismatic_ir_pvm_web.md",
   "json": "/data/apps/prismatic_ir_pvm_web.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_isds/": {
   "kind": "app",
@@ -8884,7 +8884,7 @@
   },
   "md": "/md/apps/prismatic_isds.md",
   "json": "/data/apps/prismatic_isds.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_issue_intel/": {
   "kind": "app",
@@ -9077,7 +9077,7 @@
   },
   "md": "/md/apps/prismatic_issue_intel.md",
   "json": "/data/apps/prismatic_issue_intel.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_kernel/": {
   "kind": "app",
@@ -9242,7 +9242,7 @@
   },
   "md": "/md/apps/prismatic_kernel.md",
   "json": "/data/apps/prismatic_kernel.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_labs/": {
   "kind": "app",
@@ -9379,7 +9379,7 @@
   },
   "md": "/md/apps/prismatic_labs.md",
   "json": "/data/apps/prismatic_labs.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_lean/": {
   "kind": "app",
@@ -9560,7 +9560,7 @@
   },
   "md": "/md/apps/prismatic_lean.md",
   "json": "/data/apps/prismatic_lean.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_logic_prolog/": {
   "kind": "app",
@@ -9753,7 +9753,7 @@
   },
   "md": "/md/apps/prismatic_logic_prolog.md",
   "json": "/data/apps/prismatic_logic_prolog.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_manipulation/": {
   "kind": "app",
@@ -9954,7 +9954,7 @@
   },
   "md": "/md/apps/prismatic_manipulation.md",
   "json": "/data/apps/prismatic_manipulation.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_mcp/": {
   "kind": "app",
@@ -10143,7 +10143,7 @@
   },
   "md": "/md/apps/prismatic_mcp.md",
   "json": "/data/apps/prismatic_mcp.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_meta_registry/": {
   "kind": "app",
@@ -10316,7 +10316,7 @@
   },
   "md": "/md/apps/prismatic_meta_registry.md",
   "json": "/data/apps/prismatic_meta_registry.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_monte_carlo/": {
   "kind": "app",
@@ -10509,7 +10509,7 @@
   },
   "md": "/md/apps/prismatic_monte_carlo.md",
   "json": "/data/apps/prismatic_monte_carlo.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_mycelial_nx/": {
   "kind": "app",
@@ -10702,7 +10702,7 @@
   },
   "md": "/md/apps/prismatic_mycelial_nx.md",
   "json": "/data/apps/prismatic_mycelial_nx.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_nabla/": {
   "kind": "app",
@@ -10899,7 +10899,7 @@
   },
   "md": "/md/apps/prismatic_nabla.md",
   "json": "/data/apps/prismatic_nabla.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_nexus/": {
   "kind": "app",
@@ -11100,7 +11100,7 @@
   },
   "md": "/md/apps/prismatic_nexus.md",
   "json": "/data/apps/prismatic_nexus.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_ollama/": {
   "kind": "app",
@@ -11257,7 +11257,7 @@
   },
   "md": "/md/apps/prismatic_ollama.md",
   "json": "/data/apps/prismatic_ollama.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_business_financial/": {
   "kind": "app",
@@ -11446,7 +11446,7 @@
   },
   "md": "/md/apps/prismatic_osint_business_financial.md",
   "json": "/data/apps/prismatic_osint_business_financial.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_core/": {
   "kind": "app",
@@ -11675,7 +11675,7 @@
   },
   "md": "/md/apps/prismatic_osint_core.md",
   "json": "/data/apps/prismatic_osint_core.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_czech_legal/": {
   "kind": "app",
@@ -11868,7 +11868,7 @@
   },
   "md": "/md/apps/prismatic_osint_czech_legal.md",
   "json": "/data/apps/prismatic_osint_czech_legal.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_eu_institutions/": {
   "kind": "app",
@@ -12057,7 +12057,7 @@
   },
   "md": "/md/apps/prismatic_osint_eu_institutions.md",
   "json": "/data/apps/prismatic_osint_eu_institutions.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_network/": {
   "kind": "app",
@@ -12250,7 +12250,7 @@
   },
   "md": "/md/apps/prismatic_osint_network.md",
   "json": "/data/apps/prismatic_osint_network.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_social_media/": {
   "kind": "app",
@@ -12439,7 +12439,7 @@
   },
   "md": "/md/apps/prismatic_osint_social_media.md",
   "json": "/data/apps/prismatic_osint_social_media.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_osint_sources/": {
   "kind": "app",
@@ -12668,7 +12668,7 @@
   },
   "md": "/md/apps/prismatic_osint_sources.md",
   "json": "/data/apps/prismatic_osint_sources.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_patterns/": {
   "kind": "app",
@@ -12857,7 +12857,7 @@
   },
   "md": "/md/apps/prismatic_patterns.md",
   "json": "/data/apps/prismatic_patterns.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_perimeter/": {
   "kind": "app",
@@ -13034,7 +13034,7 @@
   },
   "md": "/md/apps/prismatic_perimeter.md",
   "json": "/data/apps/prismatic_perimeter.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_perimeter_core/": {
   "kind": "app",
@@ -13183,7 +13183,7 @@
   },
   "md": "/md/apps/prismatic_perimeter_core.md",
   "json": "/data/apps/prismatic_perimeter_core.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_perimeter_web/": {
   "kind": "app",
@@ -13352,7 +13352,7 @@
   },
   "md": "/md/apps/prismatic_perimeter_web.md",
   "json": "/data/apps/prismatic_perimeter_web.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_power_graph/": {
   "kind": "app",
@@ -13525,7 +13525,7 @@
   },
   "md": "/md/apps/prismatic_power_graph.md",
   "json": "/data/apps/prismatic_power_graph.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_presales/": {
   "kind": "app",
@@ -13682,7 +13682,7 @@
   },
   "md": "/md/apps/prismatic_presales.md",
   "json": "/data/apps/prismatic_presales.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_prisc/": {
   "kind": "app",
@@ -13871,7 +13871,7 @@
   },
   "md": "/md/apps/prismatic_prisc.md",
   "json": "/data/apps/prismatic_prisc.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_property_intelligence/": {
   "kind": "app",
@@ -14056,7 +14056,7 @@
   },
   "md": "/md/apps/prismatic_property_intelligence.md",
   "json": "/data/apps/prismatic_property_intelligence.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_quality_intelligence/": {
   "kind": "app",
@@ -14253,7 +14253,7 @@
   },
   "md": "/md/apps/prismatic_quality_intelligence.md",
   "json": "/data/apps/prismatic_quality_intelligence.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_quantum_security/": {
   "kind": "app",
@@ -14390,7 +14390,7 @@
   },
   "md": "/md/apps/prismatic_quantum_security.md",
   "json": "/data/apps/prismatic_quantum_security.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_re_sources/": {
   "kind": "app",
@@ -14575,7 +14575,7 @@
   },
   "md": "/md/apps/prismatic_re_sources.md",
   "json": "/data/apps/prismatic_re_sources.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_resilience/": {
   "kind": "app",
@@ -14728,7 +14728,7 @@
   },
   "md": "/md/apps/prismatic_resilience.md",
   "json": "/data/apps/prismatic_resilience.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_safety/": {
   "kind": "app",
@@ -14913,7 +14913,7 @@
   },
   "md": "/md/apps/prismatic_safety.md",
   "json": "/data/apps/prismatic_safety.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_simulation/": {
   "kind": "app",
@@ -15094,7 +15094,7 @@
   },
   "md": "/md/apps/prismatic_simulation.md",
   "json": "/data/apps/prismatic_simulation.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage/": {
   "kind": "app",
@@ -15299,7 +15299,7 @@
   },
   "md": "/md/apps/prismatic_storage.md",
   "json": "/data/apps/prismatic_storage.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_core/": {
   "kind": "app",
@@ -15512,7 +15512,7 @@
   },
   "md": "/md/apps/prismatic_storage_core.md",
   "json": "/data/apps/prismatic_storage_core.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_duckdb/": {
   "kind": "app",
@@ -15665,7 +15665,7 @@
   },
   "md": "/md/apps/prismatic_storage_duckdb.md",
   "json": "/data/apps/prismatic_storage_duckdb.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_ecto/": {
   "kind": "app",
@@ -15830,7 +15830,7 @@
   },
   "md": "/md/apps/prismatic_storage_ecto.md",
   "json": "/data/apps/prismatic_storage_ecto.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_ets/": {
   "kind": "app",
@@ -15991,7 +15991,7 @@
   },
   "md": "/md/apps/prismatic_storage_ets.md",
   "json": "/data/apps/prismatic_storage_ets.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_kuzudb/": {
   "kind": "app",
@@ -16164,7 +16164,7 @@
   },
   "md": "/md/apps/prismatic_storage_kuzudb.md",
   "json": "/data/apps/prismatic_storage_kuzudb.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_meilisearch/": {
   "kind": "app",
@@ -16329,7 +16329,7 @@
   },
   "md": "/md/apps/prismatic_storage_meilisearch.md",
   "json": "/data/apps/prismatic_storage_meilisearch.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_storage_redis/": {
   "kind": "app",
@@ -16482,7 +16482,7 @@
   },
   "md": "/md/apps/prismatic_storage_redis.md",
   "json": "/data/apps/prismatic_storage_redis.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_supervisor/": {
   "kind": "app",
@@ -16635,7 +16635,7 @@
   },
   "md": "/md/apps/prismatic_supervisor.md",
   "json": "/data/apps/prismatic_supervisor.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_system/": {
   "kind": "app",
@@ -16792,7 +16792,7 @@
   },
   "md": "/md/apps/prismatic_system.md",
   "json": "/data/apps/prismatic_system.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_telemetry/": {
   "kind": "app",
@@ -16953,7 +16953,7 @@
   },
   "md": "/md/apps/prismatic_telemetry.md",
   "json": "/data/apps/prismatic_telemetry.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_tooling/": {
   "kind": "app",
@@ -17086,7 +17086,7 @@
   },
   "md": "/md/apps/prismatic_tooling.md",
   "json": "/data/apps/prismatic_tooling.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_tracking/": {
   "kind": "app",
@@ -17251,7 +17251,7 @@
   },
   "md": "/md/apps/prismatic_tracking.md",
   "json": "/data/apps/prismatic_tracking.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_transcendence/": {
   "kind": "app",
@@ -17416,7 +17416,7 @@
   },
   "md": "/md/apps/prismatic_transcendence.md",
   "json": "/data/apps/prismatic_transcendence.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_visitor_intelligence/": {
   "kind": "app",
@@ -17609,12 +17609,12 @@
   },
   "md": "/md/apps/prismatic_visitor_intelligence.md",
   "json": "/data/apps/prismatic_visitor_intelligence.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/apps/prismatic_web/": {
   "kind": "app",
   "title": "prismatic_web",
-  "what": "prismatic_web is one of 4 applications in Web and learning, with 1,595 modules in 631,440 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.",
+  "what": "prismatic_web is one of 4 applications in Web and learning, with 1,593 modules in 628,940 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.",
   "why": "A change here reaches 2 applications that depend on it, 2 of them directly; it relies on 57 others in turn.",
   "learn": [
    {
@@ -17886,7 +17886,7 @@
   },
   "md": "/md/apps/prismatic_web.md",
   "json": "/data/apps/prismatic_web.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/osint/": {
   "kind": "domain",
@@ -18159,12 +18159,12 @@
   },
   "md": "/md/domains/osint.md",
   "json": "/data/domains/osint.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/due-diligence/": {
   "kind": "domain",
   "title": "Due diligence and compliance",
-  "what": "Due diligence and compliance: Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report. It holds 7 applications, 3.7 % of the platform's library lines, and ranks 6 of 11 domains by size.",
+  "what": "Due diligence and compliance: Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report. It holds 7 applications, 3.6 % of the platform's library lines, and ranks 6 of 11 domains by size.",
   "why": "12 dependencies from other domains rely on its applications and it relies on 23 dependencies elsewhere; 7 decision records name its applications.",
   "learn": [
    {
@@ -18372,7 +18372,7 @@
   },
   "md": "/md/domains/due-diligence.md",
   "json": "/data/domains/due-diligence.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/perimeter/": {
   "kind": "domain",
@@ -18561,12 +18561,12 @@
   },
   "md": "/md/domains/perimeter.md",
   "json": "/data/domains/perimeter.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/reasoning/": {
   "kind": "domain",
   "title": "Intelligence and reasoning",
-  "what": "Intelligence and reasoning: Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is. It holds 18 applications, 8.4 % of the platform's library lines, and ranks 3 of 11 domains by size.",
+  "what": "Intelligence and reasoning: Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is. It holds 18 applications, 8.5 % of the platform's library lines, and ranks 3 of 11 domains by size.",
   "why": "14 dependencies from other domains rely on its applications and it relies on 29 dependencies elsewhere; 4 decision records name its applications.",
   "learn": [
    {
@@ -18834,12 +18834,12 @@
   },
   "md": "/md/domains/reasoning.md",
   "json": "/data/domains/reasoning.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/agents/": {
   "kind": "domain",
   "title": "Agents and models",
-  "what": "Agents and models: The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them. It holds 10 applications, 6.9 % of the platform's library lines, and ranks 5 of 11 domains by size.",
+  "what": "Agents and models: The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them. It holds 10 applications, 7 % of the platform's library lines, and ranks 5 of 11 domains by size.",
   "why": "18 dependencies from other domains rely on its applications and it relies on 15 dependencies elsewhere; 4 decision records name its applications.",
   "learn": [
    {
@@ -19071,12 +19071,12 @@
   },
   "md": "/md/domains/agents.md",
   "json": "/data/domains/agents.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/ai-safety/": {
   "kind": "domain",
   "title": "AI safety and alignment",
-  "what": "AI safety and alignment: Interpretability, transparency, value alignment and the safety layer that is meant to keep automated work inside its bounds. It holds 10 applications, 2.7 % of the platform's library lines, and ranks 9 of 11 domains by size.",
+  "what": "AI safety and alignment: Interpretability, transparency, value alignment and the safety layer that is meant to keep automated work inside its bounds. It holds 10 applications, 2.8 % of the platform's library lines, and ranks 9 of 11 domains by size.",
   "why": "8 dependencies from other domains rely on its applications and it relies on 8 dependencies elsewhere; 2 decision records name its applications.",
   "learn": [
    {
@@ -19308,7 +19308,7 @@
   },
   "md": "/md/domains/ai-safety.md",
   "json": "/data/domains/ai-safety.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/ir-pvm/": {
   "kind": "domain",
@@ -19441,7 +19441,7 @@
   },
   "md": "/md/domains/ir-pvm.md",
   "json": "/data/domains/ir-pvm.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/storage/": {
   "kind": "domain",
@@ -19662,12 +19662,12 @@
   },
   "md": "/md/domains/storage.md",
   "json": "/data/domains/storage.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/platform/": {
   "kind": "domain",
   "title": "Platform core",
-  "what": "Platform core: The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health. It holds 10 applications, 38.7 % of the platform's library lines, and ranks 1 of 11 domains by size.",
+  "what": "Platform core: The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health. It holds 10 applications, 38.8 % of the platform's library lines, and ranks 1 of 11 domains by size.",
   "why": "56 dependencies from other domains rely on its applications and it relies on 31 dependencies elsewhere; 8 decision records name its applications.",
   "learn": [
    {
@@ -19907,7 +19907,7 @@
   },
   "md": "/md/domains/platform.md",
   "json": "/data/domains/platform.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/experience/": {
   "kind": "domain",
@@ -20088,7 +20088,7 @@
   },
   "md": "/md/domains/experience.md",
   "json": "/data/domains/experience.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/domains/tooling/": {
   "kind": "domain",
@@ -20253,7 +20253,7 @@
   },
   "md": "/md/domains/tooling.md",
   "json": "/data/domains/tooling.json",
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0001-core-system-instructions/": {
   "kind": "adr",
@@ -20401,7 +20401,7 @@
   },
   "md": "/md/adrs/adr-0001-core-system-instructions.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0002-project-instructions-and-workflow/": {
   "kind": "adr",
@@ -20537,7 +20537,7 @@
   },
   "md": "/md/adrs/adr-0002-project-instructions-and-workflow.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0003-traits-vs-modalities/": {
   "kind": "adr",
@@ -20633,7 +20633,7 @@
   },
   "md": "/md/adrs/adr-0003-traits-vs-modalities.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0004-replay-and-scoring-engine/": {
   "kind": "adr",
@@ -20713,7 +20713,7 @@
   },
   "md": "/md/adrs/adr-0004-replay-and-scoring-engine.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0005-llm-client-architecture/": {
   "kind": "adr",
@@ -20817,7 +20817,7 @@
   },
   "md": "/md/adrs/adr-0005-llm-client-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0006-documentation-synchronization-and-justfile-integration/": {
   "kind": "adr",
@@ -20913,7 +20913,7 @@
   },
   "md": "/md/adrs/adr-0006-documentation-synchronization-and-justfile-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0007-strict-compilation-and-ci-consistency/": {
   "kind": "adr",
@@ -20989,7 +20989,7 @@
   },
   "md": "/md/adrs/adr-0007-strict-compilation-and-ci-consistency.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0008-garden-read-only-legacy-integration/": {
   "kind": "adr",
@@ -21057,7 +21057,7 @@
   },
   "md": "/md/adrs/adr-0008-garden-read-only-legacy-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0009-mix-task-architecture-dot-notation/": {
   "kind": "adr",
@@ -21157,7 +21157,7 @@
   },
   "md": "/md/adrs/adr-0009-mix-task-architecture-dot-notation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0010-blackboard-system-architecture/": {
   "kind": "adr",
@@ -21269,7 +21269,7 @@
   },
   "md": "/md/adrs/adr-0010-blackboard-system-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0011-ideas-system-architecture/": {
   "kind": "adr",
@@ -21349,7 +21349,7 @@
   },
   "md": "/md/adrs/adr-0011-ideas-system-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0012-due-diligence-mvp/": {
   "kind": "adr",
@@ -21405,7 +21405,7 @@
   },
   "md": "/md/adrs/adr-0012-due-diligence-mvp.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0013-enhanced-zed-agent-profiles/": {
   "kind": "adr",
@@ -21473,7 +21473,7 @@
   },
   "md": "/md/adrs/adr-0013-enhanced-zed-agent-profiles.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0014-feature-system-architecture/": {
   "kind": "adr",
@@ -21549,7 +21549,7 @@
   },
   "md": "/md/adrs/adr-0014-feature-system-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0015-reality-driven-development/": {
   "kind": "adr",
@@ -21621,7 +21621,7 @@
   },
   "md": "/md/adrs/adr-0015-reality-driven-development.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0016-prismatic-ui-architecture/": {
   "kind": "adr",
@@ -21729,7 +21729,7 @@
   },
   "md": "/md/adrs/adr-0016-prismatic-ui-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0017-multi-agent-chat-interface/": {
   "kind": "adr",
@@ -21801,7 +21801,7 @@
   },
   "md": "/md/adrs/adr-0017-multi-agent-chat-interface.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0018-system-dashboard-implementation/": {
   "kind": "adr",
@@ -21885,7 +21885,7 @@
   },
   "md": "/md/adrs/adr-0018-system-dashboard-implementation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0019-ui-ux-polish-irc-improvements/": {
   "kind": "adr",
@@ -21961,7 +21961,7 @@
   },
   "md": "/md/adrs/adr-0019-ui-ux-polish-irc-improvements.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0020-exdocs-integration-documentation-browser/": {
   "kind": "adr",
@@ -22033,7 +22033,7 @@
   },
   "md": "/md/adrs/adr-0020-exdocs-integration-documentation-browser.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0021-localtunnel-integration-external-access/": {
   "kind": "adr",
@@ -22089,7 +22089,7 @@
   },
   "md": "/md/adrs/adr-0021-localtunnel-integration-external-access.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0022-documentation-browsers-navigation-integration/": {
   "kind": "adr",
@@ -22149,7 +22149,7 @@
   },
   "md": "/md/adrs/adr-0022-documentation-browsers-navigation-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0023-ollama-model-integration-architecture/": {
   "kind": "adr",
@@ -22217,7 +22217,7 @@
   },
   "md": "/md/adrs/adr-0023-ollama-model-integration-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0024-prismatic-ui-ux-design-standards/": {
   "kind": "adr",
@@ -22281,7 +22281,7 @@
   },
   "md": "/md/adrs/adr-0024-prismatic-ui-ux-design-standards.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0025-anti-procrastination-system/": {
   "kind": "adr",
@@ -22356,7 +22356,7 @@
   },
   "md": "/md/adrs/adr-0025-anti-procrastination-system.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0026-openapi-swagger-standards/": {
   "kind": "adr",
@@ -22420,7 +22420,7 @@
   },
   "md": "/md/adrs/adr-0026-openapi-swagger-standards.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0027-chat-channel-url-routing/": {
   "kind": "adr",
@@ -22483,7 +22483,7 @@
   },
   "md": "/md/adrs/adr-0027-chat-channel-url-routing.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0028-mandatory-regression-testing/": {
   "kind": "adr",
@@ -22575,7 +22575,7 @@
   },
   "md": "/md/adrs/adr-0028-mandatory-regression-testing.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0029-static-documentation-route/": {
   "kind": "adr",
@@ -22659,7 +22659,7 @@
   },
   "md": "/md/adrs/adr-0029-static-documentation-route.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0030-ideas-documentation-integration/": {
   "kind": "adr",
@@ -22743,7 +22743,7 @@
   },
   "md": "/md/adrs/adr-0030-ideas-documentation-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0031-enhanced-markdown-processing-and-documentation-visibility/": {
   "kind": "adr",
@@ -22839,7 +22839,7 @@
   },
   "md": "/md/adrs/adr-0031-enhanced-markdown-processing-and-documentation-visibility.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0032-documentation-naming-convention-exdoc-enhancement/": {
   "kind": "adr",
@@ -22903,7 +22903,7 @@
   },
   "md": "/md/adrs/adr-0032-documentation-naming-convention-exdoc-enhancement.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0033-daisyui-removal-pure-tailwind/": {
   "kind": "adr",
@@ -22975,7 +22975,7 @@
   },
   "md": "/md/adrs/adr-0033-daisyui-removal-pure-tailwind.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0034-ui-rebuild-typescript-flowbite/": {
   "kind": "adr",
@@ -23039,7 +23039,7 @@
   },
   "md": "/md/adrs/adr-0034-ui-rebuild-typescript-flowbite.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0035-typescript-coding-standards/": {
   "kind": "adr",
@@ -23107,7 +23107,7 @@
   },
   "md": "/md/adrs/adr-0035-typescript-coding-standards.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0036-single-source-of-truth-documentation/": {
   "kind": "adr",
@@ -23167,7 +23167,7 @@
   },
   "md": "/md/adrs/adr-0036-single-source-of-truth-documentation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0037-comprehensive-llm-implementation/": {
   "kind": "adr",
@@ -23231,7 +23231,7 @@
   },
   "md": "/md/adrs/adr-0037-comprehensive-llm-implementation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0038-automated-git-workflow-with-tagging/": {
   "kind": "adr",
@@ -23287,7 +23287,7 @@
   },
   "md": "/md/adrs/adr-0038-automated-git-workflow-with-tagging.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0039-nebulex-caching-optimization/": {
   "kind": "adr",
@@ -23339,7 +23339,7 @@
   },
   "md": "/md/adrs/adr-0039-nebulex-caching-optimization.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0050-comprehensive-osint-system/": {
   "kind": "adr",
@@ -23410,7 +23410,7 @@
   },
   "md": "/md/adrs/adr-0050-comprehensive-osint-system.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0051-multi-database-persistence-architecture/": {
   "kind": "adr",
@@ -23453,7 +23453,7 @@
   },
   "md": "/md/adrs/adr-0051-multi-database-persistence-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0052-advanced-search-system-architecture/": {
   "kind": "adr",
@@ -23529,7 +23529,7 @@
   },
   "md": "/md/adrs/adr-0052-advanced-search-system-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0053-meilisearch-vector-search-integration/": {
   "kind": "adr",
@@ -23601,7 +23601,7 @@
   },
   "md": "/md/adrs/adr-0053-meilisearch-vector-search-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0054-rust-nifs-embedding-performance/": {
   "kind": "adr",
@@ -23657,7 +23657,7 @@
   },
   "md": "/md/adrs/adr-0054-rust-nifs-embedding-performance.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0055-comprehensive-agent-society-osint-integration/": {
   "kind": "adr",
@@ -23733,7 +23733,7 @@
   },
   "md": "/md/adrs/adr-0055-comprehensive-agent-society-osint-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0056-smalltalk-ide-integration/": {
   "kind": "adr",
@@ -23793,7 +23793,7 @@
   },
   "md": "/md/adrs/adr-0056-smalltalk-ide-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0057-unified-multi-agent-platform-integration/": {
   "kind": "adr",
@@ -23869,7 +23869,7 @@
   },
   "md": "/md/adrs/adr-0057-unified-multi-agent-platform-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0058-mcp-completion-and-self-healing/": {
   "kind": "adr",
@@ -23945,7 +23945,7 @@
   },
   "md": "/md/adrs/adr-0058-mcp-completion-and-self-healing.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0059-phase-4-integration-test-adr/": {
   "kind": "adr",
@@ -23997,7 +23997,7 @@
   },
   "md": "/md/adrs/adr-0059-phase-4-integration-test-adr.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0060-process-sleep-prohibition/": {
   "kind": "adr",
@@ -24053,7 +24053,7 @@
   },
   "md": "/md/adrs/adr-0060-process-sleep-prohibition.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0061-decimal-guard-elimination/": {
   "kind": "adr",
@@ -24101,7 +24101,7 @@
   },
   "md": "/md/adrs/adr-0061-decimal-guard-elimination.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0062-ops-suite-taxonomy-implementation/": {
   "kind": "adr",
@@ -24145,7 +24145,7 @@
   },
   "md": "/md/adrs/adr-0062-ops-suite-taxonomy-implementation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0063-apps-registry-production-deployment/": {
   "kind": "adr",
@@ -24189,7 +24189,7 @@
   },
   "md": "/md/adrs/adr-0063-apps-registry-production-deployment.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0064-string-to-atom-whitelist-policy/": {
   "kind": "adr",
@@ -24245,7 +24245,7 @@
   },
   "md": "/md/adrs/adr-0064-string-to-atom-whitelist-policy.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0065-labs-sandboxed-environments/": {
   "kind": "adr",
@@ -24289,7 +24289,7 @@
   },
   "md": "/md/adrs/adr-0065-labs-sandboxed-environments.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0066-telemetry-standardization/": {
   "kind": "adr",
@@ -24365,7 +24365,7 @@
   },
   "md": "/md/adrs/adr-0066-telemetry-standardization.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0067-lean4-formal-verification-integration/": {
   "kind": "adr",
@@ -24409,7 +24409,7 @@
   },
   "md": "/md/adrs/adr-0067-lean4-formal-verification-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0068-static-analysis-enforcement/": {
   "kind": "adr",
@@ -24469,7 +24469,7 @@
   },
   "md": "/md/adrs/adr-0068-static-analysis-enforcement.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0069-smalltalk-cognitive-modeling-integration/": {
   "kind": "adr",
@@ -24513,7 +24513,7 @@
   },
   "md": "/md/adrs/adr-0069-smalltalk-cognitive-modeling-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0070-self-improving-adr-system/": {
   "kind": "adr",
@@ -24557,7 +24557,7 @@
   },
   "md": "/md/adrs/adr-0070-self-improving-adr-system.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0071-carousel-real-time-integration/": {
   "kind": "adr",
@@ -24601,7 +24601,7 @@
   },
   "md": "/md/adrs/adr-0071-carousel-real-time-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0072-enhanced-security-rbac-classification/": {
   "kind": "adr",
@@ -24645,7 +24645,7 @@
   },
   "md": "/md/adrs/adr-0072-enhanced-security-rbac-classification.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0073-telemetry-enhanced-monitoring/": {
   "kind": "adr",
@@ -24697,7 +24697,7 @@
   },
   "md": "/md/adrs/adr-0073-telemetry-enhanced-monitoring.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0074-cognitive-trait-modality-system/": {
   "kind": "adr",
@@ -24741,7 +24741,7 @@
   },
   "md": "/md/adrs/adr-0074-cognitive-trait-modality-system.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0075-agent-society-ops-integration/": {
   "kind": "adr",
@@ -24785,7 +24785,7 @@
   },
   "md": "/md/adrs/adr-0075-agent-society-ops-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0076-to-026-comprehensive-implementation-adrs/": {
   "kind": "adr",
@@ -24881,7 +24881,7 @@
   },
   "md": "/md/adrs/adr-0076-to-026-comprehensive-implementation-adrs.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0077-implementation-strategy-and-sequencing/": {
   "kind": "adr",
@@ -24977,7 +24977,7 @@
   },
   "md": "/md/adrs/adr-0077-implementation-strategy-and-sequencing.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0078-meilisearch-vector-memory-integration/": {
   "kind": "adr",
@@ -25029,7 +25029,7 @@
   },
   "md": "/md/adrs/adr-0078-meilisearch-vector-memory-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0079-process-sleep-ban-in-production/": {
   "kind": "adr",
@@ -25097,7 +25097,7 @@
   },
   "md": "/md/adrs/adr-0079-process-sleep-ban-in-production.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0080-decimal-guard-function-restriction/": {
   "kind": "adr",
@@ -25149,7 +25149,7 @@
   },
   "md": "/md/adrs/adr-0080-decimal-guard-function-restriction.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0081-string-to-atom-whitelist-policy/": {
   "kind": "adr",
@@ -25213,7 +25213,7 @@
   },
   "md": "/md/adrs/adr-0081-string-to-atom-whitelist-policy.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0082-claude-code-v2-integration-strategy/": {
   "kind": "adr",
@@ -25269,7 +25269,7 @@
   },
   "md": "/md/adrs/adr-0082-claude-code-v2-integration-strategy.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0083-telemetry-event-standardization/": {
   "kind": "adr",
@@ -25329,7 +25329,7 @@
   },
   "md": "/md/adrs/adr-0083-telemetry-event-standardization.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0084-wmd-contestability-contract/": {
   "kind": "adr",
@@ -25373,7 +25373,7 @@
   },
   "md": "/md/adrs/adr-0084-wmd-contestability-contract.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0085-wmd-contestability-foundation/": {
   "kind": "adr",
@@ -25425,7 +25425,7 @@
   },
   "md": "/md/adrs/adr-0085-wmd-contestability-foundation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0086-platform-scalability-renaissance/": {
   "kind": "adr",
@@ -25469,7 +25469,7 @@
   },
   "md": "/md/adrs/adr-0086-platform-scalability-renaissance.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0087-umbrella-structure/": {
   "kind": "adr",
@@ -25537,7 +25537,7 @@
   },
   "md": "/md/adrs/adr-0087-umbrella-structure.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0088-security-model/": {
   "kind": "adr",
@@ -25605,7 +25605,7 @@
   },
   "md": "/md/adrs/adr-0088-security-model.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0089-models-directory/": {
   "kind": "adr",
@@ -25661,7 +25661,7 @@
   },
   "md": "/md/adrs/adr-0089-models-directory.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0090-osint-provider-architecture/": {
   "kind": "adr",
@@ -25705,7 +25705,7 @@
   },
   "md": "/md/adrs/adr-0090-osint-provider-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0091-ui-component-system-implementation/": {
   "kind": "adr",
@@ -25749,7 +25749,7 @@
   },
   "md": "/md/adrs/adr-0091-ui-component-system-implementation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0092-frontend-conventions-governance/": {
   "kind": "adr",
@@ -25805,7 +25805,7 @@
   },
   "md": "/md/adrs/adr-0092-frontend-conventions-governance.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0093-enhanced-livedashboard-telemetry-implementation/": {
   "kind": "adr",
@@ -25865,7 +25865,7 @@
   },
   "md": "/md/adrs/adr-0093-enhanced-livedashboard-telemetry-implementation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0094-prismatic-singularity-ui-architecture/": {
   "kind": "adr",
@@ -25933,7 +25933,7 @@
   },
   "md": "/md/adrs/adr-0094-prismatic-singularity-ui-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0095-production-asset-retention-strategy/": {
   "kind": "adr",
@@ -25993,7 +25993,7 @@
   },
   "md": "/md/adrs/adr-0095-production-asset-retention-strategy.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0096-hot-code-swap-module-versioning/": {
   "kind": "adr",
@@ -26053,7 +26053,7 @@
   },
   "md": "/md/adrs/adr-0096-hot-code-swap-module-versioning.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0097-workspace-scoping-architecture/": {
   "kind": "adr",
@@ -26101,7 +26101,7 @@
   },
   "md": "/md/adrs/adr-0097-workspace-scoping-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0098-browser-e2e-mcp-integration/": {
   "kind": "adr",
@@ -26169,7 +26169,7 @@
   },
   "md": "/md/adrs/adr-0098-browser-e2e-mcp-integration.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0099-aiad-prompt-artifact-contract/": {
   "kind": "adr",
@@ -26217,7 +26217,7 @@
   },
   "md": "/md/adrs/adr-0099-aiad-prompt-artifact-contract.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0100-epistemic-maintenance-control-plane/": {
   "kind": "adr",
@@ -26261,7 +26261,7 @@
   },
   "md": "/md/adrs/adr-0100-epistemic-maintenance-control-plane.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0101-docs-prompt-corpus-lifecycle/": {
   "kind": "adr",
@@ -26309,7 +26309,7 @@
   },
   "md": "/md/adrs/adr-0101-docs-prompt-corpus-lifecycle.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0102-provenance-spine-chain-of-custody/": {
   "kind": "adr",
@@ -26401,7 +26401,7 @@
   },
   "md": "/md/adrs/adr-0102-provenance-spine-chain-of-custody.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0103-canonical-cognitive-domain-model/": {
   "kind": "adr",
@@ -26545,7 +26545,7 @@
   },
   "md": "/md/adrs/adr-0103-canonical-cognitive-domain-model.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0104-transformation-architecture/": {
   "kind": "adr",
@@ -26625,7 +26625,7 @@
   },
   "md": "/md/adrs/adr-0104-transformation-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0105-artifact-provenance-graph-architecture/": {
   "kind": "adr",
@@ -26737,7 +26737,7 @@
   },
   "md": "/md/adrs/adr-0105-artifact-provenance-graph-architecture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0106-case-consolidation/": {
   "kind": "adr",
@@ -26841,7 +26841,7 @@
   },
   "md": "/md/adrs/adr-0106-case-consolidation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0107-product-positioning-competitive-landscape/": {
   "kind": "adr",
@@ -26893,7 +26893,7 @@
   },
   "md": "/md/adrs/adr-0107-product-positioning-competitive-landscape.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0108-migration-roadmap-deletion-strategy/": {
   "kind": "adr",
@@ -27121,7 +27121,7 @@
   },
   "md": "/md/adrs/adr-0108-migration-roadmap-deletion-strategy.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0109-reference-topology-core/": {
   "kind": "adr",
@@ -27185,7 +27185,7 @@
   },
   "md": "/md/adrs/adr-0109-reference-topology-core.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0110-obsidian-knowledge-vault-and-markdown-compiler/": {
   "kind": "adr",
@@ -27233,7 +27233,7 @@
   },
   "md": "/md/adrs/adr-0110-obsidian-knowledge-vault-and-markdown-compiler.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0111-authority-boundary-for-self-modifying-subsystems/": {
   "kind": "adr",
@@ -27321,7 +27321,7 @@
   },
   "md": "/md/adrs/adr-0111-authority-boundary-for-self-modifying-subsystems.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0112-milestone-execution-protocol/": {
   "kind": "adr",
@@ -27385,7 +27385,7 @@
   },
   "md": "/md/adrs/adr-0112-milestone-execution-protocol.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0113-vendor-neutral-session-continuity-protocol/": {
   "kind": "adr",
@@ -27433,7 +27433,7 @@
   },
   "md": "/md/adrs/adr-0113-vendor-neutral-session-continuity-protocol.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/adrs/adr-0114-majordomus-supervisory-control-layer/": {
   "kind": "adr",
@@ -27485,7 +27485,7 @@
   },
   "md": "/md/adrs/adr-0114-majordomus-supervisory-control-layer.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/3nl/": {
   "kind": "pillar",
@@ -27533,7 +27533,7 @@
   },
   "md": "/md/doctrine/3nl.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/nmnd/": {
   "kind": "pillar",
@@ -27589,7 +27589,7 @@
   },
   "md": "/md/doctrine/nmnd.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/nwb/": {
   "kind": "pillar",
@@ -27645,7 +27645,7 @@
   },
   "md": "/md/doctrine/nwb.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/fllm/": {
   "kind": "pillar",
@@ -27701,7 +27701,7 @@
   },
   "md": "/md/doctrine/fllm.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/m5m/": {
   "kind": "pillar",
@@ -27757,7 +27757,7 @@
   },
   "md": "/md/doctrine/m5m.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/nclb/": {
   "kind": "pillar",
@@ -27813,7 +27813,7 @@
   },
   "md": "/md/doctrine/nclb.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/tach/": {
   "kind": "pillar",
@@ -27869,7 +27869,7 @@
   },
   "md": "/md/doctrine/tach.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/zero/": {
   "kind": "pillar",
@@ -27925,7 +27925,7 @@
   },
   "md": "/md/doctrine/zero.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/perf/": {
   "kind": "pillar",
@@ -27981,7 +27981,7 @@
   },
   "md": "/md/doctrine/perf.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/seal/": {
   "kind": "pillar",
@@ -28037,7 +28037,7 @@
   },
   "md": "/md/doctrine/seal.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/deps/": {
   "kind": "pillar",
@@ -28093,7 +28093,7 @@
   },
   "md": "/md/doctrine/deps.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/docs/": {
   "kind": "pillar",
@@ -28149,7 +28149,7 @@
   },
   "md": "/md/doctrine/docs.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/otel/": {
   "kind": "pillar",
@@ -28205,7 +28205,7 @@
   },
   "md": "/md/doctrine/otel.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/gitl/": {
   "kind": "pillar",
@@ -28261,7 +28261,7 @@
   },
   "md": "/md/doctrine/gitl.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/know/": {
   "kind": "pillar",
@@ -28317,7 +28317,7 @@
   },
   "md": "/md/doctrine/know.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/rdme/": {
   "kind": "pillar",
@@ -28373,7 +28373,7 @@
   },
   "md": "/md/doctrine/rdme.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/nllb/": {
   "kind": "pillar",
@@ -28429,7 +28429,7 @@
   },
   "md": "/md/doctrine/nllb.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/hygiene/": {
   "kind": "pillar",
@@ -28485,7 +28485,7 @@
   },
   "md": "/md/doctrine/hygiene.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/burl/": {
   "kind": "pillar",
@@ -28541,7 +28541,7 @@
   },
   "md": "/md/doctrine/burl.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/cdup/": {
   "kind": "pillar",
@@ -28597,7 +28597,7 @@
   },
   "md": "/md/doctrine/cdup.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/team/": {
   "kind": "pillar",
@@ -28653,7 +28653,7 @@
   },
   "md": "/md/doctrine/team.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/sctx/": {
   "kind": "pillar",
@@ -28709,7 +28709,7 @@
   },
   "md": "/md/doctrine/sctx.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/doctrine/fast/": {
   "kind": "pillar",
@@ -28757,7 +28757,7 @@
   },
   "md": "/md/doctrine/fast.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-adr-integrity/": {
   "kind": "rule",
@@ -28816,7 +28816,7 @@
   },
   "md": "/md/governance/rule-majordomus-adr-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-ai-layout-integrity/": {
   "kind": "rule",
@@ -28875,7 +28875,7 @@
   },
   "md": "/md/governance/rule-majordomus-ai-layout-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-blocker-resolution/": {
   "kind": "rule",
@@ -28934,7 +28934,7 @@
   },
   "md": "/md/governance/rule-majordomus-blocker-resolution.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-bootstrap-integrity/": {
   "kind": "rule",
@@ -28993,7 +28993,7 @@
   },
   "md": "/md/governance/rule-majordomus-bootstrap-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-candidates-reviewed/": {
   "kind": "rule",
@@ -29052,7 +29052,7 @@
   },
   "md": "/md/governance/rule-majordomus-candidates-reviewed.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-catalogue-integrity/": {
   "kind": "rule",
@@ -29111,7 +29111,7 @@
   },
   "md": "/md/governance/rule-majordomus-catalogue-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-checkpoint-freshness/": {
   "kind": "rule",
@@ -29170,7 +29170,7 @@
   },
   "md": "/md/governance/rule-majordomus-checkpoint-freshness.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-command-coverage/": {
   "kind": "rule",
@@ -29229,7 +29229,7 @@
   },
   "md": "/md/governance/rule-majordomus-command-coverage.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-command-surface/": {
   "kind": "rule",
@@ -29288,7 +29288,7 @@
   },
   "md": "/md/governance/rule-majordomus-command-surface.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-completion-gates/": {
   "kind": "rule",
@@ -29347,7 +29347,7 @@
   },
   "md": "/md/governance/rule-majordomus-completion-gates.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-context-budget/": {
   "kind": "rule",
@@ -29406,7 +29406,7 @@
   },
   "md": "/md/governance/rule-majordomus-context-budget.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-context-integrity/": {
   "kind": "rule",
@@ -29465,7 +29465,7 @@
   },
   "md": "/md/governance/rule-majordomus-context-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-dag-integrity/": {
   "kind": "rule",
@@ -29524,7 +29524,7 @@
   },
   "md": "/md/governance/rule-majordomus-dag-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-decision-records/": {
   "kind": "rule",
@@ -29583,7 +29583,7 @@
   },
   "md": "/md/governance/rule-majordomus-decision-records.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-decision-threshold/": {
   "kind": "rule",
@@ -29642,7 +29642,7 @@
   },
   "md": "/md/governance/rule-majordomus-decision-threshold.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-define-done-first/": {
   "kind": "rule",
@@ -29701,7 +29701,7 @@
   },
   "md": "/md/governance/rule-majordomus-define-done-first.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-deployment-contract/": {
   "kind": "rule",
@@ -29760,7 +29760,7 @@
   },
   "md": "/md/governance/rule-majordomus-deployment-contract.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-depth-is-not-verbosity/": {
   "kind": "rule",
@@ -29819,7 +29819,7 @@
   },
   "md": "/md/governance/rule-majordomus-depth-is-not-verbosity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-doctrine-wiring-integrity/": {
   "kind": "rule",
@@ -29878,7 +29878,7 @@
   },
   "md": "/md/governance/rule-majordomus-doctrine-wiring-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-enforcement-wiring/": {
   "kind": "rule",
@@ -29937,7 +29937,7 @@
   },
   "md": "/md/governance/rule-majordomus-enforcement-wiring.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-externalise-decisions/": {
   "kind": "rule",
@@ -29996,7 +29996,7 @@
   },
   "md": "/md/governance/rule-majordomus-externalise-decisions.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-handover-integrity/": {
   "kind": "rule",
@@ -30055,7 +30055,7 @@
   },
   "md": "/md/governance/rule-majordomus-handover-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-handovers-carry-state/": {
   "kind": "rule",
@@ -30114,7 +30114,7 @@
   },
   "md": "/md/governance/rule-majordomus-handovers-carry-state.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-isolated-parallelism/": {
   "kind": "rule",
@@ -30173,7 +30173,7 @@
   },
   "md": "/md/governance/rule-majordomus-isolated-parallelism.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-justified-escalation/": {
   "kind": "rule",
@@ -30232,7 +30232,7 @@
   },
   "md": "/md/governance/rule-majordomus-justified-escalation.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-knowledge-graph/": {
   "kind": "rule",
@@ -30291,7 +30291,7 @@
   },
   "md": "/md/governance/rule-majordomus-knowledge-graph.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-knowledge-integrity/": {
   "kind": "rule",
@@ -30350,7 +30350,7 @@
   },
   "md": "/md/governance/rule-majordomus-knowledge-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-knowledge-observed/": {
   "kind": "rule",
@@ -30409,7 +30409,7 @@
   },
   "md": "/md/governance/rule-majordomus-knowledge-observed.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-layout-integrity/": {
   "kind": "rule",
@@ -30468,7 +30468,7 @@
   },
   "md": "/md/governance/rule-majordomus-layout-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-ledger-integrity/": {
   "kind": "rule",
@@ -30527,7 +30527,7 @@
   },
   "md": "/md/governance/rule-majordomus-ledger-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-lifecycle-observed/": {
   "kind": "rule",
@@ -30586,7 +30586,7 @@
   },
   "md": "/md/governance/rule-majordomus-lifecycle-observed.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-minimum-sufficient-context/": {
   "kind": "rule",
@@ -30645,7 +30645,7 @@
   },
   "md": "/md/governance/rule-majordomus-minimum-sufficient-context.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-note-integrity/": {
   "kind": "rule",
@@ -30704,7 +30704,7 @@
   },
   "md": "/md/governance/rule-majordomus-note-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-obligation-closure/": {
   "kind": "rule",
@@ -30763,7 +30763,7 @@
   },
   "md": "/md/governance/rule-majordomus-obligation-closure.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-one-worker-one-scope/": {
   "kind": "rule",
@@ -30822,7 +30822,7 @@
   },
   "md": "/md/governance/rule-majordomus-one-worker-one-scope.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-policy-completeness/": {
   "kind": "rule",
@@ -30881,7 +30881,7 @@
   },
   "md": "/md/governance/rule-majordomus-policy-completeness.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-policy-integrity/": {
   "kind": "rule",
@@ -30940,7 +30940,7 @@
   },
   "md": "/md/governance/rule-majordomus-policy-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-profile-requirements/": {
   "kind": "rule",
@@ -30999,7 +30999,7 @@
   },
   "md": "/md/governance/rule-majordomus-profile-requirements.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-project-integrity/": {
   "kind": "rule",
@@ -31058,7 +31058,7 @@
   },
   "md": "/md/governance/rule-majordomus-project-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-projection-integrity/": {
   "kind": "rule",
@@ -31117,7 +31117,7 @@
   },
   "md": "/md/governance/rule-majordomus-projection-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-prompt-capture/": {
   "kind": "rule",
@@ -31176,7 +31176,7 @@
   },
   "md": "/md/governance/rule-majordomus-prompt-capture.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-prompt-continuity/": {
   "kind": "rule",
@@ -31235,7 +31235,7 @@
   },
   "md": "/md/governance/rule-majordomus-prompt-continuity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-prompt-integrity/": {
   "kind": "rule",
@@ -31294,7 +31294,7 @@
   },
   "md": "/md/governance/rule-majordomus-prompt-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-publication-currency/": {
   "kind": "rule",
@@ -31353,7 +31353,7 @@
   },
   "md": "/md/governance/rule-majordomus-publication-currency.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-questions-store-integrity/": {
   "kind": "rule",
@@ -31412,7 +31412,7 @@
   },
   "md": "/md/governance/rule-majordomus-questions-store-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-record-changed-files/": {
   "kind": "rule",
@@ -31471,7 +31471,7 @@
   },
   "md": "/md/governance/rule-majordomus-record-changed-files.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-retention-caps/": {
   "kind": "rule",
@@ -31530,7 +31530,7 @@
   },
   "md": "/md/governance/rule-majordomus-retention-caps.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-roadmap-integrity/": {
   "kind": "rule",
@@ -31589,7 +31589,7 @@
   },
   "md": "/md/governance/rule-majordomus-roadmap-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-rule-package-integrity/": {
   "kind": "rule",
@@ -31648,7 +31648,7 @@
   },
   "md": "/md/governance/rule-majordomus-rule-package-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-schema-integrity/": {
   "kind": "rule",
@@ -31707,7 +31707,7 @@
   },
   "md": "/md/governance/rule-majordomus-schema-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-scope-integrity/": {
   "kind": "rule",
@@ -31766,7 +31766,7 @@
   },
   "md": "/md/governance/rule-majordomus-scope-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-session-lifecycle/": {
   "kind": "rule",
@@ -31825,7 +31825,7 @@
   },
   "md": "/md/governance/rule-majordomus-session-lifecycle.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-session-records/": {
   "kind": "rule",
@@ -31884,7 +31884,7 @@
   },
   "md": "/md/governance/rule-majordomus-session-records.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-sessions-are-workers/": {
   "kind": "rule",
@@ -31943,7 +31943,7 @@
   },
   "md": "/md/governance/rule-majordomus-sessions-are-workers.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-skill-integrity/": {
   "kind": "rule",
@@ -32002,7 +32002,7 @@
   },
   "md": "/md/governance/rule-majordomus-skill-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-state-consistency/": {
   "kind": "rule",
@@ -32061,7 +32061,7 @@
   },
   "md": "/md/governance/rule-majordomus-state-consistency.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-task-continuity/": {
   "kind": "rule",
@@ -32120,7 +32120,7 @@
   },
   "md": "/md/governance/rule-majordomus-task-continuity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-task-on-the-mesh/": {
   "kind": "rule",
@@ -32179,7 +32179,7 @@
   },
   "md": "/md/governance/rule-majordomus-task-on-the-mesh.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-use-case-coverage/": {
   "kind": "rule",
@@ -32238,7 +32238,7 @@
   },
   "md": "/md/governance/rule-majordomus-use-case-coverage.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-verification-integrity/": {
   "kind": "rule",
@@ -32297,7 +32297,7 @@
   },
   "md": "/md/governance/rule-majordomus-verification-integrity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-majordomus-verify-outcomes/": {
   "kind": "rule",
@@ -32356,7 +32356,7 @@
   },
   "md": "/md/governance/rule-majordomus-verify-outcomes.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-project-mesh-consulted-every-step/": {
   "kind": "rule",
@@ -32415,7 +32415,7 @@
   },
   "md": "/md/governance/rule-project-mesh-consulted-every-step.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-project-overlap-settled-by-peers/": {
   "kind": "rule",
@@ -32474,7 +32474,7 @@
   },
   "md": "/md/governance/rule-project-overlap-settled-by-peers.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-project-research-evidence/": {
   "kind": "rule",
@@ -32533,7 +32533,7 @@
   },
   "md": "/md/governance/rule-project-research-evidence.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-project-task-in-own-checkout/": {
   "kind": "rule",
@@ -32592,7 +32592,7 @@
   },
   "md": "/md/governance/rule-project-task-in-own-checkout.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/rule-project-tests-leave-the-tree-clean/": {
   "kind": "rule",
@@ -32651,7 +32651,7 @@
   },
   "md": "/md/governance/rule-project-tests-leave-the-tree-clean.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-continuity/": {
   "kind": "workflow",
@@ -32748,7 +32748,7 @@
   },
   "md": "/md/governance/workflow-continuity.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-large-task/": {
   "kind": "workflow",
@@ -32845,7 +32845,7 @@
   },
   "md": "/md/governance/workflow-large-task.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-mesh-coordination/": {
   "kind": "workflow",
@@ -32942,7 +32942,7 @@
   },
   "md": "/md/governance/workflow-mesh-coordination.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-peer-overlap/": {
   "kind": "workflow",
@@ -33039,7 +33039,7 @@
   },
   "md": "/md/governance/workflow-peer-overlap.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-plan/": {
   "kind": "workflow",
@@ -33136,7 +33136,7 @@
   },
   "md": "/md/governance/workflow-plan.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-task-lifecycle/": {
   "kind": "workflow",
@@ -33233,7 +33233,7 @@
   },
   "md": "/md/governance/workflow-task-lifecycle.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  },
  "/governance/workflow-use-cases/": {
   "kind": "workflow",
@@ -33330,6 +33330,6 @@
   },
   "md": "/md/governance/workflow-use-cases.md",
   "json": null,
-  "source": "3d827cc863"
+  "source": "a60575cd24"
  }
 }

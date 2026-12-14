@@ -2,7 +2,7 @@
 
 > Architecture decision record 7, accepted, dated 2024-12-19: Strict Compilation and CI Consistency.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0007-strict-compilation-and-ci-consistency/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0007-strict-compilation-and-ci-consistency/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

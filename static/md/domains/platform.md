@@ -1,8 +1,8 @@
 # Platform core
 
-> Platform core: The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health. It holds 10 applications, 38.7 % of the platform's library lines, and ranks 1 of 11 domains by size.
+> Platform core: The kernel every other application stands on: shared types, supervision, the system registry, the REST API, telemetry and health. It holds 10 applications, 38.8 % of the platform's library lines, and ranks 1 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/platform/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/platform/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

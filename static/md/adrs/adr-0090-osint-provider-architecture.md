@@ -2,7 +2,7 @@
 
 > Architecture decision record 90, accepted: OSINT Provider Architecture for Czech Registry Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0090-osint-provider-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0090-osint-provider-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

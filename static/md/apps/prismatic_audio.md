@@ -2,7 +2,7 @@
 
 > prismatic_audio is one of 10 applications in Agents and models, with 11 modules in 2,265 lines and 17 test files. By lines it ranks 72 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_audio/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_audio/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.ai-layout-integrity, version 1: a blocking rule from vendor:majordomus. The repository's AI layer is real: the manifest declares a format this executable reads and every section it names exists, the checkout-local half is ignored by git and nothing under it is tracked, and no project data remains under the pre-.ai .majordomus/ path. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-ai-layout-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-ai-layout-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > prismatic_flatzone is one of 4 applications in Web and learning, with 17 modules in 2,016 lines and 17 test files. By lines it ranks 77 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_flatzone/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_flatzone/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

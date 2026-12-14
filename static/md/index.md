@@ -1,8 +1,8 @@
 # Home
 
-> Prismatic is one Elixir umbrella of 97 applications in 11 domains: 7,597 modules in 2,967,664 lines, 7,449 test files and 5,995 commits, governed by 23 doctrine pillars, 104 decision records and 66 rules and 7 workflows.
+> Prismatic is one Elixir umbrella of 97 applications in 11 domains: 7,592 modules in 2,963,630 lines, 7,447 test files and 6,000 commits, governed by 23 doctrine pillars, 104 decision records and 66 rules and 7 workflows.
 
-Source: https://korczis.github.io/prismatic-site/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > prismatic_storage_kuzudb is one of 8 applications in Storage, with 15 modules in 6,642 lines and 11 test files. By lines it ranks 45 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_kuzudb/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_kuzudb/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

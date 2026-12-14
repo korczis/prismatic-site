@@ -2,7 +2,7 @@
 
 > prismatic_storage_duckdb is one of 8 applications in Storage, with 9 modules in 4,595 lines and 15 test files. By lines it ranks 52 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_duckdb/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_duckdb/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

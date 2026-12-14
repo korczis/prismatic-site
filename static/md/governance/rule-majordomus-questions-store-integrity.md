@@ -2,7 +2,7 @@
 
 > majordomus.questions-store-integrity, version 1: a blocking rule from vendor:majordomus. Every entry in open-questions.md parses, because a gate that cannot read an entry can be bypassed by mistyping one. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-questions-store-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-questions-store-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

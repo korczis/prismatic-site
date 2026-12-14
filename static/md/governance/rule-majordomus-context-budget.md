@@ -2,7 +2,7 @@
 
 > majordomus.context-budget, version 1: a blocking rule from vendor:majordomus. The always-loaded projection stays within its line budget, every reference in it resolves, it states no count that will go stale, and the assembled context fits the builder's own budget. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-context-budget/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-context-budget/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

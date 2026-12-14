@@ -2,7 +2,7 @@
 
 > Architecture decision record 109, accepted, dated 2026-07-22: Rekurzivní bidirekcionální referenční topologie — jádrová vrstva (schema + resolver + NLLB rozšíření).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0109-reference-topology-core/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0109-reference-topology-core/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

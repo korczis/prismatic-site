@@ -2,7 +2,7 @@
 
 > prismatic_property_intelligence is one of 17 applications in OSINT and sources, with 11 modules in 3,158 lines and 12 test files. By lines it ranks 63 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_property_intelligence/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_property_intelligence/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

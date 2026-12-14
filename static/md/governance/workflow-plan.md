@@ -2,7 +2,7 @@
 
 > The taking work from the plan workflow of the platform's Majordomus layer. Non-trivial work belongs to a milestone and to one issue with a place in a dependency graph. Status is derived from what an issue records and from the state of its dependencies; there is no status field to set, and writing one is an unknown key.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-plan/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-plan/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

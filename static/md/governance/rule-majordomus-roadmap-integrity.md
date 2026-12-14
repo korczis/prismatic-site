@@ -2,7 +2,7 @@
 
 > majordomus.roadmap-integrity, version 1: a blocking rule from vendor:majordomus. No document is a second authority for the roadmap. While a hand-written roadmap table exists, it can neither list a version no milestone declares nor hide one the model does. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-roadmap-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-roadmap-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

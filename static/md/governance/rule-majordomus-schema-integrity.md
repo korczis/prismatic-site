@@ -2,7 +2,7 @@
 
 > majordomus.schema-integrity, version 1: a blocking rule from vendor:majordomus. The order the rules apply in is written down rather than left in the code; every kind the tool reads declares a schema, every schema is named by a kind, and every path under the repository's AI layer is claimed by a source so that nothing is carried through unvalidated. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-schema-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-schema-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

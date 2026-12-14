@@ -2,7 +2,7 @@
 
 > Architecture decision record 105, proposed, dated 2026-07-21: Artifact, Provenance & Graph Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0105-artifact-provenance-graph-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0105-artifact-provenance-graph-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

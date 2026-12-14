@@ -2,7 +2,7 @@
 
 > Architecture decision record 108, proposed, dated 2026-07-21: Migration Roadmap & Deletion Strategy (Phase 07).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0108-migration-roadmap-deletion-strategy/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0108-migration-roadmap-deletion-strategy/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 36, accepted, dated 2025-01-10: Single Source of Truth Documentation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0036-single-source-of-truth-documentation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0036-single-source-of-truth-documentation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

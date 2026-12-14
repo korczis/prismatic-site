@@ -2,7 +2,7 @@
 
 > The mesh coordination workflow of the platform's Majordomus layer. After every completed step a session reports, reads, answers, addresses and asks on the Majordomus mesh before it starts the next one. The rule is project.mesh-consulted-every-step (../rules/project/mesh-consulted-every-step.v1.md); this is the sequence that keeps it, with the exact commands.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-mesh-coordination/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-mesh-coordination/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

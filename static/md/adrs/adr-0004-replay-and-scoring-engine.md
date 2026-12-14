@@ -2,7 +2,7 @@
 
 > Architecture decision record 4, accepted, dated 2025-08-23: Replay & Scoring Engine.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0004-replay-and-scoring-engine/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0004-replay-and-scoring-engine/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

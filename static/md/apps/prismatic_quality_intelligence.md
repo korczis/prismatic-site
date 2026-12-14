@@ -2,7 +2,7 @@
 
 > prismatic_quality_intelligence is one of 18 applications in Intelligence and reasoning, with 8 modules in 7,047 lines and 11 test files. By lines it ranks 44 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_quality_intelligence/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_quality_intelligence/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

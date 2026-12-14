@@ -1,5 +1,5 @@
 {
- "$comment": "Application prismatic_property_intelligence of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Application prismatic_property_intelligence of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/apps/prismatic_property_intelligence/",
  "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_property_intelligence.md",
  "name": "prismatic_property_intelligence",
@@ -19,10 +19,10 @@
   "gen_servers": 2,
   "test_files": 12,
   "mix_tasks": 0,
-  "bytes": 147164
+  "bytes": 141114
  },
  "activity": {
-  "commits": 63,
+  "commits": 62,
   "first": "2025-09-30",
   "last": "2026-10-08"
  },
@@ -46,7 +46,7 @@
     "domain": 12
    },
    "commits": {
-    "platform": 40,
+    "platform": 41,
     "domain": 8
    }
   },
@@ -61,7 +61,7 @@
   "layer": 3,
   "layers": 11,
   "months": 12,
-  "commits_per_month": 5.3,
+  "commits_per_month": 5.2,
   "depends_on": [
    {
     "id": "platform",

@@ -2,7 +2,7 @@
 
 > majordomus.one-worker-one-scope, version 1: an advisory rule from vendor:majordomus. A task claims the paths it may touch, and touches only those. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-one-worker-one-scope/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-one-worker-one-scope/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

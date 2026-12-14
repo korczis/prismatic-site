@@ -2,7 +2,7 @@
 
 > Architecture decision record 88, accepted, dated 2024-01-20: Security Model.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0088-security-model/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0088-security-model/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

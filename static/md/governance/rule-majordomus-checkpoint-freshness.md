@@ -2,7 +2,7 @@
 
 > majordomus.checkpoint-freshness, version 1: an advisory rule from vendor:majordomus. A task whose last checkpoint is older than its profile's interval is reported, not stopped. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-checkpoint-freshness/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-checkpoint-freshness/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

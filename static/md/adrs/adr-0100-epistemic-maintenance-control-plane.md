@@ -2,7 +2,7 @@
 
 > Architecture decision record 100, accepted, dated 2026-07-14: Epistemic Maintenance Control Plane.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0100-epistemic-maintenance-control-plane/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0100-epistemic-maintenance-control-plane/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

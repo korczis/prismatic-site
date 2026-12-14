@@ -2,7 +2,7 @@
 
 > NCLB (No Claim Left Behind) is pillar 6 of the 23 in the platform's engineering doctrine, described in 5 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/nclb/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/nclb/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.isolated-parallelism, version 1: an advisory rule from vendor:majordomus. Do not start a second task in a checkout that already has one; overlapping claims across worktrees are reported. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-isolated-parallelism/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-isolated-parallelism/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

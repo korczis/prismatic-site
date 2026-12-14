@@ -2,7 +2,7 @@
 
 > majordomus.context-integrity, version 1: a blocking rule from vendor:majordomus. Every directory of the AI layer carries a context document, each one carries the contract, they compose into one deterministic chain for every path, and a tree that does not validate resolves nothing. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-context-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-context-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

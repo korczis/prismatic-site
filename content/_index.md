@@ -6,5 +6,5 @@ template = "index.html"
 og = "index"
 schema = "WebPage"
 og_kicker = "Decision-support and OSINT workspace"
-og_stat = "97 applications · 7,597 modules · 104 decisions"
+og_stat = "97 applications · 7,592 modules · 104 decisions"
 +++

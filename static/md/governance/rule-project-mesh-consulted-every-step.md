@@ -2,7 +2,7 @@
 
 > project.mesh-consulted-every-step, version 1: a blocking rule from project. After each completed step of a task a session updates its mesh session, reads its peers and the open review requests, answers those that touch its paths or issues, addresses the answers to its own requests, and asks the mesh to review the step it completed. 4 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-project-mesh-consulted-every-step/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-project-mesh-consulted-every-step/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

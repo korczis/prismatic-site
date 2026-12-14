@@ -2,7 +2,7 @@
 
 > Architecture decision record 31, proposed, dated 2025-09-10: Enhanced Markdown Processing and Documentation Visibility.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0031-enhanced-markdown-processing-and-documentation-visibility/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0031-enhanced-markdown-processing-and-documentation-visibility/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

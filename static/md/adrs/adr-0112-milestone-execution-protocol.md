@@ -2,7 +2,7 @@
 
 > Architecture decision record 112, proposed, dated 2026-08-31: Milestone Execution Protocol — a planning plane over GitLab.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0112-milestone-execution-protocol/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0112-milestone-execution-protocol/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 27, accepted, dated 2025-01-28: Chat Channel URL Routing.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0027-chat-channel-url-routing/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0027-chat-channel-url-routing/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

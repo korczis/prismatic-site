@@ -2,7 +2,7 @@
 
 > prismatic_telemetry is one of 10 applications in Platform core, with 27 modules in 14,232 lines and 14 test files. By lines it ranks 29 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_telemetry/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_telemetry/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

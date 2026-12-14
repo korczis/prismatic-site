@@ -2,7 +2,7 @@
 
 > prismatic_osint_czech_legal is one of 17 applications in OSINT and sources, with 8 modules in 1,744 lines and 16 test files. By lines it ranks 79 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_czech_legal/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_czech_legal/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.deployment-contract, version 1: a blocking rule from vendor:majordomus. A deployment of the executable is a canonical object of the layer against a closed contract; the container definition and its ignore file are projections of it, never a second description. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-deployment-contract/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-deployment-contract/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

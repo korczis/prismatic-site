@@ -2,7 +2,7 @@
 
 > majordomus.decision-records, version 1: an advisory rule from vendor:majordomus. Every entry in decisions.md carries the task, the head and the reason, so a decision can be found by the worker who needs it. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-decision-records/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-decision-records/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

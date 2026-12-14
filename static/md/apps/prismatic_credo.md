@@ -2,7 +2,7 @@
 
 > prismatic_credo is one of 5 applications in Developer tooling, with 103 modules in 8,423 lines and 40 test files. By lines it ranks 39 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_credo/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_credo/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

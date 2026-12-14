@@ -2,7 +2,7 @@
 
 > majordomus.completion-gates, version 1: a blocking rule from vendor:majordomus. A task reaches the outcome completed only when no validation gate its own change set selects is known to be failing, and a gate's verdict discharges nothing once the files that select it have changed since the run. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-completion-gates/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-completion-gates/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

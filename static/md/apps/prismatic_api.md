@@ -2,7 +2,7 @@
 
 > prismatic_api is one of 10 applications in Platform core, with 133 modules in 43,135 lines and 135 test files. By lines it ranks 11 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_api/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_api/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

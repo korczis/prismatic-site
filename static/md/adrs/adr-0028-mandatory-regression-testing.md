@@ -2,7 +2,7 @@
 
 > Architecture decision record 28, accepted, dated 2024-12-19: Mandatory Regression Testing for Bug Fixes.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0028-mandatory-regression-testing/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0028-mandatory-regression-testing/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

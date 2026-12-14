@@ -2,7 +2,7 @@
 
 > IR and process VM: An intermediate representation for investigation workflows, compiled to bytecode and run on a process virtual machine that can trace every instruction. It holds 2 applications, 2.9 % of the platform's library lines, and ranks 8 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/ir-pvm/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/ir-pvm/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

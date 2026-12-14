@@ -2,7 +2,7 @@
 
 > Architecture decision record 72, proposed, dated 2025-10-07: Enhanced Security RBAC with Classification-Based Access Control.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0072-enhanced-security-rbac-classification/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0072-enhanced-security-rbac-classification/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

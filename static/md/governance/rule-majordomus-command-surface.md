@@ -2,7 +2,7 @@
 
 > majordomus.command-surface, version 1: a blocking rule from vendor:majordomus. Every command the binary dispatches is described by the shipped registry, every command the registry declares public is dispatched, and a command is public exactly when the usage text lists it. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-command-surface/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-command-surface/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

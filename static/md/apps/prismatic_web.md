@@ -1,8 +1,8 @@
 # prismatic_web
 
-> prismatic_web is one of 4 applications in Web and learning, with 1,595 modules in 631,440 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.
+> prismatic_web is one of 4 applications in Web and learning, with 1,593 modules in 628,940 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_web/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_web/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.handover-integrity, version 1: a blocking rule from vendor:majordomus. The resolver runs and reports either the record for this worktree and branch or its clean absence; a malformed record is never silently skipped, and a record describing a history this checkout no longer has is reported. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-handover-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-handover-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

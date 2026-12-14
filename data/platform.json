@@ -2,32 +2,32 @@
   "$schema": "./platform.schema.json",
   "source": {
     "ref": "main",
-    "commit": "3d827cc863b20748a95c4c3fa0eb8317317d0f88",
-    "short": "3d827cc863",
-    "date": "2026-10-22T09:32:40+02:00",
+    "commit": "a60575cd2496f93e058e6ac27f164007a4cb931c",
+    "short": "a60575cd24",
+    "date": "2026-12-03T23:58:18+01:00",
     "repository": "prismatic-platform",
     "public": "https://github.com/korczis/prismatic-platform"
   },
   "totals": {
     "apps": 97,
-    "modules": 7597,
-    "lib_lines": 2967664,
-    "lib_files": 6590,
-    "test_files": 7449,
+    "modules": 7592,
+    "lib_lines": 2963630,
+    "lib_files": 6585,
+    "test_files": 7447,
     "live_views": 493,
     "gen_servers": 1230,
-    "mix_tasks": 532,
-    "e2e_specs": 18,
+    "mix_tasks": 529,
+    "e2e_specs": 19,
     "adrs": 104,
     "pillars": 23,
     "rules": 66,
     "workflows": 7,
     "claude_skills": 64,
     "claude_agents": 21,
-    "commits": 5995,
-    "merges": 265,
+    "commits": 6000,
+    "merges": 271,
     "umbrella_edges": 251,
-    "files": 41899
+    "files": 41778
   },
   "domains": [
     {
@@ -434,14 +434,14 @@
         "modules": 38,
         "live_views": 4,
         "gen_servers": 10,
-        "test_files": 25,
+        "test_files": 26,
         "mix_tasks": 0,
-        "bytes": 516980
+        "bytes": 561399
       },
       "activity": {
-        "commits": 46,
+        "commits": 47,
         "first": "2026-02-11",
-        "last": "2026-08-29"
+        "last": "2026-12-03"
       },
       "dependents": []
     },
@@ -482,12 +482,12 @@
         "gen_servers": 491,
         "test_files": 1388,
         "mix_tasks": 348,
-        "bytes": 129533511
+        "bytes": 129499104
       },
       "activity": {
-        "commits": 1605,
+        "commits": 1606,
         "first": "2025-09-16",
-        "last": "2026-10-22"
+        "last": "2026-12-02"
       },
       "dependents": [
         "prismatic_academy",
@@ -866,12 +866,12 @@
         "gen_servers": 4,
         "test_files": 19,
         "mix_tasks": 1,
-        "bytes": 231938
+        "bytes": 231890
       },
       "activity": {
-        "commits": 85,
+        "commits": 86,
         "first": "2025-10-01",
-        "last": "2026-10-20"
+        "last": "2026-12-02"
       },
       "dependents": [
         "prismatic_browser_orchestrator",
@@ -930,12 +930,12 @@
         "gen_servers": 6,
         "test_files": 68,
         "mix_tasks": 12,
-        "bytes": 2654628
+        "bytes": 2390068
       },
       "activity": {
-        "commits": 194,
+        "commits": 195,
         "first": "2025-12-01",
-        "last": "2026-10-22"
+        "last": "2026-12-03"
       },
       "dependents": [
         "prismatic_web"
@@ -1099,19 +1099,19 @@
       ],
       "external_deps": 14,
       "metrics": {
-        "lib_files": 35,
-        "lib_lines": 15418,
-        "modules": 39,
+        "lib_files": 34,
+        "lib_lines": 14793,
+        "modules": 38,
         "live_views": 0,
         "gen_servers": 7,
-        "test_files": 46,
+        "test_files": 44,
         "mix_tasks": 8,
-        "bytes": 927297
+        "bytes": 902509
       },
       "activity": {
         "commits": 116,
         "first": "2025-09-27",
-        "last": "2026-10-21"
+        "last": "2026-12-02"
       },
       "dependents": [
         "prismatic_web"
@@ -1244,19 +1244,19 @@
       ],
       "external_deps": 4,
       "metrics": {
-        "lib_files": 163,
-        "lib_lines": 48126,
-        "modules": 169,
+        "lib_files": 161,
+        "lib_lines": 47217,
+        "modules": 167,
         "live_views": 0,
         "gen_servers": 8,
-        "test_files": 182,
-        "mix_tasks": 7,
-        "bytes": 3110686
+        "test_files": 181,
+        "mix_tasks": 5,
+        "bytes": 3075905
       },
       "activity": {
         "commits": 159,
         "first": "2026-02-06",
-        "last": "2026-10-20"
+        "last": "2026-12-02"
       },
       "dependents": [
         "prismatic",
@@ -2073,7 +2073,7 @@
         "gen_servers": 12,
         "test_files": 65,
         "mix_tasks": 6,
-        "bytes": 1835835
+        "bytes": 1835839
       },
       "activity": {
         "commits": 146,
@@ -2494,10 +2494,10 @@
         "gen_servers": 2,
         "test_files": 12,
         "mix_tasks": 0,
-        "bytes": 147164
+        "bytes": 141114
       },
       "activity": {
-        "commits": 63,
+        "commits": 62,
         "first": "2025-09-30",
         "last": "2026-10-08"
       },
@@ -3177,19 +3177,19 @@
       ],
       "external_deps": 49,
       "metrics": {
-        "lib_files": 1368,
-        "lib_lines": 631440,
-        "modules": 1595,
+        "lib_files": 1366,
+        "lib_lines": 628940,
+        "modules": 1593,
         "live_views": 472,
         "gen_servers": 93,
         "test_files": 1365,
-        "mix_tasks": 44,
-        "bytes": 112942147
+        "mix_tasks": 43,
+        "bytes": 112852000
       },
       "activity": {
-        "commits": 1900,
+        "commits": 1903,
         "first": "2025-09-16",
-        "last": "2026-10-22"
+        "last": "2026-12-02"
       },
       "dependents": [
         "prismatic_api",
@@ -6203,32 +6203,32 @@
   "languages": [
     {
       "name": "Markdown",
-      "files": 14116,
-      "bytes": 132449203,
+      "files": 14065,
+      "bytes": 132038641,
       "extensions": [
         "md"
       ]
     },
     {
       "name": "Elixir",
-      "files": 8886,
-      "bytes": 106976164,
+      "files": 8878,
+      "bytes": 106831158,
       "extensions": [
         "ex"
       ]
     },
     {
       "name": "Elixir script",
-      "files": 8511,
-      "bytes": 67342595,
+      "files": 8505,
+      "bytes": 67258528,
       "extensions": [
         "exs"
       ]
     },
     {
       "name": "JavaScript",
-      "files": 241,
-      "bytes": 12142343,
+      "files": 236,
+      "bytes": 10780574,
       "extensions": [
         "js",
         "mjs"
@@ -6236,32 +6236,32 @@
     },
     {
       "name": "HTML",
-      "files": 259,
-      "bytes": 7533245,
+      "files": 233,
+      "bytes": 7289026,
       "extensions": [
         "html"
       ]
     },
     {
       "name": "Shell",
-      "files": 761,
-      "bytes": 6764134,
+      "files": 757,
+      "bytes": 6750189,
       "extensions": [
         "sh"
       ]
     },
     {
       "name": "JSON",
-      "files": 455,
-      "bytes": 4965703,
+      "files": 440,
+      "bytes": 4861031,
       "extensions": [
         "json"
       ]
     },
     {
       "name": "YAML",
-      "files": 273,
-      "bytes": 2539955,
+      "files": 274,
+      "bytes": 2540154,
       "extensions": [
         "yaml",
         "yml"
@@ -6270,23 +6270,23 @@
     {
       "name": "HEEx",
       "files": 130,
-      "bytes": 1689595,
+      "bytes": 1688524,
       "extensions": [
         "heex"
       ]
     },
     {
       "name": "TypeScript",
-      "files": 108,
-      "bytes": 1171890,
+      "files": 109,
+      "bytes": 1174319,
       "extensions": [
         "ts"
       ]
     },
     {
       "name": "CSS",
-      "files": 35,
-      "bytes": 832317,
+      "files": 32,
+      "bytes": 649103,
       "extensions": [
         "css"
       ]
@@ -6309,8 +6309,8 @@
     },
     {
       "name": "TOML",
-      "files": 40,
-      "bytes": 184879,
+      "files": 39,
+      "bytes": 184616,
       "extensions": [
         "toml"
       ]
@@ -6496,7 +6496,7 @@
       ],
       [
         "2026-04-27",
-        177,
+        176,
         0
       ],
       [
@@ -6623,6 +6623,36 @@
         "2026-10-19",
         149,
         61
+      ],
+      [
+        "2026-10-26",
+        0,
+        0
+      ],
+      [
+        "2026-11-02",
+        0,
+        0
+      ],
+      [
+        "2026-11-09",
+        0,
+        0
+      ],
+      [
+        "2026-11-16",
+        0,
+        0
+      ],
+      [
+        "2026-11-23",
+        0,
+        0
+      ],
+      [
+        "2026-11-30",
+        6,
+        6
       ]
     ],
     "months": [
@@ -6733,7 +6763,7 @@
       },
       {
         "month": "2026-04",
-        "feat": 115,
+        "feat": 114,
         "fix": 31,
         "refactor": 23,
         "chore": 29,
@@ -6833,6 +6863,21 @@
         "ci": 0,
         "build": 0,
         "style": 6,
+        "revert": 0,
+        "other": 0
+      },
+      {
+        "month": "2026-12",
+        "feat": 0,
+        "fix": 5,
+        "refactor": 0,
+        "chore": 0,
+        "docs": 1,
+        "test": 0,
+        "perf": 0,
+        "ci": 0,
+        "build": 0,
+        "style": 0,
         "revert": 0,
         "other": 0
       }

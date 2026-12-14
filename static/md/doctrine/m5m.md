@@ -2,7 +2,7 @@
 
 > M5M (Max 5 Minutes) is pillar 5 of the 23 in the platform's engineering doctrine, described in 4 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/m5m/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/m5m/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

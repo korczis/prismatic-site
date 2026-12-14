@@ -2,7 +2,7 @@
 
 > Architecture decision record 3, accepted, dated 2025-08-23: Traits vs Modalities Design.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0003-traits-vs-modalities/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0003-traits-vs-modalities/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > All 97 applications of the umbrella in one searchable, sortable table.
 
-Source: https://korczis.github.io/prismatic-site/apps/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 92, accepted, dated 2024-12-19: Front-end Conventions & Governance (TypeScript + Composition).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0092-frontend-conventions-governance/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0092-frontend-conventions-governance/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

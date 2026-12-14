@@ -2,7 +2,7 @@
 
 > DEPS (Dependency Engineering Protection Standard) is pillar 11 of the 23 in the platform's engineering doctrine, described in 4 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/deps/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/deps/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

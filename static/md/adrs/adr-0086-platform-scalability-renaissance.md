@@ -2,7 +2,7 @@
 
 > Architecture decision record 86, proposed: Platform Scalability Renaissance.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0086-platform-scalability-renaissance/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0086-platform-scalability-renaissance/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

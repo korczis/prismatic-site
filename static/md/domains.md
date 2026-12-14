@@ -2,7 +2,7 @@
 
 > The 11 domains the applications fall into, each with its applications and their measured size.
 
-Source: https://korczis.github.io/prismatic-site/domains/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

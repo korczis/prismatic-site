@@ -15,16 +15,16 @@
  "domain_totals": {
   "osint": {
    "apps": 17,
-   "modules": 578,
-   "lines": 213859,
-   "tests": 738,
+   "modules": 577,
+   "lines": 213234,
+   "tests": 736,
    "live_views": 0
   },
   "due-diligence": {
    "apps": 7,
-   "modules": 347,
-   "lines": 108383,
-   "tests": 347,
+   "modules": 345,
+   "lines": 107474,
+   "tests": 346,
    "live_views": 1
   },
   "perimeter": {
@@ -78,8 +78,8 @@
   },
   "experience": {
    "apps": 4,
-   "modules": 1688,
-   "lines": 668164,
+   "modules": 1686,
+   "lines": 665664,
    "tests": 1432,
    "live_views": 472
   },
@@ -87,7 +87,7 @@
    "apps": 5,
    "modules": 263,
    "lines": 59357,
-   "tests": 163,
+   "tests": 164,
    "live_views": 4
   }
  },
@@ -160,7 +160,7 @@
   },
   {
    "name": "prismatic_web",
-   "lines": 631440
+   "lines": 628940
   },
   {
    "name": "prismatic_osint_sources",
@@ -192,7 +192,7 @@
   },
   {
    "name": "prismatic_dd",
-   "lines": 48126
+   "lines": 47217
   }
  ],
  "recent_adrs": [
@@ -2037,14 +2037,14 @@
     "modules": 38,
     "live_views": 4,
     "gen_servers": 10,
-    "test_files": 25,
+    "test_files": 26,
     "mix_tasks": 0,
-    "bytes": 516980
+    "bytes": 561399
    },
    "activity": {
-    "commits": 46,
+    "commits": 47,
     "first": "2026-02-11",
-    "last": "2026-08-29"
+    "last": "2026-12-03"
    },
    "dependents": [],
    "description_parts": [
@@ -2052,7 +2052,7 @@
      "text": "Browser-based Claude Code IDE -- Secure job-based interface for AI-assisted development."
     }
    ],
-   "size": "505 KB",
+   "size": "548 KB",
    "search": "app_ide browser-based claude code ide -- secure job-based interface for ai-assisted development.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/app_ide"
   },
@@ -2093,12 +2093,12 @@
     "gen_servers": 491,
     "test_files": 1388,
     "mix_tasks": 348,
-    "bytes": 129533511
+    "bytes": 129499104
    },
    "activity": {
-    "commits": 1605,
+    "commits": 1606,
     "first": "2025-09-16",
-    "last": "2026-10-22"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_academy",
@@ -2597,12 +2597,12 @@
     "gen_servers": 4,
     "test_files": 19,
     "mix_tasks": 1,
-    "bytes": 231938
+    "bytes": 231890
    },
    "activity": {
-    "commits": 85,
+    "commits": 86,
     "first": "2025-10-01",
-    "last": "2026-10-20"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_browser_orchestrator",
@@ -2616,7 +2616,7 @@
      "text": " is a specialized, high-performance headless browser automation engine meticulously engineered for Open-Source Intelligence (OSINT) data extraction from complex and dynamic web sources."
     }
    ],
-   "size": "227 KB",
+   "size": "226 KB",
    "search": "prismatic_browser prismatic_browser is a specialized, high-performance headless browser automation engine meticulously engineered for open-source intelligence (osint) data extraction from complex and dynamic web sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_browser"
   },
@@ -2683,12 +2683,12 @@
     "gen_servers": 6,
     "test_files": 68,
     "mix_tasks": 12,
-    "bytes": 2654628
+    "bytes": 2390068
    },
    "activity": {
-    "commits": 194,
+    "commits": 195,
     "first": "2025-12-01",
-    "last": "2026-10-22"
+    "last": "2026-12-03"
    },
    "dependents": [
     "prismatic_web"
@@ -2701,7 +2701,7 @@
      "text": " is a specialized, production-grade compliance platform enabling Critical Infrastructure Operators (CIOs) in the Czech Republic to achieve and maintain adherence to national legislation, specifically Law 266/2025 Sb."
     }
    ],
-   "size": "2.5 MB",
+   "size": "2.3 MB",
    "search": "prismatic_cer prismatic_cer is a specialized, production-grade compliance platform enabling critical infrastructure operators (cios) in the czech republic to achieve and maintain adherence to national legislation, specifically law 266/2025 sb.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_cer"
   },
@@ -2907,19 +2907,19 @@
    ],
    "external_deps": 14,
    "metrics": {
-    "lib_files": 35,
-    "lib_lines": 15418,
-    "modules": 39,
+    "lib_files": 34,
+    "lib_lines": 14793,
+    "modules": 38,
     "live_views": 0,
     "gen_servers": 7,
-    "test_files": 46,
+    "test_files": 44,
     "mix_tasks": 8,
-    "bytes": 927297
+    "bytes": 902509
    },
    "activity": {
     "commits": 116,
     "first": "2025-09-27",
-    "last": "2026-10-21"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_web"
@@ -2932,7 +2932,7 @@
      "text": " is a sophisticated, ethical web crawling and data acquisition system within the Prismatic Platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources."
     }
    ],
-   "size": "906 KB",
+   "size": "881 KB",
    "search": "prismatic_crawler prismatic_crawler is a sophisticated, ethical web crawling and data acquisition system within the prismatic platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_crawler"
   },
@@ -3107,19 +3107,19 @@
    ],
    "external_deps": 4,
    "metrics": {
-    "lib_files": 163,
-    "lib_lines": 48126,
-    "modules": 169,
+    "lib_files": 161,
+    "lib_lines": 47217,
+    "modules": 167,
     "live_views": 0,
     "gen_servers": 8,
-    "test_files": 182,
-    "mix_tasks": 7,
-    "bytes": 3110686
+    "test_files": 181,
+    "mix_tasks": 5,
+    "bytes": 3075905
    },
    "activity": {
     "commits": 159,
     "first": "2026-02-06",
-    "last": "2026-10-20"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic",
@@ -3133,7 +3133,7 @@
      "text": "Comprehensive Due Diligence platform -- multi-source OSINT investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine."
     }
    ],
-   "size": "3.0 MB",
+   "size": "2.9 MB",
    "search": "prismatic_dd comprehensive due diligence platform -- multi-source osint investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_dd"
   },
@@ -4189,7 +4189,7 @@
     "gen_servers": 12,
     "test_files": 65,
     "mix_tasks": 6,
-    "bytes": 1835835
+    "bytes": 1835839
    },
    "activity": {
     "commits": 146,
@@ -4717,10 +4717,10 @@
     "gen_servers": 2,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 147164
+    "bytes": 141114
    },
    "activity": {
-    "commits": 63,
+    "commits": 62,
     "first": "2025-09-30",
     "last": "2026-10-08"
    },
@@ -4732,7 +4732,7 @@
      "text": "Real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities."
     }
    ],
-   "size": "144 KB",
+   "size": "138 KB",
    "search": "prismatic_property_intelligence real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_property_intelligence"
   },
@@ -5582,19 +5582,19 @@
    ],
    "external_deps": 49,
    "metrics": {
-    "lib_files": 1368,
-    "lib_lines": 631440,
-    "modules": 1595,
+    "lib_files": 1366,
+    "lib_lines": 628940,
+    "modules": 1593,
     "live_views": 472,
     "gen_servers": 93,
     "test_files": 1365,
-    "mix_tasks": 44,
-    "bytes": 112942147
+    "mix_tasks": 43,
+    "bytes": 112852000
    },
    "activity": {
-    "commits": 1900,
+    "commits": 1903,
     "first": "2025-09-16",
-    "last": "2026-10-22"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_api",
@@ -5608,7 +5608,7 @@
      "text": " serves as the consolidated, interactive management and monitoring interface for the entire Prismatic Platform."
     }
    ],
-   "size": "107.7 MB",
+   "size": "107.6 MB",
    "search": "prismatic_web prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_web"
   }
@@ -5902,14 +5902,14 @@
     "modules": 38,
     "live_views": 4,
     "gen_servers": 10,
-    "test_files": 25,
+    "test_files": 26,
     "mix_tasks": 0,
-    "bytes": 516980
+    "bytes": 561399
    },
    "activity": {
-    "commits": 46,
+    "commits": 47,
     "first": "2026-02-11",
-    "last": "2026-08-29"
+    "last": "2026-12-03"
    },
    "dependents": [],
    "description_parts": [
@@ -5917,7 +5917,7 @@
      "text": "Browser-based Claude Code IDE -- Secure job-based interface for AI-assisted development."
     }
    ],
-   "size": "505 KB",
+   "size": "548 KB",
    "search": "app_ide browser-based claude code ide -- secure job-based interface for ai-assisted development.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/app_ide"
   },
@@ -5958,12 +5958,12 @@
     "gen_servers": 491,
     "test_files": 1388,
     "mix_tasks": 348,
-    "bytes": 129533511
+    "bytes": 129499104
    },
    "activity": {
-    "commits": 1605,
+    "commits": 1606,
     "first": "2025-09-16",
-    "last": "2026-10-22"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_academy",
@@ -6462,12 +6462,12 @@
     "gen_servers": 4,
     "test_files": 19,
     "mix_tasks": 1,
-    "bytes": 231938
+    "bytes": 231890
    },
    "activity": {
-    "commits": 85,
+    "commits": 86,
     "first": "2025-10-01",
-    "last": "2026-10-20"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_browser_orchestrator",
@@ -6481,7 +6481,7 @@
      "text": " is a specialized, high-performance headless browser automation engine meticulously engineered for Open-Source Intelligence (OSINT) data extraction from complex and dynamic web sources."
     }
    ],
-   "size": "227 KB",
+   "size": "226 KB",
    "search": "prismatic_browser prismatic_browser is a specialized, high-performance headless browser automation engine meticulously engineered for open-source intelligence (osint) data extraction from complex and dynamic web sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_browser"
   },
@@ -6548,12 +6548,12 @@
     "gen_servers": 6,
     "test_files": 68,
     "mix_tasks": 12,
-    "bytes": 2654628
+    "bytes": 2390068
    },
    "activity": {
-    "commits": 194,
+    "commits": 195,
     "first": "2025-12-01",
-    "last": "2026-10-22"
+    "last": "2026-12-03"
    },
    "dependents": [
     "prismatic_web"
@@ -6566,7 +6566,7 @@
      "text": " is a specialized, production-grade compliance platform enabling Critical Infrastructure Operators (CIOs) in the Czech Republic to achieve and maintain adherence to national legislation, specifically Law 266/2025 Sb."
     }
    ],
-   "size": "2.5 MB",
+   "size": "2.3 MB",
    "search": "prismatic_cer prismatic_cer is a specialized, production-grade compliance platform enabling critical infrastructure operators (cios) in the czech republic to achieve and maintain adherence to national legislation, specifically law 266/2025 sb.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_cer"
   },
@@ -6772,19 +6772,19 @@
    ],
    "external_deps": 14,
    "metrics": {
-    "lib_files": 35,
-    "lib_lines": 15418,
-    "modules": 39,
+    "lib_files": 34,
+    "lib_lines": 14793,
+    "modules": 38,
     "live_views": 0,
     "gen_servers": 7,
-    "test_files": 46,
+    "test_files": 44,
     "mix_tasks": 8,
-    "bytes": 927297
+    "bytes": 902509
    },
    "activity": {
     "commits": 116,
     "first": "2025-09-27",
-    "last": "2026-10-21"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_web"
@@ -6797,7 +6797,7 @@
      "text": " is a sophisticated, ethical web crawling and data acquisition system within the Prismatic Platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources."
     }
    ],
-   "size": "906 KB",
+   "size": "881 KB",
    "search": "prismatic_crawler prismatic_crawler is a sophisticated, ethical web crawling and data acquisition system within the prismatic platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_crawler"
   },
@@ -6972,19 +6972,19 @@
    ],
    "external_deps": 4,
    "metrics": {
-    "lib_files": 163,
-    "lib_lines": 48126,
-    "modules": 169,
+    "lib_files": 161,
+    "lib_lines": 47217,
+    "modules": 167,
     "live_views": 0,
     "gen_servers": 8,
-    "test_files": 182,
-    "mix_tasks": 7,
-    "bytes": 3110686
+    "test_files": 181,
+    "mix_tasks": 5,
+    "bytes": 3075905
    },
    "activity": {
     "commits": 159,
     "first": "2026-02-06",
-    "last": "2026-10-20"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic",
@@ -6998,7 +6998,7 @@
      "text": "Comprehensive Due Diligence platform -- multi-source OSINT investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine."
     }
    ],
-   "size": "3.0 MB",
+   "size": "2.9 MB",
    "search": "prismatic_dd comprehensive due diligence platform -- multi-source osint investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_dd"
   },
@@ -8054,7 +8054,7 @@
     "gen_servers": 12,
     "test_files": 65,
     "mix_tasks": 6,
-    "bytes": 1835835
+    "bytes": 1835839
    },
    "activity": {
     "commits": 146,
@@ -8582,10 +8582,10 @@
     "gen_servers": 2,
     "test_files": 12,
     "mix_tasks": 0,
-    "bytes": 147164
+    "bytes": 141114
    },
    "activity": {
-    "commits": 63,
+    "commits": 62,
     "first": "2025-09-30",
     "last": "2026-10-08"
    },
@@ -8597,7 +8597,7 @@
      "text": "Real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities."
     }
    ],
-   "size": "144 KB",
+   "size": "138 KB",
    "search": "prismatic_property_intelligence real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_property_intelligence"
   },
@@ -9447,19 +9447,19 @@
    ],
    "external_deps": 49,
    "metrics": {
-    "lib_files": 1368,
-    "lib_lines": 631440,
-    "modules": 1595,
+    "lib_files": 1366,
+    "lib_lines": 628940,
+    "modules": 1593,
     "live_views": 472,
     "gen_servers": 93,
     "test_files": 1365,
-    "mix_tasks": 44,
-    "bytes": 112942147
+    "mix_tasks": 43,
+    "bytes": 112852000
    },
    "activity": {
-    "commits": 1900,
+    "commits": 1903,
     "first": "2025-09-16",
-    "last": "2026-10-22"
+    "last": "2026-12-02"
    },
    "dependents": [
     "prismatic_api",
@@ -9473,7 +9473,7 @@
      "text": " serves as the consolidated, interactive management and monitoring interface for the entire Prismatic Platform."
     }
    ],
-   "size": "107.7 MB",
+   "size": "107.6 MB",
    "search": "prismatic_web prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire prismatic platform.",
    "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_web"
   }
@@ -9495,12 +9495,12 @@
      "gen_servers": 4,
      "test_files": 19,
      "mix_tasks": 1,
-     "bytes": 231938
+     "bytes": 231890
     },
     "activity": {
-     "commits": 85,
+     "commits": 86,
      "first": "2025-10-01",
-     "last": "2026-10-20"
+     "last": "2026-12-02"
     },
     "dependents": [
      "prismatic_browser_orchestrator",
@@ -9514,7 +9514,7 @@
       "text": " is a specialized, high-performance headless browser automation engine meticulously engineered for Open-Source Intelligence (OSINT) data extraction from complex and dynamic web sources."
      }
     ],
-    "size": "227 KB",
+    "size": "226 KB",
     "search": "prismatic_browser prismatic_browser is a specialized, high-performance headless browser automation engine meticulously engineered for open-source intelligence (osint) data extraction from complex and dynamic web sources.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_browser"
    },
@@ -9570,19 +9570,19 @@
     ],
     "external_deps": 14,
     "metrics": {
-     "lib_files": 35,
-     "lib_lines": 15418,
-     "modules": 39,
+     "lib_files": 34,
+     "lib_lines": 14793,
+     "modules": 38,
      "live_views": 0,
      "gen_servers": 7,
-     "test_files": 46,
+     "test_files": 44,
      "mix_tasks": 8,
-     "bytes": 927297
+     "bytes": 902509
     },
     "activity": {
      "commits": 116,
      "first": "2025-09-27",
-     "last": "2026-10-21"
+     "last": "2026-12-02"
     },
     "dependents": [
      "prismatic_web"
@@ -9595,7 +9595,7 @@
       "text": " is a sophisticated, ethical web crawling and data acquisition system within the Prismatic Platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources."
      }
     ],
-    "size": "906 KB",
+    "size": "881 KB",
     "search": "prismatic_crawler prismatic_crawler is a sophisticated, ethical web crawling and data acquisition system within the prismatic platform, specifically designed for extracting high-fidelity business intelligence from dynamic web sources.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_crawler"
    },
@@ -9810,7 +9810,7 @@
      "gen_servers": 12,
      "test_files": 65,
      "mix_tasks": 6,
-     "bytes": 1835835
+     "bytes": 1835839
     },
     "activity": {
      "commits": 146,
@@ -10069,10 +10069,10 @@
      "gen_servers": 2,
      "test_files": 12,
      "mix_tasks": 0,
-     "bytes": 147164
+     "bytes": 141114
     },
     "activity": {
-     "commits": 63,
+     "commits": 62,
      "first": "2025-09-30",
      "last": "2026-10-08"
     },
@@ -10084,7 +10084,7 @@
       "text": "Real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities."
      }
     ],
-    "size": "144 KB",
+    "size": "138 KB",
     "search": "prismatic_property_intelligence real estate and property intelligence platform providing valuation, ownership research, and market analysis capabilities.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_property_intelligence"
    },
@@ -10187,12 +10187,12 @@
      "gen_servers": 6,
      "test_files": 68,
      "mix_tasks": 12,
-     "bytes": 2654628
+     "bytes": 2390068
     },
     "activity": {
-     "commits": 194,
+     "commits": 195,
      "first": "2025-12-01",
-     "last": "2026-10-22"
+     "last": "2026-12-03"
     },
     "dependents": [
      "prismatic_web"
@@ -10205,7 +10205,7 @@
       "text": " is a specialized, production-grade compliance platform enabling Critical Infrastructure Operators (CIOs) in the Czech Republic to achieve and maintain adherence to national legislation, specifically Law 266/2025 Sb."
      }
     ],
-    "size": "2.5 MB",
+    "size": "2.3 MB",
     "search": "prismatic_cer prismatic_cer is a specialized, production-grade compliance platform enabling critical infrastructure operators (cios) in the czech republic to achieve and maintain adherence to national legislation, specifically law 266/2025 sb.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_cer"
    },
@@ -10268,19 +10268,19 @@
     ],
     "external_deps": 4,
     "metrics": {
-     "lib_files": 163,
-     "lib_lines": 48126,
-     "modules": 169,
+     "lib_files": 161,
+     "lib_lines": 47217,
+     "modules": 167,
      "live_views": 0,
      "gen_servers": 8,
-     "test_files": 182,
-     "mix_tasks": 7,
-     "bytes": 3110686
+     "test_files": 181,
+     "mix_tasks": 5,
+     "bytes": 3075905
     },
     "activity": {
      "commits": 159,
      "first": "2026-02-06",
-     "last": "2026-10-20"
+     "last": "2026-12-02"
     },
     "dependents": [
      "prismatic",
@@ -10294,7 +10294,7 @@
       "text": "Comprehensive Due Diligence platform -- multi-source OSINT investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine."
      }
     ],
-    "size": "3.0 MB",
+    "size": "2.9 MB",
     "search": "prismatic_dd comprehensive due diligence platform -- multi-source osint investigations, entity management, case tracking, capital risk assessment, and deterministic frame engine.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_dd"
    },
@@ -12583,12 +12583,12 @@
      "gen_servers": 491,
      "test_files": 1388,
      "mix_tasks": 348,
-     "bytes": 129533511
+     "bytes": 129499104
     },
     "activity": {
-     "commits": 1605,
+     "commits": 1606,
      "first": "2025-09-16",
-     "last": "2026-10-22"
+     "last": "2026-12-02"
     },
     "dependents": [
      "prismatic_academy",
@@ -13148,19 +13148,19 @@
     ],
     "external_deps": 49,
     "metrics": {
-     "lib_files": 1368,
-     "lib_lines": 631440,
-     "modules": 1595,
+     "lib_files": 1366,
+     "lib_lines": 628940,
+     "modules": 1593,
      "live_views": 472,
      "gen_servers": 93,
      "test_files": 1365,
-     "mix_tasks": 44,
-     "bytes": 112942147
+     "mix_tasks": 43,
+     "bytes": 112852000
     },
     "activity": {
-     "commits": 1900,
+     "commits": 1903,
      "first": "2025-09-16",
-     "last": "2026-10-22"
+     "last": "2026-12-02"
     },
     "dependents": [
      "prismatic_api",
@@ -13174,7 +13174,7 @@
       "text": " serves as the consolidated, interactive management and monitoring interface for the entire Prismatic Platform."
      }
     ],
-    "size": "107.7 MB",
+    "size": "107.6 MB",
     "search": "prismatic_web prismatic_web serves as the consolidated, interactive management and monitoring interface for the entire prismatic platform.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/prismatic_web"
    }
@@ -13197,14 +13197,14 @@
      "modules": 38,
      "live_views": 4,
      "gen_servers": 10,
-     "test_files": 25,
+     "test_files": 26,
      "mix_tasks": 0,
-     "bytes": 516980
+     "bytes": 561399
     },
     "activity": {
-     "commits": 46,
+     "commits": 47,
      "first": "2026-02-11",
-     "last": "2026-08-29"
+     "last": "2026-12-03"
     },
     "dependents": [],
     "description_parts": [
@@ -13212,7 +13212,7 @@
       "text": "Browser-based Claude Code IDE -- Secure job-based interface for AI-assisted development."
      }
     ],
-    "size": "505 KB",
+    "size": "548 KB",
     "search": "app_ide browser-based claude code ide -- secure job-based interface for ai-assisted development.",
     "source": "https://github.com/korczis/prismatic-platform/tree/main/apps/app_ide"
    },
@@ -17733,7 +17733,7 @@
     },
     {
      "label": "Library files",
-     "value": 534
+     "value": 533
     },
     {
      "label": "Other dependencies",
@@ -17744,8 +17744,8 @@
    "platform_test_density": 0.98,
    "lines_per_module": 370,
    "first": "2025-09-27",
-   "last": "2026-10-22",
-   "months": 13,
+   "last": "2026-12-02",
+   "months": 14,
    "layers": {
     "low": 1,
     "high": 7,
@@ -17941,7 +17941,7 @@
     },
     {
      "name": "prismatic_crawler",
-     "value": 15418
+     "value": 14793
     }
    ],
    "active": [
@@ -17963,7 +17963,7 @@
     },
     {
      "name": "prismatic_browser",
-     "value": 85
+     "value": 86
     }
    ],
    "newest": [
@@ -18060,9 +18060,9 @@
   "due-diligence": {
    "id": "due-diligence",
    "share": {
-    "lines": 3.7,
-    "modules": 4.6,
-    "tests": 4.7,
+    "lines": 3.6,
+    "modules": 4.5,
+    "tests": 4.6,
     "commits": 9.8,
     "apps": 7.2
    },
@@ -18076,7 +18076,7 @@
    "numbers": [
     {
      "label": "Commits",
-     "value": 587
+     "value": 588
     },
     {
      "label": "LiveViews",
@@ -18088,11 +18088,11 @@
     },
     {
      "label": "Mix tasks",
-     "value": 24
+     "value": 22
     },
     {
      "label": "Library files",
-     "value": 311
+     "value": 309
     },
     {
      "label": "Other dependencies",
@@ -18103,8 +18103,8 @@
    "platform_test_density": 0.98,
    "lines_per_module": 312,
    "first": "2025-12-01",
-   "last": "2026-10-22",
-   "months": 11,
+   "last": "2026-12-03",
+   "months": 12,
    "layers": {
     "low": 4,
     "high": 8,
@@ -18298,7 +18298,7 @@
    "largest": [
     {
      "name": "prismatic_dd",
-     "value": 48126
+     "value": 47217
     },
     {
      "name": "prismatic_cer",
@@ -18320,7 +18320,7 @@
    "active": [
     {
      "name": "prismatic_cer",
-     "value": 194
+     "value": 195
     },
     {
      "name": "prismatic_dd",
@@ -18700,7 +18700,7 @@
   "reasoning": {
    "id": "reasoning",
    "share": {
-    "lines": 8.4,
+    "lines": 8.5,
     "modules": 7.8,
     "tests": 12.7,
     "commits": 14,
@@ -19067,7 +19067,7 @@
   "agents": {
    "id": "agents",
    "share": {
-    "lines": 6.9,
+    "lines": 7,
     "modules": 6.4,
     "tests": 6.5,
     "commits": 17,
@@ -19414,7 +19414,7 @@
   "ai-safety": {
    "id": "ai-safety",
    "share": {
-    "lines": 2.7,
+    "lines": 2.8,
     "modules": 2.7,
     "tests": 1.7,
     "commits": 5.5,
@@ -20296,7 +20296,7 @@
   "platform": {
    "id": "platform",
    "share": {
-    "lines": 38.7,
+    "lines": 38.8,
     "modules": 37.6,
     "tests": 24.6,
     "commits": 39.9,
@@ -20312,7 +20312,7 @@
    "numbers": [
     {
      "label": "Commits",
-     "value": 2395
+     "value": 2396
     },
     {
      "label": "LiveViews",
@@ -20339,8 +20339,8 @@
    "platform_test_density": 0.98,
    "lines_per_module": 402,
    "first": "2025-09-16",
-   "last": "2026-10-22",
-   "months": 13,
+   "last": "2026-12-02",
+   "months": 15,
    "layers": {
     "low": 1,
     "high": 11,
@@ -20645,7 +20645,7 @@
    "active": [
     {
      "name": "prismatic",
-     "value": 1605
+     "value": 1606
     },
     {
      "name": "prismatic_core",
@@ -20777,7 +20777,7 @@
    "numbers": [
     {
      "label": "Commits",
-     "value": 2050
+     "value": 2053
     },
     {
      "label": "LiveViews",
@@ -20789,11 +20789,11 @@
     },
     {
      "label": "Mix tasks",
-     "value": 46
+     "value": 45
     },
     {
      "label": "Library files",
-     "value": 1453
+     "value": 1451
     },
     {
      "label": "Other dependencies",
@@ -20802,10 +20802,10 @@
    ],
    "test_density": 0.85,
    "platform_test_density": 0.98,
-   "lines_per_module": 396,
+   "lines_per_module": 395,
    "first": "2025-09-16",
-   "last": "2026-10-22",
-   "months": 13,
+   "last": "2026-12-02",
+   "months": 15,
    "layers": {
     "low": 1,
     "high": 10,
@@ -20998,7 +20998,7 @@
    "largest": [
     {
      "name": "prismatic_web",
-     "value": 631440
+     "value": 628940
     },
     {
      "name": "prismatic_academy",
@@ -21016,7 +21016,7 @@
    "active": [
     {
      "name": "prismatic_web",
-     "value": 1900
+     "value": 1903
     },
     {
      "name": "prismatic_academy",
@@ -21187,7 +21187,7 @@
    "numbers": [
     {
      "label": "Commits",
-     "value": 274
+     "value": 275
     },
     {
      "label": "LiveViews",
@@ -21214,8 +21214,8 @@
    "platform_test_density": 0.98,
    "lines_per_module": 226,
    "first": "2025-11-22",
-   "last": "2026-10-21",
-   "months": 11,
+   "last": "2026-12-03",
+   "months": 12,
    "layers": {
     "low": 1,
     "high": 3,
@@ -21360,7 +21360,7 @@
     },
     {
      "name": "app_ide",
-     "value": 46
+     "value": 47
     },
     {
      "name": "prismatic_dev",
@@ -21390,7 +21390,7 @@
   "largest": {
    "id": "platform",
    "name": "Platform core",
-   "share": 38.7
+   "share": 38.8
   },
   "active": {
    "id": "platform",
@@ -21412,7 +21412,7 @@
   "layers": 11,
   "test_density": 0.98,
   "first_week": "2025-09-15",
-  "weeks": 58,
+  "weeks": 64,
   "peak": {
    "week": "2026-01-26",
    "commits": 364
@@ -21471,8 +21471,8 @@
    "lines_per_module": 136,
    "layer": 1,
    "layers": 11,
-   "months": 13,
-   "commits_per_month": 6.5,
+   "months": 14,
+   "commits_per_month": 6.1,
    "depends_on": [],
    "used_by": [
     {
@@ -21627,14 +21627,14 @@
     "platform": 97,
     "domain": 17
    },
-   "share_of_domain": 7.2,
-   "test_density": 1.18,
+   "share_of_domain": 6.9,
+   "test_density": 1.16,
    "domain_test_density": 1.28,
-   "lines_per_module": 395,
+   "lines_per_module": 389,
    "layer": 3,
    "layers": 11,
-   "months": 13,
-   "commits_per_month": 8.9,
+   "months": 14,
+   "commits_per_month": 8.3,
    "depends_on": [
     {
      "id": "platform",
@@ -22200,7 +22200,7 @@
     "platform": 97,
     "domain": 17
    },
-   "share_of_domain": 1,
+   "share_of_domain": 1.1,
    "test_density": 1,
    "domain_test_density": 1.28,
    "lines_per_module": 224,
@@ -22332,7 +22332,7 @@
     "platform": 97,
     "domain": 17
    },
-   "share_of_domain": 12.7,
+   "share_of_domain": 12.8,
    "test_density": 0.76,
    "domain_test_density": 1.28,
    "lines_per_module": 320,
@@ -23000,7 +23000,7 @@
     "platform": 97,
     "domain": 17
    },
-   "share_of_domain": 41.5,
+   "share_of_domain": 41.7,
    "test_density": 2.11,
    "domain_test_density": 1.28,
    "lines_per_module": 491,
@@ -23196,7 +23196,7 @@
      "domain": 12
     },
     "commits": {
-     "platform": 40,
+     "platform": 41,
      "domain": 8
     }
    },
@@ -23211,7 +23211,7 @@
    "layer": 3,
    "layers": 11,
    "months": 12,
-   "commits_per_month": 5.3,
+   "commits_per_month": 5.2,
    "depends_on": [
     {
      "id": "platform",
@@ -23548,14 +23548,14 @@
     "platform": 97,
     "domain": 7
    },
-   "share_of_domain": 29.9,
+   "share_of_domain": 30.1,
    "test_density": 1.11,
    "domain_test_density": 1,
    "lines_per_module": 531,
    "layer": 8,
    "layers": 11,
-   "months": 11,
-   "commits_per_month": 17.6,
+   "months": 12,
+   "commits_per_month": 16.3,
    "depends_on": [
     {
      "id": "osint",
@@ -23682,7 +23682,7 @@
     "platform": 97,
     "domain": 7
    },
-   "share_of_domain": 13.3,
+   "share_of_domain": 13.4,
    "test_density": 0.8,
    "domain_test_density": 1,
    "lines_per_module": 225,
@@ -23782,14 +23782,14 @@
     "platform": 97,
     "domain": 7
    },
-   "share_of_domain": 44.4,
+   "share_of_domain": 43.9,
    "test_density": 1.08,
    "domain_test_density": 1,
-   "lines_per_module": 285,
+   "lines_per_module": 283,
    "layer": 5,
    "layers": 11,
-   "months": 8,
-   "commits_per_month": 19.9,
+   "months": 10,
+   "commits_per_month": 15.9,
    "depends_on": [
     {
      "id": "due-diligence",
@@ -24078,7 +24078,7 @@
     "platform": 97,
     "domain": 7
    },
-   "share_of_domain": 5.5,
+   "share_of_domain": 5.6,
    "test_density": 0.38,
    "domain_test_density": 1,
    "lines_per_module": 462,
@@ -24916,7 +24916,7 @@
      "domain": 4
     },
     "modules": {
-     "platform": 30,
+     "platform": 29,
      "domain": 5
     },
     "tests": {
@@ -25711,7 +25711,7 @@
      "domain": 15
     },
     "tests": {
-     "platform": 33,
+     "platform": 34,
      "domain": 7
     },
     "commits": {
@@ -29289,8 +29289,8 @@
    "lines_per_module": 411,
    "layer": 6,
    "layers": 11,
-   "months": 13,
-   "commits_per_month": 123.5,
+   "months": 15,
+   "commits_per_month": 107.1,
    "depends_on": [
     {
      "id": "platform",
@@ -30739,11 +30739,11 @@
    "share_of_domain": 94.5,
    "test_density": 0.86,
    "domain_test_density": 0.85,
-   "lines_per_module": 396,
+   "lines_per_module": 395,
    "layer": 10,
    "layers": 11,
-   "months": 13,
-   "commits_per_month": 146.2,
+   "months": 15,
+   "commits_per_month": 126.9,
    "depends_on": [
     {
      "id": "experience",
@@ -30944,7 +30944,7 @@
      "domain": 3
     },
     "modules": {
-     "platform": 30,
+     "platform": 29,
      "domain": 4
     },
     "tests": {
@@ -30952,7 +30952,7 @@
      "domain": 3
     },
     "commits": {
-     "platform": 60,
+     "platform": 59,
      "domain": 4
     }
    },
@@ -30961,13 +30961,13 @@
     "domain": 5
    },
    "share_of_domain": 18.1,
-   "test_density": 0.66,
+   "test_density": 0.68,
    "domain_test_density": 0.62,
    "lines_per_module": 282,
    "layer": 3,
    "layers": 11,
-   "months": 7,
-   "commits_per_month": 6.6,
+   "months": 10,
+   "commits_per_month": 4.7,
    "depends_on": [
     {
      "id": "platform",
@@ -32740,7 +32740,7 @@
     "id": "shell",
     "label": "Shell",
     "lang": "shell",
-    "note": "Get the public mirror, run its 25 test files, start it in a shell.",
+    "note": "Get the public mirror, run its 26 test files, start it in a shell.",
     "code": "git clone https://github.com/korczis/prismatic-platform && cd prismatic-platform\nmix deps.get\nmix test apps/app_ide\niex -S mix   # then: Application.ensure_all_started(:app_ide)",
     "page": "https://korczis.github.io/prismatic-site/apps/app_ide/",
     "tokens": [
@@ -36668,7 +36668,7 @@
     "id": "shell",
     "label": "Shell",
     "lang": "shell",
-    "note": "Get the public mirror, run its 46 test files, start it in a shell.",
+    "note": "Get the public mirror, run its 44 test files, start it in a shell.",
     "code": "git clone https://github.com/korczis/prismatic-platform && cd prismatic-platform\nmix deps.get\nmix test apps/prismatic_crawler\niex -S mix   # then: Application.ensure_all_started(:prismatic_crawler)",
     "page": "https://korczis.github.io/prismatic-site/apps/prismatic_crawler/",
     "tokens": [
@@ -37631,7 +37631,7 @@
     "id": "shell",
     "label": "Shell",
     "lang": "shell",
-    "note": "Get the public mirror, run its 182 test files, start it in a shell.",
+    "note": "Get the public mirror, run its 181 test files, start it in a shell.",
     "code": "git clone https://github.com/korczis/prismatic-platform && cd prismatic-platform\nmix deps.get\nmix test apps/prismatic_dd\niex -S mix   # then: Application.ensure_all_started(:prismatic_dd)",
     "page": "https://korczis.github.io/prismatic-site/apps/prismatic_dd/",
     "tokens": [

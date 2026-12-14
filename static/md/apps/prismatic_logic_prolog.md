@@ -2,7 +2,7 @@
 
 > prismatic_logic_prolog is one of 18 applications in Intelligence and reasoning, with 9 modules in 2,982 lines and 25 test files. By lines it ranks 65 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_logic_prolog/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_logic_prolog/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

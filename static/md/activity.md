@@ -1,8 +1,8 @@
 # Activity
 
-> 5,995 commits and 265 merges, week by week and by kind of change.
+> 6,000 commits and 271 merges, week by week and by kind of change.
 
-Source: https://korczis.github.io/prismatic-site/activity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/activity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

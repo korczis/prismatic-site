@@ -2,7 +2,7 @@
 
 > prismatic_storage_ets is one of 8 applications in Storage, with 2 modules in 1,325 lines and 6 test files. By lines it ranks 83 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_ets/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_ets/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

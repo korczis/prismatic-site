@@ -2,7 +2,7 @@
 
 > majordomus.knowledge-observed, version 1: a blocking rule from vendor:majordomus. While episodes keep closing, the knowledge they produced must keep being derived. A closed episode no derivation followed, once it is older than the freshness threshold, is a stopped writer; a lifecycle whose close path never calls the deriver while the policy switch is on is a writer that was never started. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-observed/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-observed/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

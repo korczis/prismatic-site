@@ -2,7 +2,7 @@
 
 > Architecture decision record 82, unknown, dated 2025-11-15: Claude Code v2.0.42+ Comprehensive Integration Strategy.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0082-claude-code-v2-integration-strategy/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0082-claude-code-v2-integration-strategy/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

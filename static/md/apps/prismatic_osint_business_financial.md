@@ -2,7 +2,7 @@
 
 > prismatic_osint_business_financial is one of 17 applications in OSINT and sources, with 10 modules in 2,243 lines and 10 test files. By lines it ranks 73 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_business_financial/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_business_financial/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

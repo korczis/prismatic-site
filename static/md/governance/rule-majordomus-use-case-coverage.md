@@ -2,7 +2,7 @@
 
 > majordomus.use-case-coverage, version 1: a blocking rule from vendor:majordomus. Every public command, and every guaranteed claim and MCP tool the policy asks for, is named and run by at least one active use case whose scenario executes against the real tool; a gap is a failure or a report according to the policy, never silence. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-use-case-coverage/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-use-case-coverage/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

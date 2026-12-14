@@ -2,7 +2,7 @@
 
 > Architecture decision record 110, accepted, dated 2026-08-23: Obsidian Knowledge Vault + Markdown Knowledge Compiler (Phase 1).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0110-obsidian-knowledge-vault-and-markdown-compiler/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0110-obsidian-knowledge-vault-and-markdown-compiler/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

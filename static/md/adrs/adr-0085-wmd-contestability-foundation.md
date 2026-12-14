@@ -2,7 +2,7 @@
 
 > Architecture decision record 85, accepted, dated 2026-03-27: WMD Contestability Foundation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0085-wmd-contestability-foundation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0085-wmd-contestability-foundation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

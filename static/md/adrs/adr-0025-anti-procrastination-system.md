@@ -2,7 +2,7 @@
 
 > Architecture decision record 25, accepted, dated 2025-01-28: Anti-Procrastination System.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0025-anti-procrastination-system/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0025-anti-procrastination-system/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

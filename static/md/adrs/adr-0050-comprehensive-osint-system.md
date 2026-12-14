@@ -2,7 +2,7 @@
 
 > Architecture decision record 50, proposed: Comprehensive OSINT System for Czech Public Registries.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0050-comprehensive-osint-system/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0050-comprehensive-osint-system/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

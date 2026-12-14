@@ -2,7 +2,7 @@
 
 > The continuity workflow of the platform's Majordomus layer. Your conversation does not survive. The checkout's records do, under .ai/local/state/, and they stay on this machine: a fresh clone starts with none, by design.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-continuity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-continuity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

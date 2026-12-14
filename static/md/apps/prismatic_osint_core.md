@@ -2,7 +2,7 @@
 
 > prismatic_osint_core is one of 17 applications in OSINT and sources, with 85 modules in 27,197 lines and 65 test files. By lines it ranks 21 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_core/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_core/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

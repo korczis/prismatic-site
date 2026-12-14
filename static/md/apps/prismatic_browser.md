@@ -2,7 +2,7 @@
 
 > prismatic_browser is one of 17 applications in OSINT and sources, with 27 modules in 3,660 lines and 19 test files. By lines it ranks 59 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_browser/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_browser/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

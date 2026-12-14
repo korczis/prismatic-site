@@ -2,7 +2,7 @@
 
 > majordomus.record-changed-files, version 1: an advisory rule from vendor:majordomus. The changed_files block of a checkpoint, a handover or a closed session names what the episode produced. Paths a declaration already calls generated, projected or local are classified out, and the classification reads those declarations rather than a list of its own. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-record-changed-files/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-record-changed-files/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

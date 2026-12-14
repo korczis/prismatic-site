@@ -2,7 +2,7 @@
 
 > prismatic_manipulation is one of 18 applications in Intelligence and reasoning, with 28 modules in 7,955 lines and 4 test files. By lines it ranks 41 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_manipulation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_manipulation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.profile-requirements, version 1: a blocking rule from vendor:majordomus. A profile may demand more than the shared contract — a regression test, a decision record — and finish refuses without it. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-profile-requirements/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-profile-requirements/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

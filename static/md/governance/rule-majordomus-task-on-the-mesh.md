@@ -2,7 +2,7 @@
 
 > majordomus.task-on-the-mesh, version 1: a blocking rule from vendor:majordomus. When the repository declares its mesh enabled, an active task's scope is claimed on the mesh — start brings the checkout's shared server up and claims it, check and finish claim it again when a server answers — and a task completed without that claim is refused. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-task-on-the-mesh/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-task-on-the-mesh/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

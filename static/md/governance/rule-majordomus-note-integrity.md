@@ -2,7 +2,7 @@
 
 > majordomus.note-integrity, version 1: a blocking rule from vendor:majordomus. Every outcome needs a note carrying the sections that outcome requires, and no transcript. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-note-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-note-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

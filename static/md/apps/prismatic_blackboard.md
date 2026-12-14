@@ -2,7 +2,7 @@
 
 > prismatic_blackboard is one of 10 applications in Agents and models, with 23 modules in 7,451 lines and 27 test files. By lines it ranks 42 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_blackboard/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_blackboard/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

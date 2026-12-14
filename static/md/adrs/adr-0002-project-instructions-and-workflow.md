@@ -2,7 +2,7 @@
 
 > Architecture decision record 2, accepted, dated 2025-08-23: Project Instructions & Workflow.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0002-project-instructions-and-workflow/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0002-project-instructions-and-workflow/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

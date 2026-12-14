@@ -2,7 +2,7 @@
 
 > prismatic_embodiment is one of 10 applications in Agents and models, with 13 modules in 612 lines and 10 test files. By lines it ranks 95 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_embodiment/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_embodiment/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

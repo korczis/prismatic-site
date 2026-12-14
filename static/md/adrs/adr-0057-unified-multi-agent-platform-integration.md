@@ -2,7 +2,7 @@
 
 > Architecture decision record 57, accepted, dated 2025-01-13: Unified Multi-Agent Platform Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0057-unified-multi-agent-platform-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0057-unified-multi-agent-platform-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

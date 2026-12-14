@@ -2,7 +2,7 @@
 
 > majordomus.knowledge-graph, version 1: an advisory rule from vendor:majordomus. The graph the knowledge compiler builds from what the repository states has one node per identity, no edge with a missing end or without provenance, and no declared path or tracked source that no longer exists; a broken owned reference is a failure, a broken link an author wrote in prose is not. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-graph/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-graph/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

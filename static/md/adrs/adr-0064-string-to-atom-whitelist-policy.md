@@ -2,7 +2,7 @@
 
 > Architecture decision record 64, accepted, dated 2025-10-19: String.to_atom Whitelist Policy at Input Boundaries.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0064-string-to-atom-whitelist-policy/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0064-string-to-atom-whitelist-policy/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

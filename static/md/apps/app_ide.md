@@ -1,8 +1,8 @@
 # app_ide
 
-> app_ide is one of 5 applications in Developer tooling, with 38 modules in 10,734 lines and 25 test files. By lines it ranks 33 of 97 on the platform.
+> app_ide is one of 5 applications in Developer tooling, with 38 modules in 10,734 lines and 26 test files. By lines it ranks 33 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/app_ide/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/app_ide/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

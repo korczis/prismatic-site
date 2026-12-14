@@ -2,7 +2,7 @@
 
 > Architecture decision record 75, proposed, dated 2025-10-07: Agent Society Integration with Ops Suite.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0075-agent-society-ops-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0075-agent-society-ops-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

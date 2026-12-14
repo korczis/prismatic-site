@@ -1,5 +1,5 @@
 {
- "$comment": "Application prismatic of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Application prismatic of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/apps/prismatic/",
  "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic.md",
  "name": "prismatic",
@@ -38,12 +38,12 @@
   "gen_servers": 491,
   "test_files": 1388,
   "mix_tasks": 348,
-  "bytes": 129533511
+  "bytes": 129499104
  },
  "activity": {
-  "commits": 1605,
+  "commits": 1606,
   "first": "2025-09-16",
-  "last": "2026-10-22"
+  "last": "2026-12-02"
  },
  "dependents": [
   "prismatic_academy",
@@ -95,8 +95,8 @@
   "lines_per_module": 411,
   "layer": 6,
   "layers": 11,
-  "months": 13,
-  "commits_per_month": 123.5,
+  "months": 15,
+  "commits_per_month": 107.1,
   "depends_on": [
    {
     "id": "platform",

@@ -2,7 +2,7 @@
 
 > prismatic_isds is one of 17 applications in OSINT and sources, with 19 modules in 1,455 lines and 5 test files. By lines it ranks 80 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_isds/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_isds/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -1,5 +1,5 @@
 {
- "$comment": "Application prismatic_power_graph of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Application prismatic_power_graph of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/apps/prismatic_power_graph/",
  "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_power_graph.md",
  "name": "prismatic_power_graph",
@@ -57,7 +57,7 @@
    "platform": 97,
    "domain": 7
   },
-  "share_of_domain": 5.5,
+  "share_of_domain": 5.6,
   "test_density": 0.38,
   "domain_test_density": 1,
   "lines_per_module": 462,

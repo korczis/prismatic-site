@@ -2,7 +2,7 @@
 
 > Storage: Polyglot persistence behind one interface: PostgreSQL, ETS, DuckDB, a graph database and full-text search. It holds 8 applications, 1.8 % of the platform's library lines, and ranks 11 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/storage/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/storage/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

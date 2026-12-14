@@ -2,7 +2,7 @@
 
 > majordomus.catalogue-integrity, version 1: a blocking rule from vendor:majordomus. Every use case and application describes the tool in terms the tool has — each command, doctrine and claim it names exists, and the two catalogues reference each other in both directions. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-catalogue-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-catalogue-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

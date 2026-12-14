@@ -2,7 +2,7 @@
 
 > Architecture decision record 55, accepted: Comprehensive Agent-Society OSINT Integration with Vector Search.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0055-comprehensive-agent-society-osint-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0055-comprehensive-agent-society-osint-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

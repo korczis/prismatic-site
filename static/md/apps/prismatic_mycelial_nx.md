@@ -2,7 +2,7 @@
 
 > prismatic_mycelial_nx is one of 18 applications in Intelligence and reasoning, with 113 modules in 30,826 lines and 34 test files. By lines it ranks 17 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_mycelial_nx/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_mycelial_nx/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

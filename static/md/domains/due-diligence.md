@@ -1,8 +1,8 @@
 # Due diligence and compliance
 
-> Due diligence and compliance: Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report. It holds 7 applications, 3.7 % of the platform's library lines, and ranks 6 of 11 domains by size.
+> Due diligence and compliance: Investigations of companies and people, deal workflows, critical-entity resilience vetting and regulatory compliance, from the first registry query to the evidenced report. It holds 7 applications, 3.6 % of the platform's library lines, and ranks 6 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/due-diligence/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/due-diligence/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

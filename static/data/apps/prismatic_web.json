@@ -1,5 +1,5 @@
 {
- "$comment": "Application prismatic_web of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Application prismatic_web of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/apps/prismatic_web/",
  "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_web.md",
  "name": "prismatic_web",
@@ -42,19 +42,19 @@
  ],
  "external_deps": 49,
  "metrics": {
-  "lib_files": 1368,
-  "lib_lines": 631440,
-  "modules": 1595,
+  "lib_files": 1366,
+  "lib_lines": 628940,
+  "modules": 1593,
   "live_views": 472,
   "gen_servers": 93,
   "test_files": 1365,
-  "mix_tasks": 44,
-  "bytes": 112942147
+  "mix_tasks": 43,
+  "bytes": 112852000
  },
  "activity": {
-  "commits": 1900,
+  "commits": 1903,
   "first": "2025-09-16",
-  "last": "2026-10-22"
+  "last": "2026-12-02"
  },
  "dependents": [
   "prismatic_api",
@@ -88,11 +88,11 @@
   "share_of_domain": 94.5,
   "test_density": 0.86,
   "domain_test_density": 0.85,
-  "lines_per_module": 396,
+  "lines_per_module": 395,
   "layer": 10,
   "layers": 11,
-  "months": 13,
-  "commits_per_month": 146.2,
+  "months": 15,
+  "commits_per_month": 126.9,
   "depends_on": [
    {
     "id": "experience",
@@ -286,7 +286,7 @@
   "next": null
  },
  "contract": {
-  "what": "prismatic_web is one of 4 applications in Web and learning, with 1,595 modules in 631,440 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.",
+  "what": "prismatic_web is one of 4 applications in Web and learning, with 1,593 modules in 628,940 lines and 1,365 test files. By lines it ranks 2 of 97 on the platform.",
   "why": "A change here reaches 2 applications that depend on it, 2 of them directly; it relies on 57 others in turn."
  }
 }

@@ -2,7 +2,7 @@
 
 > Architecture decision record 78, proposed, dated 2025-10-12: Meilisearch Vector Memory Integration for Unified Semantic Search.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0078-meilisearch-vector-memory-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0078-meilisearch-vector-memory-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > prismatic_lean is one of 18 applications in Intelligence and reasoning, with 4 modules in 196 lines and 6 test files. By lines it ranks 97 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_lean/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_lean/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

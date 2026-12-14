@@ -2,7 +2,7 @@
 
 > Architecture decision record 19, accepted, dated 2024-12-19: UI/UX Polish & IRC Chat Interface Improvements.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0019-ui-ux-polish-irc-improvements/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0019-ui-ux-polish-irc-improvements/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

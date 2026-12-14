@@ -2,7 +2,7 @@
 
 > prismatic_detection_engine is one of 18 applications in Intelligence and reasoning, with 9 modules in 13,164 lines and 15 test files. By lines it ranks 30 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_detection_engine/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_detection_engine/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

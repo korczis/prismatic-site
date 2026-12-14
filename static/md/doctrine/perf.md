@@ -2,7 +2,7 @@
 
 > PERF (Performance Engineering Runtime Fence) is pillar 9 of the 23 in the platform's engineering doctrine, described in 5 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/perf/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/perf/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

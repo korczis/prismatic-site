@@ -2,7 +2,7 @@
 
 > majordomus.adr-integrity, version 1: a blocking rule from vendor:majordomus. Every architecture decision the repository holds parses against the decision contract, claims an identity nothing else claims, and every relation and reference it makes resolves. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-adr-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-adr-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

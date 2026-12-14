@@ -2,7 +2,7 @@
 
 > OSINT and sources: Adapters to public registries, courts, sanctions lists, networks and the open web, with the crawlers and browser automation that reach the sources without an API. It holds 17 applications, 7.2 % of the platform's library lines, and ranks 4 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/osint/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/osint/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

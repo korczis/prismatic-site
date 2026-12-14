@@ -2,7 +2,7 @@
 
 > SCTX (Session Context Timestamp Enforcement Doctrine) is pillar 22 of the 23 in the platform's engineering doctrine, described in 6 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/sctx/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/sctx/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

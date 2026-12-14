@@ -2,7 +2,7 @@
 
 > majordomus.publication-currency, version 1: a blocking rule from vendor:majordomus. A repository that publishes has a second tree — the one the public is being served — and no commit-level gate can measure it, because no change to any file can make it right or wrong. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-publication-currency/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-publication-currency/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

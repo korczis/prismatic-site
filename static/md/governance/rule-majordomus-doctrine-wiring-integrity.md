@@ -2,7 +2,7 @@
 
 > majordomus.doctrine-wiring-integrity, version 1: a blocking rule from vendor:majordomus. Every doctrine in this registry resolves to a validator that exists, is reached from every command it names, propagates failure, is proved by a test, and is run by CI — and every validator in the source is declared here. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-doctrine-wiring-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-doctrine-wiring-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

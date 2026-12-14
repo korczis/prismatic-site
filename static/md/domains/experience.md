@@ -2,7 +2,7 @@
 
 > Web and learning: The Phoenix LiveView workspace people use, and the academy and labs that teach and demonstrate the methods. It holds 4 applications, 22.5 % of the platform's library lines, and ranks 2 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/experience/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/experience/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 26, accepted, dated 2025-09-12: OpenAPI/Swagger API Documentation Standards.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0026-openapi-swagger-standards/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0026-openapi-swagger-standards/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

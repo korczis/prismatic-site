@@ -2,7 +2,7 @@
 
 > majordomus.justified-escalation, version 1: an advisory rule from vendor:majordomus. The profile sets the default capability and effort; escalation is recorded, never assumed. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-justified-escalation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-justified-escalation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

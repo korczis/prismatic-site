@@ -2,7 +2,7 @@
 
 > Architecture decision record 59, unknown: ADR-NNNN: [Title].
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0059-phase-4-integration-test-adr/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0059-phase-4-integration-test-adr/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

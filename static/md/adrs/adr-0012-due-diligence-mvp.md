@@ -2,7 +2,7 @@
 
 > Architecture decision record 12, accepted, dated 2025-10-04: Due Diligence MVP Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0012-due-diligence-mvp/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0012-due-diligence-mvp/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

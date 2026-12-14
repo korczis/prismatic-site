@@ -2,7 +2,7 @@
 
 > Architecture decision record 15, proposed, dated 2025-01-12: Reality-Driven Development Flow.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0015-reality-driven-development/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0015-reality-driven-development/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

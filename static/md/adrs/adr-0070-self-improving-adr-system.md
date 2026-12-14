@@ -2,7 +2,7 @@
 
 > Architecture decision record 70, proposed, dated 2025-10-07: Self-Improving ADR System with AI Analysis.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0070-self-improving-adr-system/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0070-self-improving-adr-system/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

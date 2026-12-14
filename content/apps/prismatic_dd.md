@@ -9,5 +9,5 @@ key = "prismatic_dd"
 eyebrow = "Due diligence and compliance"
 schema = "SoftwareSourceCode"
 og_kicker = "Application"
-og_stat = "169 modules · 48,126 lines · 182 test files"
+og_stat = "167 modules · 47,217 lines · 181 test files"
 +++

@@ -2,7 +2,7 @@
 
 > Architecture decision record 10, accepted, dated 2024-12-19: Blackboard System Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0010-blackboard-system-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0010-blackboard-system-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

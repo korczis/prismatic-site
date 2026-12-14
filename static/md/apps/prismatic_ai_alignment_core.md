@@ -2,7 +2,7 @@
 
 > prismatic_ai_alignment_core is one of 10 applications in AI safety and alignment, with 55 modules in 7,122 lines and 2 test files. By lines it ranks 43 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_ai_alignment_core/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_ai_alignment_core/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

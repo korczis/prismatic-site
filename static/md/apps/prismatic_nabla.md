@@ -2,7 +2,7 @@
 
 > prismatic_nabla is one of 18 applications in Intelligence and reasoning, with 63 modules in 28,794 lines and 51 test files. By lines it ranks 20 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_nabla/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_nabla/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

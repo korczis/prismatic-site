@@ -2,7 +2,7 @@
 
 > Architecture decision record 102, proposed, dated 2026-07-20: Provenance Spine — Chain of Custody (Phase 07, slice P0).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0102-provenance-spine-chain-of-custody/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0102-provenance-spine-chain-of-custody/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

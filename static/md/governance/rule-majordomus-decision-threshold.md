@@ -2,7 +2,7 @@
 
 > majordomus.decision-threshold, version 1: a blocking rule from vendor:majordomus. A change that is hard to reverse records the decision behind it as a decision record, and names what it put in force; an ordinary change does not. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-decision-threshold/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-decision-threshold/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

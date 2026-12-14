@@ -2,7 +2,7 @@
 
 > GITL (GitLab Integration & Traceability Linkage) is pillar 14 of the 23 in the platform's engineering doctrine, described in 4 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/gitl/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/gitl/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

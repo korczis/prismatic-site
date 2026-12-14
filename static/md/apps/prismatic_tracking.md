@@ -2,7 +2,7 @@
 
 > prismatic_tracking is one of 10 applications in Platform core, with 18 modules in 8,590 lines and 19 test files. By lines it ranks 38 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_tracking/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_tracking/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

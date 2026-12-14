@@ -2,7 +2,7 @@
 
 > Perimeter and security: External attack surface management: asset discovery, security ratings and the posture checks behind NIS2-style obligations. It holds 6 applications, 3.1 % of the platform's library lines, and ranks 7 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/perimeter/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/perimeter/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

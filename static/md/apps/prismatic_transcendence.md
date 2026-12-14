@@ -2,7 +2,7 @@
 
 > prismatic_transcendence is one of 10 applications in Agents and models, with 36 modules in 18,051 lines and 13 test files. By lines it ranks 26 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_transcendence/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_transcendence/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 
