@@ -2,7 +2,7 @@
 
 > Architecture decision record 71, proposed, dated 2025-10-07: Carousel Real-Time Integration with Phoenix LiveView.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0071-carousel-real-time-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0071-carousel-real-time-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

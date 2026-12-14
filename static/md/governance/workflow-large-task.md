@@ -2,7 +2,7 @@
 
 > The large task workflow of the platform's Majordomus layer. A task too big for one sitting, one context window or one worker: a program of several issues, a refactor across applications, a layer refresh, a multi-wave investigation.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-large-task/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-large-task/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

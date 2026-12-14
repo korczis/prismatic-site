@@ -2,7 +2,7 @@
 
 > prismatic_visitor_intelligence is one of 17 applications in OSINT and sources, with 66 modules in 26,754 lines and 38 test files. By lines it ranks 23 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_visitor_intelligence/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_visitor_intelligence/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

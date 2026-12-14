@@ -2,7 +2,7 @@
 
 > app_ai_value_align is one of 10 applications in AI safety and alignment, with 10 modules in 780 lines and 5 test files. By lines it ranks 91 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/app_ai_value_align/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/app_ai_value_align/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

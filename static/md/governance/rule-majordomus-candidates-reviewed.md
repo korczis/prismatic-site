@@ -2,7 +2,7 @@
 
 > majordomus.candidates-reviewed, version 1: an advisory rule from vendor:majordomus. A review queue that grows without bound is not reviewed. More candidates than the policy cap, a candidate that has waited longer than the policy age, or a candidate the tree does not track, is reported, not stopped; both numbers are declared once in the policy. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-candidates-reviewed/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-candidates-reviewed/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

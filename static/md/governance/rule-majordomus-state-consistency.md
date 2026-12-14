@@ -2,7 +2,7 @@
 
 > majordomus.state-consistency, version 1: a blocking rule from vendor:majordomus. The task record still describes this checkout — same branch, and HEAD at or ahead of the recorded commit. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-state-consistency/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-state-consistency/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

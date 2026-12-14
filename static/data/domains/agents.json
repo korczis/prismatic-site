@@ -1,5 +1,5 @@
 {
- "$comment": "Domain agents of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Domain agents of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/domains/agents/",
  "markdown": "https://korczis.github.io/prismatic-site/md/domains/agents.md",
  "id": "agents",
@@ -21,7 +21,7 @@
  "detail": {
   "id": "agents",
   "share": {
-   "lines": 6.9,
+   "lines": 7,
    "modules": 6.4,
    "tests": 6.5,
    "commits": 17,

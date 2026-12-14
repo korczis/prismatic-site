@@ -2,7 +2,7 @@
 
 > Architecture decision record 21, accepted, dated 2024-01-09: LocalTunnel Integration for External Access.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0021-localtunnel-integration-external-access/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0021-localtunnel-integration-external-access/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

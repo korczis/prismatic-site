@@ -2,7 +2,7 @@
 
 > prismatic_storage_core is one of 8 applications in Storage, with 41 modules in 10,164 lines and 29 test files. By lines it ranks 34 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_core/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_storage_core/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

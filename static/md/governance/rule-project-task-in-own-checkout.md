@@ -2,7 +2,7 @@
 
 > project.task-in-own-checkout, version 1: an advisory rule from project. A task is started in a checkout only when every uncommitted change in it belongs to that task's worker; otherwise the work moves to a worktree of its own or runs without a task. 4 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-project-task-in-own-checkout/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-project-task-in-own-checkout/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

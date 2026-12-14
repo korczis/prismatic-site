@@ -2,7 +2,7 @@
 
 > Architecture decision record 76, proposed, dated 2025-10-07: to ADR-026: Comprehensive Implementation ADRs.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0076-to-026-comprehensive-implementation-adrs/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0076-to-026-comprehensive-implementation-adrs/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

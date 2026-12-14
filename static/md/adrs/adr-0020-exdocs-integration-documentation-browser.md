@@ -2,7 +2,7 @@
 
 > Architecture decision record 20, accepted, dated 2024-01-09: ExDocs Integration and Documentation Browser.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0020-exdocs-integration-documentation-browser/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0020-exdocs-integration-documentation-browser/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

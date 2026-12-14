@@ -2,7 +2,7 @@
 
 > Architecture decision record 96, accepted, dated 2025-01-13: Hot Code Swap and Module Versioning System.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0096-hot-code-swap-module-versioning/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0096-hot-code-swap-module-versioning/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

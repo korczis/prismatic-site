@@ -2,7 +2,7 @@
 
 > Architecture decision record 104, proposed, dated 2026-07-21: Transformation Architecture — One Engine, Two Kinds, Explicit Escapes (Phase 07, P1).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0104-transformation-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0104-transformation-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

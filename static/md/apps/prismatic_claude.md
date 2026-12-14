@@ -2,7 +2,7 @@
 
 > prismatic_claude is one of 10 applications in Agents and models, with 161 modules in 76,992 lines and 232 test files. By lines it ranks 5 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_claude/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_claude/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

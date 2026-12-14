@@ -2,7 +2,7 @@
 
 > prismatic_safety is one of 10 applications in AI safety and alignment, with 80 modules in 60,766 lines and 68 test files. By lines it ranks 7 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_safety/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_safety/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

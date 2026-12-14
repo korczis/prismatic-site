@@ -1,8 +1,8 @@
 # Intelligence and reasoning
 
-> Intelligence and reasoning: Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is. It holds 18 applications, 8.4 % of the platform's library lines, and ranks 3 of 11 domains by size.
+> Intelligence and reasoning: Fusion of evidence into conclusions: deduction, logic programming, proof, simulation, pattern and manipulation detection, and the scoring that says how sure a finding is. It holds 18 applications, 8.5 % of the platform's library lines, and ranks 3 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/reasoning/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/reasoning/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

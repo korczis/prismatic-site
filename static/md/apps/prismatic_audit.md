@@ -2,7 +2,7 @@
 
 > prismatic_audit is one of 6 applications in Perimeter and security, with 4 modules in 879 lines and 5 test files. By lines it ranks 88 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_audit/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_audit/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

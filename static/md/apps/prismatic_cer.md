@@ -2,7 +2,7 @@
 
 > prismatic_cer is one of 7 applications in Due diligence and compliance, with 61 modules in 32,366 lines and 68 test files. By lines it ranks 16 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_cer/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_cer/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

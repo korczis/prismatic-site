@@ -2,7 +2,7 @@
 
 > Architecture decision record 93, accepted, dated 2025-01-10: Enhanced LiveDashboard and Telemetry Implementation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0093-enhanced-livedashboard-telemetry-implementation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0093-enhanced-livedashboard-telemetry-implementation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

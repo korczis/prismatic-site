@@ -2,7 +2,7 @@
 
 > prismatic_osint_eu_institutions is one of 17 applications in OSINT and sources, with 22 modules in 3,495 lines and 6 test files. By lines it ranks 60 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_eu_institutions/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_eu_institutions/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > project.research-evidence, version 1: a blocking rule from project. A research report or due-diligence deliverable states for every claim how it is known, links it to its source, and says whether a second independent source agrees. 4 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-project-research-evidence/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-project-research-evidence/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 103, proposed, dated 2026-07-21: Canonical Cognitive Domain Model (Phase 07A).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0103-canonical-cognitive-domain-model/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0103-canonical-cognitive-domain-model/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

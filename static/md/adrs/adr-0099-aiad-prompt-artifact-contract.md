@@ -2,7 +2,7 @@
 
 > Architecture decision record 99, unknown, dated 2026-07-19: AIAD Prompt Artifact Contract.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0099-aiad-prompt-artifact-contract/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0099-aiad-prompt-artifact-contract/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

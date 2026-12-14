@@ -2,7 +2,7 @@
 
 > Architecture decision record 1, accepted, dated 2024-08-23: Core System Instructions.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0001-core-system-instructions/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0001-core-system-instructions/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

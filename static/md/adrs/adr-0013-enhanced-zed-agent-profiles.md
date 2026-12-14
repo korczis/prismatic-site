@@ -2,7 +2,7 @@
 
 > Architecture decision record 13, unknown: Enhanced Zed Agent Profiles for Sig Project Development.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0013-enhanced-zed-agent-profiles/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0013-enhanced-zed-agent-profiles/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.dag-integrity, version 1: a blocking rule from vendor:majordomus. The issue dependency graph is acyclic, every edge names an issue that exists, and no issue is executing ahead of a dependency that is not done. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-dag-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-dag-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

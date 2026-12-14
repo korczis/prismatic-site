@@ -2,7 +2,7 @@
 
 > FLLM (Flowbite LLM) is pillar 4 of the 23 in the platform's engineering doctrine, described in 5 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/fllm/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/fllm/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

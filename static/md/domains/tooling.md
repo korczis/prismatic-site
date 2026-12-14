@@ -2,7 +2,7 @@
 
 > Developer tooling: What keeps the code honest: custom Credo checks, the architecture doctrine as code, developer tasks and an IDE integration. It holds 5 applications, 2 % of the platform's library lines, and ranks 10 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/tooling/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/tooling/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

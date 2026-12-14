@@ -1,5 +1,5 @@
 {
- "$comment": "Application prismatic_cer of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Application prismatic_cer of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/apps/prismatic_cer/",
  "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_cer.md",
  "name": "prismatic_cer",
@@ -24,12 +24,12 @@
   "gen_servers": 6,
   "test_files": 68,
   "mix_tasks": 12,
-  "bytes": 2654628
+  "bytes": 2390068
  },
  "activity": {
-  "commits": 194,
+  "commits": 195,
   "first": "2025-12-01",
-  "last": "2026-10-22"
+  "last": "2026-12-03"
  },
  "dependents": [
   "prismatic_web"
@@ -59,14 +59,14 @@
    "platform": 97,
    "domain": 7
   },
-  "share_of_domain": 29.9,
+  "share_of_domain": 30.1,
   "test_density": 1.11,
   "domain_test_density": 1,
   "lines_per_module": 531,
   "layer": 8,
   "layers": 11,
-  "months": 11,
-  "commits_per_month": 17.6,
+  "months": 12,
+  "commits_per_month": 16.3,
   "depends_on": [
    {
     "id": "osint",

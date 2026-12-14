@@ -2,7 +2,7 @@
 
 > Architecture decision record 32, accepted, dated 2024-12-19: 🏗️ ADR-0032: Documentation Naming Convention & ExDoc Enhancement.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0032-documentation-naming-convention-exdoc-enhancement/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0032-documentation-naming-convention-exdoc-enhancement/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

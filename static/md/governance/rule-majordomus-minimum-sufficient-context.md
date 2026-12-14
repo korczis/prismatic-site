@@ -2,7 +2,7 @@
 
 > majordomus.minimum-sufficient-context, version 1: an advisory rule from vendor:majordomus. The profile says what to load; discover everything that may apply and load only what does. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-minimum-sufficient-context/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-minimum-sufficient-context/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

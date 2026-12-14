@@ -2,7 +2,7 @@
 
 > prismatic_osint_social_media is one of 17 applications in OSINT and sources, with 24 modules in 5,120 lines and 23 test files. By lines it ranks 51 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_social_media/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_social_media/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

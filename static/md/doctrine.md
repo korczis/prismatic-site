@@ -2,7 +2,7 @@
 
 > The 23 doctrine pillars of the platform's engineering doctrine, quoted from its sources.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

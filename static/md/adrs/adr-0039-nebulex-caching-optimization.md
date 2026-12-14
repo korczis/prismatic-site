@@ -2,7 +2,7 @@
 
 > Architecture decision record 39, accepted, dated 2025-09-12: Nebulex Caching Optimization for Markdown Documentation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0039-nebulex-caching-optimization/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0039-nebulex-caching-optimization/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

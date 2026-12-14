@@ -2,7 +2,7 @@
 
 > Architecture decision record 77, proposed, dated 2025-10-07: Implementation Strategy and Sequencing for Ops Suite.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0077-implementation-strategy-and-sequencing/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0077-implementation-strategy-and-sequencing/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

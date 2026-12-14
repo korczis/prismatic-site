@@ -2,7 +2,7 @@
 
 > Architecture decision record 106, proposed, dated 2026-07-20: Case Consolidation — jeden kanonický Case (Phase 07, slice P1.3).
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0106-case-consolidation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0106-case-consolidation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

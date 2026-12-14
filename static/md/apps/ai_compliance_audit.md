@@ -2,7 +2,7 @@
 
 > ai_compliance_audit is one of 10 applications in AI safety and alignment, with 8 modules in 4,221 lines and 7 test files. By lines it ranks 55 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/ai_compliance_audit/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/ai_compliance_audit/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

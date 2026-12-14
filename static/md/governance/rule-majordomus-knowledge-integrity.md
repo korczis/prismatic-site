@@ -2,7 +2,7 @@
 
 > majordomus.knowledge-integrity, version 1: a blocking rule from vendor:majordomus. Every knowledge record is one evidenced, well-formed assertion. It is valid against its schema with no unknown key, its identity is unique and equals its file name, a verified record carries provenance, every reference it names resolves, a superseded record says what replaced it or why it was rejected, a candidate… 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-knowledge-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

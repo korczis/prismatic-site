@@ -2,7 +2,7 @@
 
 > majordomus.rule-package-integrity, version 1: a blocking rule from vendor:majordomus. The repository's effective rule set is real: the vendored baseline matches its manifest file for file, every rule resolves with its dependencies and no two claim one identity, and no project rule reuses the vendored namespace. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-rule-package-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-rule-package-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

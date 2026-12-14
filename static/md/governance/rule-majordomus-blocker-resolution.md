@@ -2,7 +2,7 @@
 
 > majordomus.blocker-resolution, version 1: a blocking rule from vendor:majordomus. No task can be completed while any question on this branch is unresolved; it can still be finished as blocked, partial, no_match or failed. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-blocker-resolution/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-blocker-resolution/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

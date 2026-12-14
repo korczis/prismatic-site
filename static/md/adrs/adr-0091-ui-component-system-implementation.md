@@ -2,7 +2,7 @@
 
 > Architecture decision record 91, accepted, dated 2025-01-28: UI Component System Implementation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0091-ui-component-system-implementation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0091-ui-component-system-implementation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

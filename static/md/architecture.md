@@ -2,7 +2,7 @@
 
 > The dependency graph of all 97 applications: 251 dependencies, laid out in layers from the foundations up.
 
-Source: https://korczis.github.io/prismatic-site/architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

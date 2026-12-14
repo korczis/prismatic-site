@@ -2,7 +2,7 @@
 
 > majordomus.obligation-closure, version 1: a blocking rule from vendor:majordomus. A task that declares obligations reaches the outcome completed only when each one is established by the tool or has evidence, and that evidence still describes the tree or the commit it was taken over. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-obligation-closure/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-obligation-closure/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

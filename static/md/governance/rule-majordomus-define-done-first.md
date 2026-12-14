@@ -2,7 +2,7 @@
 
 > majordomus.define-done-first, version 1: an advisory rule from vendor:majordomus. The finish contract is evaluated line by line, and nothing else counts as done. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-define-done-first/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-define-done-first/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

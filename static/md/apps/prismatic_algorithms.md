@@ -2,7 +2,7 @@
 
 > prismatic_algorithms is one of 18 applications in Intelligence and reasoning, with 38 modules in 30,212 lines and 7 test files. By lines it ranks 19 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_algorithms/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_algorithms/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

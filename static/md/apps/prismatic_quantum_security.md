@@ -2,7 +2,7 @@
 
 > prismatic_quantum_security is one of 6 applications in Perimeter and security, with 14 modules in 5,352 lines and 3 test files. By lines it ranks 49 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_quantum_security/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_quantum_security/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

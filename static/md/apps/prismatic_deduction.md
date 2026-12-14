@@ -2,7 +2,7 @@
 
 > prismatic_deduction is one of 18 applications in Intelligence and reasoning, with 21 modules in 8,882 lines and 29 test files. By lines it ranks 36 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_deduction/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_deduction/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

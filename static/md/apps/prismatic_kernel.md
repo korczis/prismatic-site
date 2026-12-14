@@ -2,7 +2,7 @@
 
 > prismatic_kernel is one of 10 applications in Platform core, with 32 modules in 9,612 lines and 27 test files. By lines it ranks 35 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_kernel/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_kernel/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

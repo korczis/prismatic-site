@@ -2,7 +2,7 @@
 
 > Architecture decision record 53, accepted: MeiliSearch Vector Search Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0053-meilisearch-vector-search-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0053-meilisearch-vector-search-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

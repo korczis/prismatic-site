@@ -2,7 +2,7 @@
 
 > Architecture decision record 89, unknown: Models Directory Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0089-models-directory/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0089-models-directory/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

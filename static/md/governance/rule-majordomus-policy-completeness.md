@@ -2,7 +2,7 @@
 
 > majordomus.policy-completeness, version 1: a blocking rule from vendor:majordomus. Every policy value the code reads is declared in the skeleton policy, and no reader carries its own default for one. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-policy-completeness/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-policy-completeness/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

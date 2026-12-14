@@ -2,7 +2,7 @@
 
 > Architecture decision record 24, accepted, dated 2024-12-19: Prismatic UI/UX Design Standards & Component Guidelines.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0024-prismatic-ui-ux-design-standards/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0024-prismatic-ui-ux-design-standards/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

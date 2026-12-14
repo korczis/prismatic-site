@@ -2,7 +2,7 @@
 
 > The the task lifecycle workflow of the platform's Majordomus layer. One active task per checkout. A task claims the paths it may touch and the profile it runs under; everything else is derived from Git and from what the task records.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-task-lifecycle/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-task-lifecycle/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

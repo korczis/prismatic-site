@@ -2,7 +2,7 @@
 
 > majordomus.session-lifecycle, version 1: a blocking rule from vendor:majordomus. Where a provider fires session events, the episode is opened and closed by that provider's hook rather than by the model, the start event hands the worker the bounded briefing the policy declares, and the working context each open freezes stays under the ignored half of the layer, carries the declared keys, and never… 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-session-lifecycle/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-session-lifecycle/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

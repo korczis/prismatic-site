@@ -2,7 +2,7 @@
 
 > prismatic_hawkeye_web is one of 7 applications in Due diligence and compliance, with 14 modules in 767 lines and 13 test files. By lines it ranks 93 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_hawkeye_web/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_hawkeye_web/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

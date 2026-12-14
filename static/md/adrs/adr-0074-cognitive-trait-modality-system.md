@@ -2,7 +2,7 @@
 
 > Architecture decision record 74, proposed, dated 2025-10-07: Cognitive Trait and Modality System Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0074-cognitive-trait-modality-system/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0074-cognitive-trait-modality-system/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

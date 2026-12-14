@@ -2,7 +2,7 @@
 
 > majordomus.prompt-capture, version 1: a blocking rule from vendor:majordomus. A repository that declares prompt capture has it wired below the model and proven by running it; the archive stays ignored and untracked, every prompt is present as both a record and a rendering, and neither carries anything the model said. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-capture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-capture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -9,5 +9,5 @@ key = "prismatic_web"
 eyebrow = "Web and learning"
 schema = "SoftwareSourceCode"
 og_kicker = "Application"
-og_stat = "1,595 modules · 631,440 lines · 1,365 test files"
+og_stat = "1,593 modules · 628,940 lines · 1,365 test files"
 +++

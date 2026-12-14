@@ -2,7 +2,7 @@
 
 > Architecture decision record 97, implemented, dated 2025-12-21: Workspace Scoping Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0097-workspace-scoping-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0097-workspace-scoping-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

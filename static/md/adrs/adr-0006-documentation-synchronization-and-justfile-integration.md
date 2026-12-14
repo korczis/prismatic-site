@@ -2,7 +2,7 @@
 
 > Architecture decision record 6, accepted, dated 2024-12-19: Documentation Synchronization and Justfile Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0006-documentation-synchronization-and-justfile-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0006-documentation-synchronization-and-justfile-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

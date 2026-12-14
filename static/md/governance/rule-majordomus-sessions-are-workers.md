@@ -2,7 +2,7 @@
 
 > majordomus.sessions-are-workers, version 1: an advisory rule from vendor:majordomus. Durable state lives in records the repository keeps, never in a conversation. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-sessions-are-workers/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-sessions-are-workers/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

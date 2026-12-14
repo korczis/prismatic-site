@@ -2,7 +2,7 @@
 
 > app_ai_safety is one of 10 applications in AI safety and alignment, with 10 modules in 1,008 lines and 9 test files. By lines it ranks 87 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/app_ai_safety/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/app_ai_safety/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

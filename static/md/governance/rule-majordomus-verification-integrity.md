@@ -2,7 +2,7 @@
 
 > majordomus.verification-integrity, version 1: a blocking rule from vendor:majordomus. Completion requires a verification command that actually ran and exited 0 over a tree that did not change under it; its exit code, duration and tree are recorded. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-verification-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-verification-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

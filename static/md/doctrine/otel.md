@@ -2,7 +2,7 @@
 
 > OTEL (Observability Telemetry Enforcement Layer) is pillar 13 of the 23 in the platform's engineering doctrine, described in 4 points.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/otel/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/otel/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

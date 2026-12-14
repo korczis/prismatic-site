@@ -10,5 +10,5 @@ key = "due-diligence"
 eyebrow = "Domain"
 schema = "CollectionPage"
 og_kicker = "Domain"
-og_stat = "7 applications · 347 modules"
+og_stat = "7 applications · 345 modules"
 +++

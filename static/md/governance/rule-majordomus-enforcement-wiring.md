@@ -2,7 +2,7 @@
 
 > majordomus.enforcement-wiring, version 1: a blocking rule from vendor:majordomus. Every enforcement the policy declares is invoked by the hook it names, from a file the dispatcher will actually execute, without swallowing the exit code. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-enforcement-wiring/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-enforcement-wiring/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

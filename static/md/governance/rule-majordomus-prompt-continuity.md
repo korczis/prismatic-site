@@ -2,7 +2,7 @@
 
 > majordomus.prompt-continuity, version 1: a blocking rule from vendor:majordomus. Every captured prompt names the episode it belongs to or says why it cannot; the archive is readable by its owner alone, bounded by a declared retention policy, and never holds credential material verbatim. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-continuity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-prompt-continuity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

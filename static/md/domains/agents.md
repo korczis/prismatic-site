@@ -1,8 +1,8 @@
 # Agents and models
 
-> Agents and models: The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them. It holds 10 applications, 6.9 % of the platform's library lines, and ranks 5 of 11 domains by size.
+> Agents and models: The agent runtime: model providers, the Model Context Protocol server, the shared blackboard agents coordinate on, and conversations with them. It holds 10 applications, 7 % of the platform's library lines, and ranks 5 of 11 domains by size.
 
-Source: https://korczis.github.io/prismatic-site/domains/agents/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/domains/agents/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

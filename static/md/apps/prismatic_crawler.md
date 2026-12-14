@@ -1,8 +1,8 @@
 # prismatic_crawler
 
-> prismatic_crawler is one of 17 applications in OSINT and sources, with 39 modules in 15,418 lines and 46 test files. By lines it ranks 27 of 97 on the platform.
+> prismatic_crawler is one of 17 applications in OSINT and sources, with 38 modules in 14,793 lines and 44 test files. By lines it ranks 27 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_crawler/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_crawler/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

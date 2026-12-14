@@ -2,7 +2,7 @@
 
 > majordomus.session-records, version 1: a blocking rule from vendor:majordomus. A closed execution episode is written once, into the layer's sessions section, against a schema that admits what the repository can prove and nothing else. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-session-records/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-session-records/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

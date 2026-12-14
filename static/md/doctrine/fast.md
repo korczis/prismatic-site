@@ -2,7 +2,7 @@
 
 > FAST is pillar 23 of the 23 in the platform's engineering doctrine.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/fast/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/fast/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

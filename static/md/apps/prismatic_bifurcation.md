@@ -2,7 +2,7 @@
 
 > prismatic_bifurcation is one of 18 applications in Intelligence and reasoning, with 71 modules in 49,533 lines and 147 test files. By lines it ranks 9 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_bifurcation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_bifurcation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

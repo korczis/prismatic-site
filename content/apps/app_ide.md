@@ -9,5 +9,5 @@ key = "app_ide"
 eyebrow = "Developer tooling"
 schema = "SoftwareSourceCode"
 og_kicker = "Application"
-og_stat = "38 modules · 10,734 lines · 25 test files"
+og_stat = "38 modules · 10,734 lines · 26 test files"
 +++

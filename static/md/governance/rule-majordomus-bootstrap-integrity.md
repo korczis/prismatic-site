@@ -2,7 +2,7 @@
 
 > majordomus.bootstrap-integrity, version 1: a blocking rule from vendor:majordomus. The path from a human reader to the AI layer is unbroken — README.md names AGENTS.md, every generated instruction file points at .ai/README.md, and none of them carries a rule of its own. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-bootstrap-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-bootstrap-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

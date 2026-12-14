@@ -2,7 +2,7 @@
 
 > app_ai_interpretability is one of 10 applications in AI safety and alignment, with 9 modules in 1,102 lines and 8 test files. By lines it ranks 86 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/app_ai_interpretability/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/app_ai_interpretability/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -1,5 +1,5 @@
 {
- "$comment": "Domain due-diligence of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Domain due-diligence of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/domains/due-diligence/",
  "markdown": "https://korczis.github.io/prismatic-site/md/domains/due-diligence.md",
  "id": "due-diligence",
@@ -18,9 +18,9 @@
  "detail": {
   "id": "due-diligence",
   "share": {
-   "lines": 3.7,
-   "modules": 4.6,
-   "tests": 4.7,
+   "lines": 3.6,
+   "modules": 4.5,
+   "tests": 4.6,
    "commits": 9.8,
    "apps": 7.2
   },
@@ -34,7 +34,7 @@
   "numbers": [
    {
     "label": "Commits",
-    "value": 587
+    "value": 588
    },
    {
     "label": "LiveViews",
@@ -46,11 +46,11 @@
    },
    {
     "label": "Mix tasks",
-    "value": 24
+    "value": 22
    },
    {
     "label": "Library files",
-    "value": 311
+    "value": 309
    },
    {
     "label": "Other dependencies",
@@ -61,8 +61,8 @@
   "platform_test_density": 0.98,
   "lines_per_module": 312,
   "first": "2025-12-01",
-  "last": "2026-10-22",
-  "months": 11,
+  "last": "2026-12-03",
+  "months": 12,
   "layers": {
    "low": 4,
    "high": 8,
@@ -256,7 +256,7 @@
   "largest": [
    {
     "name": "prismatic_dd",
-    "value": 48126
+    "value": 47217
    },
    {
     "name": "prismatic_cer",
@@ -278,7 +278,7 @@
   "active": [
    {
     "name": "prismatic_cer",
-    "value": 194
+    "value": 195
    },
    {
     "name": "prismatic_dd",

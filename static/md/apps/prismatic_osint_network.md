@@ -2,7 +2,7 @@
 
 > prismatic_osint_network is one of 17 applications in OSINT and sources, with 37 modules in 18,816 lines and 55 test files. By lines it ranks 25 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_network/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_osint_network/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

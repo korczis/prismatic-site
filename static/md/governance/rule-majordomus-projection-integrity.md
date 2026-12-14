@@ -2,7 +2,7 @@
 
 > majordomus.projection-integrity, version 1: a blocking rule from vendor:majordomus. Every generated instruction file exists, matches the stamp it carries, and is never silently overwritten after a hand edit. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-projection-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-projection-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 11, accepted, dated 2024-12-19: Ideas System Architecture - Innovation Management for Multi-Agent Development.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0011-ideas-system-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0011-ideas-system-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

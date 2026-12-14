@@ -2,7 +2,7 @@
 
 > Architecture decision record 107, proposed, dated 2026-07-20: Product Positioning & Competitive Landscape.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0107-product-positioning-competitive-landscape/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0107-product-positioning-competitive-landscape/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

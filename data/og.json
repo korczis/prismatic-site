@@ -4,8 +4,8 @@
   "png": "75e0c2c365be6ce5"
  },
  "activity": {
-  "svg": "7bb46396b0b1c3fa",
-  "png": "f503b32d3b06b9fd"
+  "svg": "726523ed61bd3209",
+  "png": "bccd05db870066f1"
  },
  "adrs": {
   "svg": "f17817de79c9ba93",
@@ -428,8 +428,8 @@
   "png": "839da1b22f2423c0"
  },
  "apps": {
-  "svg": "7cd0b8851b64f7e5",
-  "png": "1032f12e20d40a7d"
+  "svg": "a08e0798d6ea82ea",
+  "png": "d9e4bb6975aa6f59"
  },
  "apps--ai_compliance_audit": {
   "svg": "d5ab0bac29d63ca9",
@@ -460,8 +460,8 @@
   "png": "e3adb79c2553070e"
  },
  "apps--app_ide": {
-  "svg": "2264e33e2c2a0b3e",
-  "png": "59abba8c4897df35"
+  "svg": "b41bf40cffd391e7",
+  "png": "240f9a511da79b7e"
  },
  "apps--prismatic": {
   "svg": "ee372c336fd1190e",
@@ -540,8 +540,8 @@
   "png": "cd12cfdb41c4560c"
  },
  "apps--prismatic_crawler": {
-  "svg": "f92f5edd26749968",
-  "png": "ee78b23154e940a8"
+  "svg": "31961f598e50aece",
+  "png": "1cdacba8c8caa26d"
  },
  "apps--prismatic_crawler_core": {
   "svg": "2a4ca24985fa532f",
@@ -560,8 +560,8 @@
   "png": "80ef7806aca875d1"
  },
  "apps--prismatic_dd": {
-  "svg": "db6b3a6d0eccf6c8",
-  "png": "a3f5b2b71c2590ed"
+  "svg": "7c5a767330f43909",
+  "png": "7a5775d9e51b9c4f"
  },
  "apps--prismatic_deduction": {
   "svg": "ada9d8a29195e64a",
@@ -816,8 +816,8 @@
   "png": "d370c8046b3c9f82"
  },
  "apps--prismatic_web": {
-  "svg": "74f11d1710507283",
-  "png": "cc7c86d5c496eb3d"
+  "svg": "25fbaa75b12c70f3",
+  "png": "75e39f90602884cb"
  },
  "architecture": {
   "svg": "3f5236c5d1f489e9",
@@ -932,20 +932,20 @@
   "png": "c3b46ce3ea537e37"
  },
  "domains--due-diligence": {
-  "svg": "a9f079c8599b716a",
-  "png": "34efb9cdd690c75e"
+  "svg": "c5a8abfbe8abdd97",
+  "png": "1fa52bb703cfdf0c"
  },
  "domains--experience": {
-  "svg": "2ac7e2cb501cde2d",
-  "png": "a4474dc596f2d42e"
+  "svg": "0b78170fe66fa188",
+  "png": "8c3eba4d5a7faef7"
  },
  "domains--ir-pvm": {
   "svg": "77448f22f6eadafb",
   "png": "8d0240fe7402c3d9"
  },
  "domains--osint": {
-  "svg": "0b28af2882e73f56",
-  "png": "d371eded663fdd1d"
+  "svg": "623b4770a9b41c98",
+  "png": "35c7d5749c8e7d3d"
  },
  "domains--perimeter": {
   "svg": "6b15eec9c6a63f63",
@@ -1264,7 +1264,7 @@
   "png": "82b43158a68409a2"
  },
  "index": {
-  "svg": "54b63d6eac1d2773",
-  "png": "958cc26aa2d8e51a"
+  "svg": "903b530f0c151dee",
+  "png": "85ace2d49f028cd0"
  }
 }

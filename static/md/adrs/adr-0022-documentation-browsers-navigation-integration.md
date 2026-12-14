@@ -2,7 +2,7 @@
 
 > Architecture decision record 22, accepted, dated 2024-01-09: Documentation Browsers and Navigation Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0022-documentation-browsers-navigation-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0022-documentation-browsers-navigation-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

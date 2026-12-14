@@ -2,7 +2,7 @@
 
 > The peer overlap workflow of the platform's Majordomus layer. Another session touches the tracked paths you are about to write, or already wrote. The rule is project.overlap-settled-by-peers; this is the sequence that keeps it. Every step reads or writes a record that already exists in the layer, so nothing here is a new place to look.
 
-Source: https://korczis.github.io/prismatic-site/governance/workflow-peer-overlap/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/workflow-peer-overlap/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

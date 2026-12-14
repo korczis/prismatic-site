@@ -2,7 +2,7 @@
 
 > prismatic_ir_pvm_web is one of 2 applications in IR and process VM, with 17 modules in 2,552 lines and 15 test files. By lines it ranks 68 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_ir_pvm_web/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_ir_pvm_web/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

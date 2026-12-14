@@ -2,7 +2,7 @@
 
 > Architecture decision record 9, accepted, dated 2024-12-19: Mix Task Architecture - Dot Notation and One Module Per File.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0009-mix-task-architecture-dot-notation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0009-mix-task-architecture-dot-notation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

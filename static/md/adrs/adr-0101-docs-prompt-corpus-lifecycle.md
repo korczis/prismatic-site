@@ -2,7 +2,7 @@
 
 > Architecture decision record 101, accepted, dated 2025-09-30: docs/prompts Corpus Lifecycle.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0101-docs-prompt-corpus-lifecycle/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0101-docs-prompt-corpus-lifecycle/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > Architecture decision record 23, accepted, dated 2025-01-09: Ollama Model Integration Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0023-ollama-model-integration-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0023-ollama-model-integration-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -1,8 +1,8 @@
 # prismatic_dd
 
-> prismatic_dd is one of 7 applications in Due diligence and compliance, with 169 modules in 48,126 lines and 182 test files. By lines it ranks 10 of 97 on the platform.
+> prismatic_dd is one of 7 applications in Due diligence and compliance, with 167 modules in 47,217 lines and 181 test files. By lines it ranks 10 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_dd/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_dd/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

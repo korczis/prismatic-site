@@ -2,7 +2,7 @@
 
 > majordomus.command-coverage, version 1: a blocking rule from vendor:majordomus. Every public command has a behavioural test and a negative test, computed from the registry and the coverage each case declares about itself rather than from a list someone maintains. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-command-coverage/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-command-coverage/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

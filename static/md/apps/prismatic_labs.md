@@ -2,7 +2,7 @@
 
 > prismatic_labs is one of 4 applications in Web and learning, with 15 modules in 4,180 lines and 17 test files. By lines it ranks 56 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_labs/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_labs/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

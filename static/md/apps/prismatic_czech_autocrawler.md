@@ -2,7 +2,7 @@
 
 > prismatic_czech_autocrawler is one of 17 applications in OSINT and sources, with 14 modules in 8,624 lines and 24 test files. By lines it ranks 37 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_czech_autocrawler/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_czech_autocrawler/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

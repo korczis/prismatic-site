@@ -2,7 +2,7 @@
 
 > prismatic_issue_intel is one of 18 applications in Intelligence and reasoning, with 31 modules in 6,260 lines and 32 test files. By lines it ranks 46 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_issue_intel/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_issue_intel/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

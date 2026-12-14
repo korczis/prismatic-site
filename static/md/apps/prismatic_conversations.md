@@ -2,7 +2,7 @@
 
 > prismatic_conversations is one of 10 applications in Agents and models, with 15 modules in 1,122 lines and 15 test files. By lines it ranks 84 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_conversations/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_conversations/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

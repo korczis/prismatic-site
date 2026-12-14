@@ -2,7 +2,7 @@
 
 > prismatic_intelligence_fusion is one of 18 applications in Intelligence and reasoning, with 13 modules in 5,899 lines and 11 test files. By lines it ranks 48 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_intelligence_fusion/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_intelligence_fusion/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

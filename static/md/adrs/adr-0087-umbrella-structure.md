@@ -2,7 +2,7 @@
 
 > Architecture decision record 87, accepted, dated 2024-01-15: Umbrella Application Structure.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0087-umbrella-structure/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0087-umbrella-structure/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

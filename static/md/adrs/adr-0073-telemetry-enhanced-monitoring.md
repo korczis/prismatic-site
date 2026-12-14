@@ -2,7 +2,7 @@
 
 > Architecture decision record 73, proposed, dated 2025-10-07: Enhanced Telemetry Integration for Ops Suite.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0073-telemetry-enhanced-monitoring/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0073-telemetry-enhanced-monitoring/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

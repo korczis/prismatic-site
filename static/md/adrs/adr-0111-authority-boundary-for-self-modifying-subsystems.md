@@ -2,7 +2,7 @@
 
 > Architecture decision record 111, proposed, dated 2026-08-27: Authority Boundary for Self-Modifying Subsystems.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0111-authority-boundary-for-self-modifying-subsystems/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0111-authority-boundary-for-self-modifying-subsystems/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

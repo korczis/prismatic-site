@@ -2,7 +2,7 @@
 
 > Architecture decision record 5, accepted, dated 2025-08-23: LLM Client Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0005-llm-client-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0005-llm-client-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

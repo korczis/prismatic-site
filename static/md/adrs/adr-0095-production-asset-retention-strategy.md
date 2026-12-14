@@ -2,7 +2,7 @@
 
 > Architecture decision record 95, accepted, dated 2025-01-13: Production Asset Retention Strategy for Development Artifacts.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0095-production-asset-retention-strategy/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0095-production-asset-retention-strategy/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > prismatic_re_sources is one of 17 applications in OSINT and sources, with 3 modules in 775 lines and 3 test files. By lines it ranks 92 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_re_sources/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_re_sources/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

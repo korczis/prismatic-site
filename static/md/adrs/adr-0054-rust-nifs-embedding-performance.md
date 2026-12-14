@@ -2,7 +2,7 @@
 
 > Architecture decision record 54, proposed: Rust NIFs for High-Performance Embedding Generation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0054-rust-nifs-embedding-performance/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0054-rust-nifs-embedding-performance/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

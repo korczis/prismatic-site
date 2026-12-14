@@ -2,7 +2,7 @@
 
 > Architecture decision record 38, accepted, dated 2025-01-11: Automated Git Workflow with Semantic Tagging.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0038-automated-git-workflow-with-tagging/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0038-automated-git-workflow-with-tagging/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 
 > majordomus.ledger-integrity, version 1: a blocking rule from vendor:majordomus. Every line of the append-only ledger is a well-formed event; the one durable record nothing else can reconstruct stays readable. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-ledger-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-ledger-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

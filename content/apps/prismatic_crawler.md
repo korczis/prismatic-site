@@ -9,5 +9,5 @@ key = "prismatic_crawler"
 eyebrow = "OSINT and sources"
 schema = "SoftwareSourceCode"
 og_kicker = "Application"
-og_stat = "39 modules · 15,418 lines · 46 test files"
+og_stat = "38 modules · 14,793 lines · 44 test files"
 +++

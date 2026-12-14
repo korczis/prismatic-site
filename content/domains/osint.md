@@ -10,5 +10,5 @@ key = "osint"
 eyebrow = "Domain"
 schema = "CollectionPage"
 og_kicker = "Domain"
-og_stat = "17 applications · 578 modules"
+og_stat = "17 applications · 577 modules"
 +++

@@ -2,7 +2,7 @@
 
 > prismatic_academy is one of 4 applications in Web and learning, with 61 modules in 30,528 lines and 33 test files. By lines it ranks 18 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_academy/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_academy/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

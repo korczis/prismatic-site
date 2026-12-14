@@ -2,7 +2,7 @@
 
 > Architecture decision record 94, accepted, dated 2025-10-06: Prismatic Singularity UI Architecture.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0094-prismatic-singularity-ui-architecture/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0094-prismatic-singularity-ui-architecture/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

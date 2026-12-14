@@ -2,7 +2,7 @@
 
 > Architecture decision record 56, accepted, dated 2025-01-13: Smalltalk-like IDE Integration for Live System Development.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0056-smalltalk-ide-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0056-smalltalk-ide-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

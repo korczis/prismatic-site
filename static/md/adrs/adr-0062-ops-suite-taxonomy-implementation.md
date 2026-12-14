@@ -2,7 +2,7 @@
 
 > Architecture decision record 62, proposed, dated 2025-10-07: Ops Suite Taxonomy Implementation.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0062-ops-suite-taxonomy-implementation/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0062-ops-suite-taxonomy-implementation/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

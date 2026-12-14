@@ -2,7 +2,7 @@
 
 > Architecture decision record 79, unknown, dated 2025-10-19: Process.sleep Ban in Production Code.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0079-process-sleep-ban-in-production/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0079-process-sleep-ban-in-production/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

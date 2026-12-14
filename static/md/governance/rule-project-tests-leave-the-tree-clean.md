@@ -2,7 +2,7 @@
 
 > project.tests-leave-the-tree-clean, version 1: an advisory rule from project. No test writes to a tracked file; whatever a test produces goes to a temporary location the test owns. 4 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-project-tests-leave-the-tree-clean/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-project-tests-leave-the-tree-clean/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

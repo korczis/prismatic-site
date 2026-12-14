@@ -2,7 +2,7 @@
 
 > prismatic_hydra is one of 10 applications in Agents and models, with 16 modules in 3,034 lines and 11 test files. By lines it ranks 64 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_hydra/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_hydra/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

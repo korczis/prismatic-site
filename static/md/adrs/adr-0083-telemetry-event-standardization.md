@@ -2,7 +2,7 @@
 
 > Architecture decision record 83, unknown, dated 2025-10-19: Telemetry Event Standardization.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0083-telemetry-event-standardization/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0083-telemetry-event-standardization/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

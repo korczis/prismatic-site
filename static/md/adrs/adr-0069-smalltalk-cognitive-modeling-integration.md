@@ -2,7 +2,7 @@
 
 > Architecture decision record 69, proposed, dated 2025-10-07: Smalltalk Cognitive Modeling Integration.
 
-Source: https://korczis.github.io/prismatic-site/adrs/adr-0069-smalltalk-cognitive-modeling-integration/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/adrs/adr-0069-smalltalk-cognitive-modeling-integration/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

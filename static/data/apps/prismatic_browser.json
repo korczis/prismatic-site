@@ -1,5 +1,5 @@
 {
- "$comment": "Application prismatic_browser of Prismatic, mined at commit 3d827cc863.",
+ "$comment": "Application prismatic_browser of Prismatic, mined at commit a60575cd24.",
  "page": "https://korczis.github.io/prismatic-site/apps/prismatic_browser/",
  "markdown": "https://korczis.github.io/prismatic-site/md/apps/prismatic_browser.md",
  "name": "prismatic_browser",
@@ -16,12 +16,12 @@
   "gen_servers": 4,
   "test_files": 19,
   "mix_tasks": 1,
-  "bytes": 231938
+  "bytes": 231890
  },
  "activity": {
-  "commits": 85,
+  "commits": 86,
   "first": "2025-10-01",
-  "last": "2026-10-20"
+  "last": "2026-12-02"
  },
  "dependents": [
   "prismatic_browser_orchestrator",
@@ -58,8 +58,8 @@
   "lines_per_module": 136,
   "layer": 1,
   "layers": 11,
-  "months": 13,
-  "commits_per_month": 6.5,
+  "months": 14,
+  "commits_per_month": 6.1,
   "depends_on": [],
   "used_by": [
    {

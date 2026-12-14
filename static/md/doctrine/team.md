@@ -2,7 +2,7 @@
 
 > TEAM (Team Doctrine: Never Bypass Quality Gates) is pillar 21 of the 23 in the platform's engineering doctrine, described in 1 point.
 
-Source: https://korczis.github.io/prismatic-site/doctrine/team/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/doctrine/team/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

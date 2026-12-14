@@ -2,7 +2,7 @@
 
 > majordomus.scope-integrity, version 1: a blocking rule from vendor:majordomus. A task touches only the paths it claimed; work found elsewhere is not accepted as done. 60 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-scope-integrity/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-majordomus-scope-integrity/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

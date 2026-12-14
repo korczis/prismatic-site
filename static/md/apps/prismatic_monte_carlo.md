@@ -2,7 +2,7 @@
 
 > prismatic_monte_carlo is one of 18 applications in Intelligence and reasoning, with 88 modules in 42,242 lines and 498 test files. By lines it ranks 12 of 97 on the platform.
 
-Source: https://korczis.github.io/prismatic-site/apps/prismatic_monte_carlo/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/apps/prismatic_monte_carlo/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 

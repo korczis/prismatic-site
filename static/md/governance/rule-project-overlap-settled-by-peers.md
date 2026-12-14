@@ -2,7 +2,7 @@
 
 > project.overlap-settled-by-peers, version 1: an advisory rule from project. An overlap between sessions is read from the working trees, settled by the sessions involved with a recorded independent review, and brought to the owner only for what is the owner's to decide. 4 other rules come from the same origin.
 
-Source: https://korczis.github.io/prismatic-site/governance/rule-project-overlap-settled-by-peers/ (facts mined at commit 3d827cc863).
+Source: https://korczis.github.io/prismatic-site/governance/rule-project-overlap-settled-by-peers/ (facts mined at commit a60575cd24).
 
 ## Why it matters
 
